@@ -1,0 +1,594 @@
+KHIPU_ID,DOCUMENT_TYPE,CONFIDENCE,EVIDENCE_NOTES,CLUSTER_ID,CLUSTER_NAME,PROVENANCE,REGION,N_CORDS,N_TOP_LEVEL,MAX_LEVEL,DECODE_RATE,HIGH_CONF_DECODE_RATE,N_UNDETERMINED,VAL_MIN,VAL_MEDIAN,VAL_MAX,ZERO_PCT,SMALL_VALUE_PCT,HAS_LARGE_VALUE,SUBSIDIARY_PARENT_RATE,COLOR_GROUP_SIZE,COLOR_GROUP_CONSISTENCY,N_COLORS
+1000013,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,30,30,1,1.0,1.0,0,0,0,4,0.733,1.0,0,0.0,0,0.0,3
+1000014,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,37,37,1,1.0,1.0,0,0,0,9,0.676,1.0,0,0.0,0,0.0,3
+1000015,unclassified,low,weak signals: 83% values < 20; shallow (max level 2),2,census_format_paired,,,32,30,2,1.0,0.6,0,0,0,142,0.667,0.833,0,0.067,0,0.0,4
+1000017,census-like,medium,77% values < 20; shallow (max level 2); 27% zeros (sparse fields),5,deep_sparse_mixed,,,39,30,2,1.0,0.733,0,0,4,202,0.267,0.767,0,0.3,0,0.0,10
+1000026,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2),2,census_format_paired,Ica,,18,10,2,1.0,1.0,0,4,8,17,0.0,1.0,0,0.8,2,1.0,2
+1000027,census-like,medium,100% values < 20; shallow (max level 2); 50% zeros (sparse fields),2,census_format_paired,Ica,,20,12,2,1.0,1.0,0,0,1,1,0.5,1.0,0,0.667,0,0.0,3
+1000028,census-like,medium,fixed 3-cord color groups (100%); 100% values < 20; shallow (max level 2),2,census_format_paired,,,21,10,2,1.0,1.0,0,0,2,4,0.1,1.0,0,0.6,3,1.0,1
+1000029,unclassified,low,weak signals: 96% values < 20; 39% zeros (sparse fields); deep hierarchy (max level 3),5,deep_sparse_mixed,,,253,201,3,1.0,0.836,0,0,1,112,0.388,0.96,0,0.164,2,0.583,13
+1000030,census-like,medium,fixed 3-cord color groups (80%); 100% values < 20; shallow (max level 2); 29% zeros (sparse fields),2,census_format_paired,,,28,17,2,1.0,0.412,0,0,8,19,0.294,1.0,0,0.588,3,0.8,3
+1000031,census-like,medium,fixed 3-cord color groups (100%); 100% values < 20; shallow (max level 1); 29% zeros (sparse fields),2,census_format_paired,,,14,14,1,1.0,0.429,0,0,1,4,0.286,1.0,0,0.0,3,1.0,3
+1000032,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (86%); shallow (max level 2)] warehouse=[large values (max 6569); 77% cords have subsidiaries],4,deep_hierarchical_grouped,,,143,56,2,1.0,0.893,0,0,421,6569,0.018,0.054,1,0.768,2,0.857,3
+1000033,census-like,medium,fixed 3-cord color groups (88%); 90% values < 20; shallow (max level 2); 20% zeros (sparse fields),2,census_format_paired,,,68,50,2,1.0,0.9,0,0,3,201,0.2,0.9,0,0.36,3,0.875,2
+1000034,unclassified,low,weak signals: 85% values < 20; shallow (max level 2); 45% cords have subsidiaries,5,deep_sparse_mixed,,,100,65,2,1.0,0.985,0,0,6,39,0.031,0.846,0,0.446,0,0.0,9
+1000035,census-like,medium,fixed 3-cord color groups (100%); 100% values < 20; shallow (max level 2); 33% zeros (sparse fields),2,census_format_paired,,,36,18,2,1.0,0.722,0,0,8,16,0.333,1.0,0,1.0,3,1.0,2
+1000036,census-like,medium,100% values < 20; shallow (max level 1); 45% zeros (sparse fields),2,census_format_paired,,,20,20,1,1.0,0.55,0,0,3,16,0.45,1.0,0,0.0,0,0.0,4
+1000037,census-like,medium,fixed 2-cord color groups (85%); 96% values < 20; shallow (max level 2),5,deep_sparse_mixed,Nazca,,37,27,2,1.0,0.926,0,0,1,37,0.074,0.963,0,0.148,2,0.846,4
+1000038,unclassified,low,weak signals: shallow (max level 2); 100% cords have subsidiaries,5,deep_sparse_mixed,Nazca,,5,2,2,1.0,1.0,0,0,1,1,0.5,1.0,0,1.0,0,0.0,1
+1000039,census-like,medium,100% values < 20; shallow (max level 1); 27% zeros (sparse fields),2,census_format_paired,Pachacamac,,64,64,1,1.0,1.0,0,0,1,5,0.266,1.0,0,0.0,0,0.0,7
+1000040,unclassified,low,weak signals: 95% values < 20; shallow (max level 2),5,deep_sparse_mixed,Between Ica and Pisco,,101,80,2,0.975,0.762,2,0,0,129,0.769,0.949,0,0.15,0,0.0,6
+1000041,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,Pachacamac,,48,48,1,1.0,0.938,0,0,223,755,0.062,0.229,0,0.0,0,0.0,3
+1000042,census-like,medium,fixed 2-cord color groups (85%); 89% values < 20; shallow (max level 2),2,census_format_paired,Ica,,73,66,2,1.0,1.0,0,0,5,259,0.061,0.894,0,0.106,2,0.848,4
+1000043,census-like,medium,fixed 2-cord color groups (75%); 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,Pachacamac,,21,9,2,1.0,0.0,0,0,0,10,0.667,1.0,0,1.0,2,0.75,4
+1000044,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,Pachacamac,,28,16,2,1.0,0.0,0,0,0,10,0.938,1.0,0,0.75,2,1.0,5
+1000046,census-like,medium,fixed 4-cord color groups (100%); 89% values < 20; shallow (max level 2),2,census_format_paired,Pachacamac,,20,18,2,1.0,0.111,0,0,0,26,0.889,0.889,0,0.056,4,1.0,2
+1000047,unclassified,low,weak signals: shallow (max level 2); large values (max 3561); 65% cords have subsidiaries,4,deep_hierarchical_grouped,Ica,,71,43,2,1.0,0.837,0,0,162,3561,0.116,0.163,1,0.651,0,0.0,4
+1000048,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1); large values (max 35577),3,large_value_flat,Pachacamac,"""Central Coast, Peru""",21,21,1,1.0,0.952,0,20,2247,35577,0.0,0.0,1,0.0,2,1.0,1
+1000049,census-like,medium,fixed 2-cord color groups (100%); shallow (max level 2); 17% zeros (sparse fields),2,census_format_paired,Ica,,22,12,2,1.0,1.0,0,0,21,65,0.167,0.5,0,0.75,2,1.0,1
+1000050,unclassified,low,weak signals: shallow (max level 2); 53% zeros (sparse fields),5,deep_sparse_mixed,Marquez,,54,49,2,1.0,0.612,0,0,0,834,0.531,0.633,0,0.102,0,0.0,6
+1000051,census-like,medium,71% values < 20; shallow (max level 1); 54% zeros (sparse fields),2,census_format_paired,Marquez,,29,29,1,0.966,0.517,1,0,0,215,0.536,0.714,0,0.0,0,0.0,4
+1000052,unclassified,medium,mixed signals: census=[100% values < 20; 32% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 21% cords have subsidiaries],5,deep_sparse_mixed,Between Ica and Pisco,,42,34,3,1.0,1.0,0,0,2,17,0.324,1.0,0,0.206,0,0.0,2
+1000053,census-like,medium,82% values < 20; shallow (max level 1); 58% zeros (sparse fields),5,deep_sparse_mixed,Ica,,287,287,1,1.0,0.432,0,0,0,251,0.582,0.822,0,0.0,0,0.0,10
+1000054,census-like,medium,fixed 2-cord color groups (100%); 90% values < 20; shallow (max level 1),2,census_format_paired,Pachacamac,,20,20,1,1.0,0.95,0,0,9,167,0.1,0.9,0,0.0,2,1.0,1
+1000055,unclassified,low,weak signals: 86% values < 20; shallow (max level 2); 57% cords have subsidiaries,5,deep_sparse_mixed,Pachacamac,,11,7,2,1.0,0.143,0,0,0,675,0.714,0.857,0,0.571,0,0.0,3
+1000056,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),5,deep_sparse_mixed,Pachacamac,,42,42,1,1.0,0.976,0,0,0,0,1.0,1.0,0,0.0,0,0.0,7
+1000057,unclassified,low,weak signals: shallow (max level 1); 40% zeros (sparse fields),3,large_value_flat,Between Ica and Pisco,,163,163,1,1.0,0.914,0,0,19,256,0.399,0.515,0,0.0,2,0.691,5
+1000058,census-like,medium,fixed 2-cord color groups (71%); 77% values < 20; shallow (max level 2),2,census_format_paired,Between Ica and Pisco,,53,35,2,1.0,0.771,0,0,12,401,0.029,0.771,0,0.457,2,0.706,3
+1000059,unclassified,low,weak signals: shallow (max level 2); large values (max 1001),2,census_format_paired,Between Ica and Pisco,,15,13,2,1.0,0.615,0,0,16,1001,0.077,0.692,1,0.154,2,0.667,4
+1000060,unclassified,low,weak signals: 77% values < 20; deep hierarchy (max level 3); 100% cords have subsidiaries,5,deep_sparse_mixed,Between Ica and Pisco,,27,13,3,1.0,0.769,0,0,3,901,0.077,0.769,0,1.0,0,0.0,2
+1000061,unclassified,low,weak signals: deep hierarchy (max level 3); 100% cords have subsidiaries,2,census_format_paired,Ica,,7,2,3,1.0,0.5,0,0,10,10,0.5,1.0,0,1.0,0,0.0,2
+1000062,unclassified,low,weak signals: deep hierarchy (max level 3); 200% cords have subsidiaries,2,census_format_paired,Ica,,7,1,3,1.0,0.0,0,10,10,10,0.0,1.0,0,2.0,0,0.0,1
+1000063,census-like,medium,fixed 2-cord color groups (82%); 84% values < 20; shallow (max level 2),4,deep_hierarchical_grouped,Between Ica and Pisco,,357,339,2,1.0,0.887,0,0,0,234,0.64,0.84,0,0.053,2,0.82,10
+1000064,census-like,medium,100% values < 20; shallow (max level 1); 48% zeros (sparse fields),2,census_format_paired,Between Ica and Pisco,,23,23,1,1.0,0.696,0,0,1,15,0.478,1.0,0,0.0,0,0.0,6
+1000065,census-like,medium,fixed 2-cord color groups (78%); 100% values < 20; shallow (max level 1),2,census_format_paired,Ica,,101,101,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,2,0.78,3
+1000066,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1); 29% zeros (sparse fields),2,census_format_paired,Ica,,7,7,1,1.0,0.857,0,0,7,9,0.286,1.0,0,0.0,2,1.0,1
+1000067,census-like,medium,80% values < 20; shallow (max level 2); 20% zeros (sparse fields),2,census_format_paired,Ica,,13,10,2,1.0,0.7,0,0,11,36,0.2,0.8,0,0.1,2,0.6,2
+1000068,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,Ica,,8,8,1,1.0,1.0,0,0,2,5,0.125,1.0,0,0.0,2,1.0,1
+1000069,unclassified,low,weak signals: shallow (max level 2),2,census_format_paired,Ica,,6,5,2,1.0,0.4,0,0,0,45,0.6,0.6,0,0.2,0,0.0,3
+1000070,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (100%); shallow (max level 2)] warehouse=[large values (max 5726); 22% cords have subsidiaries],3,large_value_flat,Ica,,11,9,2,1.0,0.889,0,30,581,5726,0.0,0.0,1,0.222,2,1.0,2
+1000071,unclassified,low,weak signals: fixed 2-cord color groups (71%); shallow (max level 1),3,large_value_flat,Ica,,55,48,1,1.0,1.0,0,0,236,663,0.125,0.125,0,0.0,2,0.708,10
+1000072,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,Ica,,13,13,1,1.0,0.923,0,0,26,84,0.077,0.462,0,0.0,0,0.0,3
+1000073,unclassified,low,weak signals: 82% values < 20; shallow (max level 1),2,census_format_paired,Ica,,11,11,1,1.0,0.818,0,1,5,429,0.0,0.818,0,0.0,0,0.0,3
+1000074,census-like,medium,fixed 2-cord color groups (86%); shallow (max level 2); 40% zeros (sparse fields),3,large_value_flat,Pachacamac,,20,15,2,1.0,0.733,0,0,60,935,0.4,0.4,0,0.067,2,0.857,2
+1000075,unclassified,low,weak signals: shallow (max level 2); large values (max 49676); 57% cords have subsidiaries,3,large_value_flat,Pachacamac,,11,7,2,1.0,0.571,0,0,1450,49676,0.143,0.143,1,0.571,0,0.0,6
+1000076,unclassified,low,weak signals: shallow (max level 2); large values (max 43372),3,large_value_flat,Ica,,36,32,2,1.0,0.812,0,88,1862,43372,0.0,0.0,1,0.125,0,0.0,9
+1000077,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,Pachacamac,,281,280,2,1.0,0.996,0,0,0,17,0.932,1.0,0,0.004,0,0.0,3
+1000078,census-like,medium,fixed 2-cord color groups (100%); shallow (max level 2); 38% zeros (sparse fields),3,large_value_flat,Lima,,9,8,2,1.0,0.625,0,0,55,462,0.375,0.375,0,0.125,2,1.0,1
+1000079,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (75%); shallow (max level 2); 41% zeros (sparse fields)] warehouse=[large values (max 1575); 31% cords have subsidiaries],4,deep_hierarchical_grouped,Ica,,94,70,2,1.0,0.643,0,0,11,1575,0.414,0.571,1,0.314,2,0.75,8
+1000080,census-like,medium,77% values < 20; shallow (max level 1); 51% zeros (sparse fields),2,census_format_paired,Marquez,,35,35,1,1.0,0.571,0,0,0,366,0.514,0.771,0,0.0,2,0.588,3
+1000081,census-like,medium,fixed 2-cord color groups (73%); shallow (max level 2); 30% zeros (sparse fields),3,large_value_flat,Marquez,,28,23,2,1.0,0.348,0,0,30,972,0.304,0.435,0,0.174,2,0.727,3
+1000082,unclassified,low,weak signals: fixed 3-cord color groups (100%); shallow (max level 1); large values (max 31110),3,large_value_flat,Pachacamac,,16,16,1,1.0,0.875,0,0,3332,31110,0.062,0.062,1,0.0,3,1.0,2
+1000083,unclassified,medium,mixed signals: census=[81% values < 20; 55% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 39% cords have subsidiaries],5,deep_sparse_mixed,Ica,,157,104,3,1.0,0.577,0,0,0,214,0.548,0.808,0,0.394,2,0.623,11
+1000084,unclassified,low,weak signals: shallow (max level 1); 17% zeros (sparse fields),3,large_value_flat,Nazca,,6,6,1,1.0,1.0,0,0,45,175,0.167,0.333,0,0.0,2,0.667,2
+1000085,census-like,medium,93% values < 20; shallow (max level 2); 58% zeros (sparse fields),4,deep_hierarchical_grouped,Nazca,,289,269,2,1.0,0.933,0,0,0,2968,0.576,0.933,1,0.074,2,0.583,14
+1000086,unclassified,low,weak signals: shallow (max level 1); large values (max 4778),3,large_value_flat,Ica,,14,14,1,1.0,0.929,0,158,1475,4778,0.0,0.0,1,0.0,0,0.0,6
+1000087,unclassified,low,weak signals: 94% values < 20; shallow (max level 2); 75% cords have subsidiaries,5,deep_sparse_mixed,near Lima,,28,16,2,1.0,1.0,0,0,2,37,0.125,0.938,0,0.75,0,0.0,11
+1000088,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,near Lima,,195,195,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,0
+1000089,unclassified,low,weak signals: shallow (max level 2); 21% zeros (sparse fields); 97% cords have subsidiaries,4,deep_hierarchical_grouped,Pachacamac,,287,146,2,1.0,0.945,0,0,33,343,0.205,0.342,0,0.966,2,0.662,3
+1000090,census-like,medium,91% values < 20; shallow (max level 2); 55% zeros (sparse fields),2,census_format_paired,Marquez,,15,11,2,1.0,0.818,0,0,0,25,0.545,0.909,0,0.182,0,0.0,3
+1000091,census-like,medium,77% values < 20; shallow (max level 2); 49% zeros (sparse fields),5,deep_sparse_mixed,Marquez,,49,47,2,1.0,0.638,0,0,2,145,0.489,0.766,0,0.043,0,0.0,8
+1000092,census-like,medium,85% values < 20; shallow (max level 1); 46% zeros (sparse fields),2,census_format_paired,Pachacamac,,13,13,1,1.0,0.923,0,0,6,94,0.462,0.846,0,0.0,0,0.0,2
+1000093,census-like,medium,73% values < 20; shallow (max level 2); 18% zeros (sparse fields),3,large_value_flat,Ica,,23,22,2,1.0,0.864,0,0,9,425,0.182,0.727,0,0.045,0,0.0,5
+1000094,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (81%); 23% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 1402); 47% cords have subsidiaries],4,deep_hierarchical_grouped,Nazca,,285,181,3,1.0,0.818,0,0,16,1402,0.232,0.569,1,0.47,2,0.811,5
+1000096,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (73%); 90% values < 20] warehouse=[deep hierarchy (max level 3); large values (max 13000)],4,deep_hierarchical_grouped,Lluta Valley,,1831,1650,3,0.993,0.927,2,0,0,13000,0.779,0.896,1,0.083,2,0.727,19
+1000097,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (73%); 74% values < 20; 30% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 39% cords have subsidiaries],2,census_format_paired,,,87,54,3,1.0,0.778,0,0,13,158,0.296,0.741,0,0.389,2,0.733,4
+1000098,unclassified,low,weak signals: 97% values < 20; shallow (max level 2); 30% cords have subsidiaries,5,deep_sparse_mixed,Nazca,,49,33,2,1.0,1.0,0,0,0,21,0.727,0.97,0,0.303,0,0.0,2
+1000099,census-like,medium,91% values < 20; shallow (max level 1); 21% zeros (sparse fields),2,census_format_paired,,,43,43,1,1.0,0.953,0,0,3,32,0.209,0.907,0,0.0,0,0.0,3
+1000100,census-like,medium,72% values < 20; shallow (max level 1); 16% zeros (sparse fields),2,census_format_paired,,,25,25,1,1.0,0.92,0,0,6,367,0.16,0.72,0,0.0,0,0.0,7
+1000101,census-like,medium,fixed 2-cord color groups (82%); shallow (max level 2); 18% zeros (sparse fields),3,large_value_flat,"""La puntilla, between Paracas and Pisco""",,28,22,2,1.0,0.273,0,0,107,2011,0.182,0.273,1,0.136,2,0.818,3
+1000103,census-like,medium,fixed 2-cord color groups (74%); 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,Nazca,,541,415,2,0.997,0.993,1,0,0,4,0.615,1.0,0,0.275,2,0.74,3
+1000105,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,12,12,1,1.0,0.917,0,0,0,15,0.667,1.0,0,0.0,2,0.667,3
+1000106,census-like,medium,100% values < 20; shallow (max level 1); 22% zeros (sparse fields),2,census_format_paired,,,18,18,1,1.0,0.778,0,0,3,9,0.222,1.0,0,0.0,0,0.0,6
+1000107,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,15,15,1,1.0,1.0,0,0,1,3,0.067,1.0,0,0.0,0,0.0,2
+1000108,census-like,medium,92% values < 20; shallow (max level 1); 16% zeros (sparse fields),2,census_format_paired,,,25,25,1,1.0,0.92,0,0,2,36,0.16,0.92,0,0.0,0,0.0,3
+1000109,unclassified,low,weak signals: deep hierarchy (max level 3); 75% cords have subsidiaries,3,large_value_flat,,,10,4,3,1.0,1.0,0,2,32,47,0.0,0.5,0,0.75,0,0.0,4
+1000110,unclassified,low,weak signals: 95% values < 20; shallow (max level 1),2,census_format_paired,,,21,21,1,1.0,1.0,0,0,6,47,0.095,0.952,0,0.0,0,0.0,3
+1000111,unclassified,low,weak signals: 78% values < 20; shallow (max level 2),5,deep_sparse_mixed,,,11,9,2,1.0,1.0,0,0,0,37,0.667,0.778,0,0.111,0,0.0,3
+1000112,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,Chuquitanta,,4,4,1,1.0,1.0,0,6,28,54,0.0,0.25,0,0.0,0,0.0,4
+1000113,unclassified,low,weak signals: shallow (max level 1); 43% zeros (sparse fields),3,large_value_flat,Ica,,35,35,1,1.0,0.2,0,0,10,300,0.429,0.6,0,0.0,0,0.0,6
+1000114,unclassified,low,weak signals: 85% values < 20; shallow (max level 2),2,census_format_paired,Pachacamac,,14,13,2,1.0,0.462,0,0,0,30,0.692,0.846,0,0.077,0,0.0,2
+1000115,unclassified,low,weak signals: fixed 2-cord color groups (72%); shallow (max level 2),2,census_format_paired,Nazca,,190,180,2,1.0,0.878,0,0,15,114,0.122,0.661,0,0.056,2,0.716,4
+1000116,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1),3,large_value_flat,Ica,,20,20,1,1.0,0.9,0,0,22,24,0.1,0.1,0,0.0,2,1.0,1
+1000117,census-like,medium,fixed 2-cord color groups (83%); 100% values < 20; shallow (max level 2); 17% zeros (sparse fields),2,census_format_paired,Ica,,18,12,2,1.0,0.917,0,0,13,15,0.167,1.0,0,0.5,2,0.833,2
+1000118,unclassified,low,weak signals: shallow (max level 1); large values (max 97357),3,large_value_flat,Ica,,30,30,1,1.0,0.833,0,3,994,97357,0.0,0.1,1,0.0,0,0.0,5
+1000119,unclassified,low,weak signals: shallow (max level 1); 23% zeros (sparse fields),3,large_value_flat,Pachacamac,,62,62,1,1.0,0.839,0,0,51,832,0.226,0.258,0,0.0,0,0.0,3
+1000120,census-like,medium,74% values < 20; shallow (max level 2); 22% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,,90,88,2,1.0,0.614,0,0,4,1498,0.216,0.739,1,0.023,0,0.0,5
+1000121,census-like,medium,fixed 2-cord color groups (93%); 99% values < 20; shallow (max level 2); 15% zeros (sparse fields),2,census_format_paired,Ica,,123,110,2,1.0,0.982,0,0,4,64,0.155,0.991,0,0.118,2,0.927,3
+1000122,unclassified,low,weak signals: shallow (max level 1); 39% zeros (sparse fields),3,large_value_flat,Ocucaje,,18,18,1,1.0,0.611,0,0,23,385,0.389,0.389,0,0.0,2,0.556,3
+1000123,unclassified,low,weak signals: shallow (max level 1); large values (max 1874),3,large_value_flat,Ocucaje,,20,20,1,1.0,0.85,0,0,371,1874,0.05,0.05,1,0.0,0,0.0,5
+1000124,unclassified,low,weak signals: shallow (max level 1); 25% zeros (sparse fields); large values (max 21243),3,large_value_flat,Ocucaje,,112,112,1,1.0,0.321,0,0,75,21243,0.25,0.33,1,0.0,0,0.0,6
+1000125,warehouse-like,medium,deep hierarchy (max level 3); large values (max 1501); 44% cords have subsidiaries,4,deep_hierarchical_grouped,Ica,,41,27,3,1.0,0.741,0,0,63,1501,0.148,0.259,1,0.444,0,0.0,4
+1000126,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (82%); 91% values < 20; 22% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 78% cords have subsidiaries],2,census_format_paired,Pachacamac,,47,23,3,1.0,0.957,0,0,5,26,0.217,0.913,0,0.783,2,0.818,2
+1000127,unclassified,low,weak signals: shallow (max level 2); 25% zeros (sparse fields); 29% cords have subsidiaries,4,deep_hierarchical_grouped,Ica,,118,80,2,1.0,0.85,0,0,10,853,0.25,0.55,0,0.287,0,0.0,14
+1000128,unclassified,low,weak signals: 90% values < 20; shallow (max level 2); 71% cords have subsidiaries,5,deep_sparse_mixed,,,40,21,2,1.0,0.952,0,0,5,46,0.095,0.905,0,0.714,0,0.0,4
+1000129,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,near Lima,,3,3,1,1.0,1.0,0,7,18,23,0.0,0.667,0,0.0,0,0.0,2
+1000130,unclassified,low,weak signals: 100% values < 20; shallow (max level 2); 50% cords have subsidiaries,2,census_format_paired,near Lima,,9,6,2,1.0,1.0,0,2,6,8,0.0,1.0,0,0.5,0,0.0,3
+1000131,unclassified,low,weak signals: 78% values < 20; shallow (max level 1),5,deep_sparse_mixed,Pachacamac,,65,65,1,1.0,0.215,0,0,0,52,0.723,0.785,0,0.0,0,0.0,4
+1000132,census-like,medium,fixed 2-cord color groups (100%); 94% values < 20; shallow (max level 2); 39% zeros (sparse fields),2,census_format_paired,,,34,18,2,1.0,0.944,0,0,1,44,0.389,0.944,0,0.889,2,1.0,1
+1000133,census-like,medium,fixed 2-cord color groups (100%); 94% values < 20; shallow (max level 1); 50% zeros (sparse fields),2,census_format_paired,Pachacamac,,18,18,1,1.0,0.833,0,0,3,77,0.5,0.944,0,0.0,2,1.0,2
+1000134,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1); 25% zeros (sparse fields),2,census_format_paired,Ica,,8,8,1,1.0,0.75,0,0,17,17,0.25,1.0,0,0.0,2,1.0,1
+1000135,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,Ica,,16,16,1,1.0,1.0,0,0,4,8,0.062,1.0,0,0.0,0,0.0,4
+1000136,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,Ica,,5,5,1,1.0,0.8,0,0,17,218,0.4,0.6,0,0.0,0,0.0,2
+1000137,census-like,medium,96% values < 20; shallow (max level 2); 15% zeros (sparse fields),2,census_format_paired,Pachacamac,,27,26,2,1.0,1.0,0,0,5,21,0.154,0.962,0,0.038,2,0.538,2
+1000138,census-like,medium,fixed 2-cord color groups (100%); 77% values < 20; shallow (max level 2),2,census_format_paired,Ica,,33,22,2,1.0,0.864,0,0,8,55,0.136,0.773,0,0.455,2,1.0,2
+1000139,unclassified,low,weak signals: shallow (max level 2); 42% zeros (sparse fields),2,census_format_paired,Pachacamac,,21,19,2,1.0,0.895,0,0,6,157,0.421,0.684,0,0.105,0,0.0,4
+1000140,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (70%); 94% values < 20] warehouse=[deep hierarchy (max level 3); 40% cords have subsidiaries],4,deep_hierarchical_grouped,Ica,,362,222,3,1.0,0.973,0,0,0,204,0.716,0.937,0,0.401,2,0.703,7
+1000141,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1),3,large_value_flat,Pachacamac,,9,9,1,1.0,1.0,0,0,168,227,0.111,0.111,0,0.0,2,1.0,2
+1000142,unclassified,low,weak signals: 89% values < 20; shallow (max level 1),5,deep_sparse_mixed,,,18,18,1,1.0,0.278,0,0,0,66,0.778,0.889,0,0.0,0,0.0,8
+1000143,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,30,30,1,0.967,0.933,1,0,3,6,0.034,1.0,0,0.0,0,0.0,3
+1000144,unclassified,medium,mixed signals: census=[72% values < 20; 52% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 11544); 24% cords have subsidiaries],4,deep_hierarchical_grouped,Pachacamac,,125,101,3,1.0,0.683,0,0,0,11544,0.525,0.723,1,0.238,0,0.0,12
+1000145,census-like,medium,78% values < 20; shallow (max level 2); 26% zeros (sparse fields),2,census_format_paired,Ica,,24,23,2,1.0,0.739,0,0,12,42,0.261,0.783,0,0.043,0,0.0,8
+1000146,warehouse-like,medium,deep hierarchy (max level 4); large values (max 1440); 78% cords have subsidiaries,2,census_format_paired,Pachacamac,,59,32,4,1.0,0.188,0,0,3,1440,0.469,0.656,1,0.781,2,0.588,5
+1000147,unclassified,medium,mixed signals: census=[72% values < 20; 45% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); 48% cords have subsidiaries],4,deep_hierarchical_grouped,Pachacamac,,338,224,4,1.0,0.701,0,0,3,445,0.451,0.723,0,0.478,0,0.0,5
+1000148,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (75%); 82% values < 20] warehouse=[deep hierarchy (max level 3); large values (max 1301); 23% cords have subsidiaries],4,deep_hierarchical_grouped,Nazca,,303,219,3,1.0,0.941,0,0,0,1301,0.616,0.822,1,0.228,2,0.752,4
+1000149,census-like,medium,fixed 2-cord color groups (100%); shallow (max level 1); 20% zeros (sparse fields),3,large_value_flat,near Lima,,15,15,1,1.0,0.467,0,0,24,2013,0.2,0.333,1,0.0,2,1.0,2
+1000150,census-like,medium,93% values < 20; shallow (max level 2); 48% zeros (sparse fields),2,census_format_paired,near Lima,,30,29,2,1.0,0.517,0,0,1,335,0.483,0.931,0,0.034,0,0.0,4
+1000151,unclassified,low,weak signals: shallow (max level 2); 37% zeros (sparse fields); large values (max 3424),3,large_value_flat,Ica,,28,27,2,1.0,0.593,0,0,11,3424,0.37,0.519,1,0.037,0,0.0,8
+1000152,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (100%); shallow (max level 2)] warehouse=[large values (max 3765); 22% cords have subsidiaries],3,large_value_flat,Ica,,35,27,2,1.0,0.741,0,0,184,3765,0.148,0.222,1,0.222,2,1.0,3
+1000154,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,,,5,5,1,1.0,0.6,0,0,2,2,0.4,1.0,0,0.0,0,0.0,5
+1000155,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,,,1,1,1,1.0,0.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,1
+1000156,unclassified,low,weak signals: shallow (max level 2); 75% cords have subsidiaries,3,large_value_flat,,,7,4,2,1.0,0.5,0,4,55,805,0.0,0.25,0,0.75,0,0.0,2
+1000157,unclassified,low,weak signals: 89% values < 20; shallow (max level 1),2,census_format_paired,,,9,9,1,1.0,0.778,0,0,4,25,0.111,0.889,0,0.0,0,0.0,3
+1000158,warehouse-like,medium,deep hierarchy (max level 3); large values (max 1604); 26% cords have subsidiaries,5,deep_sparse_mixed,,,30,23,3,1.0,0.696,0,0,3,1604,0.13,0.783,1,0.261,0,0.0,13
+1000159,census-like,medium,97% values < 20; shallow (max level 2); 28% zeros (sparse fields),5,deep_sparse_mixed,,,64,32,2,1.0,0.906,0,0,1,55,0.281,0.969,0,0.656,0,0.0,7
+1000160,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,Pachacamac,,3,3,1,1.0,1.0,0,13,67,132,0.0,0.333,0,0.0,0,0.0,0
+1000161,unclassified,low,weak signals: shallow (max level 1); 17% zeros (sparse fields),3,large_value_flat,Pachacamac,,12,12,1,1.0,0.833,0,0,37,134,0.167,0.25,0,0.0,0,0.0,3
+1000162,census-like,medium,91% values < 20; shallow (max level 2); 26% zeros (sparse fields),2,census_format_paired,Pachacamac,,35,23,2,1.0,0.87,0,0,4,37,0.261,0.913,0,0.522,2,0.636,2
+1000163,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,,,19,19,1,1.0,1.0,0,2,4,5,0.0,1.0,0,0.0,2,1.0,1
+1000164,unclassified,low,weak signals: shallow (max level 2); 18% zeros (sparse fields),3,large_value_flat,,,86,73,2,1.0,0.877,0,0,25,242,0.178,0.425,0,0.014,0,0.0,12
+1000165,unclassified,low,weak signals: 100% values < 20; shallow (max level 2); 73% cords have subsidiaries,5,deep_sparse_mixed,probably Central Coast Late Period,,64,37,2,1.0,0.757,0,0,2,10,0.108,1.0,0,0.73,0,0.0,3
+1000166,census-like,medium,92% values < 20; shallow (max level 1); 28% zeros (sparse fields),2,census_format_paired,,,28,25,1,1.0,0.92,0,0,3,38,0.28,0.92,0,0.0,2,0.583,4
+1000167,census-like,medium,fixed 2-cord color groups (100%); shallow (max level 2); 40% zeros (sparse fields),2,census_format_paired,,,24,15,2,1.0,0.867,0,0,25,64,0.4,0.4,0,0.6,2,1.0,1
+1000168,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,,,3,3,1,1.0,1.0,0,23,23,23,0.0,0.0,0,0.0,0,0.0,1
+1000169,census-like,medium,fixed 6-cord color groups (100%); 100% values < 20; shallow (max level 1); 45% zeros (sparse fields),2,census_format_paired,Hacienda Ullujalla y Callengo,,20,20,1,1.0,0.95,0,0,1,4,0.45,1.0,0,0.0,6,1.0,2
+1000170,census-like,medium,fixed 2-cord color groups (90%); 100% values < 20; shallow (max level 2); 40% zeros (sparse fields),2,census_format_paired,Hacienda Ullujalla y Callengo,,49,20,2,1.0,1.0,0,0,1,2,0.4,1.0,0,0.95,2,0.9,2
+1000171,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,,,15,15,1,1.0,1.0,0,1,4,8,0.0,1.0,0,0.0,2,1.0,3
+1000172,census-like,medium,100% values < 20; shallow (max level 1); 16% zeros (sparse fields),2,census_format_paired,"""Hacienda Copara, Nazca""","""South Coast, Peru""",27,27,1,0.926,0.926,2,0,3,9,0.16,1.0,0,0.0,0,0.0,4
+1000173,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1); 25% zeros (sparse fields),2,census_format_paired,,,8,8,1,1.0,0.75,0,0,9,13,0.25,1.0,0,0.0,2,1.0,2
+1000174,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,"Rancho San Juan, Ica Valley",,25,25,1,1.0,0.8,0,0,0,18,0.96,1.0,0,0.0,0,0.0,0
+1000176,census-like,medium,97% values < 20; shallow (max level 1); 51% zeros (sparse fields),2,census_format_paired,,,38,38,1,0.974,0.947,1,0,0,110,0.514,0.973,0,0.0,0,0.0,3
+1000177,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2); 25% zeros (sparse fields),5,deep_sparse_mixed,,,23,8,2,1.0,1.0,0,0,4,7,0.25,1.0,0,1.5,2,1.0,1
+1000178,census-like,medium,100% values < 20; shallow (max level 2); 31% zeros (sparse fields),5,deep_sparse_mixed,,,32,16,2,1.0,0.812,0,0,7,15,0.312,1.0,0,1.0,0,0.0,2
+1000179,unclassified,low,weak signals: shallow (max level 2); 55% zeros (sparse fields); 24% cords have subsidiaries,5,deep_sparse_mixed,Hacienda Ullujalla y Callengo,,26,21,2,0.952,0.095,1,0,0,450,0.55,0.6,0,0.238,0,0.0,8
+1000180,unclassified,low,weak signals: 98% values < 20; shallow (max level 2),2,census_format_paired,,,105,85,2,1.0,0.988,0,0,0,24,0.659,0.976,0,0.165,2,0.528,2
+1000182,unclassified,low,weak signals: shallow (max level 1); large values (max 2427),3,large_value_flat,Hacienda Ullujalla y Callengo,,3,3,1,1.0,1.0,0,734,1421,2427,0.0,0.0,1,0.0,0,0.0,2
+1000183,unclassified,low,weak signals: 96% values < 20; deep hierarchy (max level 3),5,deep_sparse_mixed,,,589,557,3,1.0,0.993,0,0,0,71,0.63,0.963,0,0.054,0,0.0,7
+1000184,census-like,medium,99% values < 20; shallow (max level 1); 60% zeros (sparse fields),2,census_format_paired,,,90,89,1,1.0,0.921,0,0,0,61,0.596,0.989,0,0.0,2,0.682,10
+1000185,warehouse-like,medium,deep hierarchy (max level 3); large values (max 11110); 79% cords have subsidiaries,4,deep_hierarchical_grouped,,,75,42,3,0.976,0.024,1,0,550,11110,0.098,0.244,1,0.786,2,0.524,3
+1000186,census-like,medium,100% values < 20; shallow (max level 1); 25% zeros (sparse fields),2,census_format_paired,,,12,12,1,1.0,1.0,0,0,1,1,0.25,1.0,0,0.0,0,0.0,5
+1000187,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),2,census_format_paired,,,11,7,2,1.0,0.714,0,0,2,3,0.143,1.0,0,0.143,0,0.0,3
+1000188,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2); 20% zeros (sparse fields),2,census_format_paired,,,39,20,2,1.0,0.95,0,0,1,7,0.2,1.0,0,0.95,2,1.0,1
+1000189,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,,,10,9,2,1.0,0.0,0,0,0,0,1.0,1.0,0,0.111,0,0.0,2
+1000190,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1); 56% zeros (sparse fields),2,census_format_paired,,,9,9,1,1.0,0.556,0,0,0,7,0.556,1.0,0,0.0,2,1.0,1
+1000191,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,,,10,10,1,1.0,0.9,0,0,37,44,0.1,0.3,0,0.0,0,0.0,3
+1000192,unclassified,low,weak signals: 93% values < 20; shallow (max level 2); 22% cords have subsidiaries,5,deep_sparse_mixed,,,75,54,2,1.0,0.759,0,0,8,32,0.13,0.926,0,0.222,0,0.0,8
+1000194,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),2,census_format_paired,,,8,7,2,1.0,0.429,0,0,0,0,1.0,1.0,0,0.143,2,0.667,3
+1000195,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,,,3,3,1,1.0,0.667,0,0,0,1,0.667,1.0,0,0.0,0,0.0,3
+1000196,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,,,2,2,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,1
+1000197,census-like,medium,96% values < 20; shallow (max level 2); 43% zeros (sparse fields),2,census_format_paired,,,77,54,2,1.0,0.981,0,0,2,42,0.426,0.963,0,0.389,2,0.519,8
+1000198,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (88%); 90% values < 20] warehouse=[deep hierarchy (max level 3); 107% cords have subsidiaries],2,census_format_paired,,,260,105,3,1.0,0.781,0,0,4,112,0.143,0.905,0,1.067,2,0.885,2
+1000199,census-like,medium,fixed 2-cord color groups (89%); 100% values < 20; shallow (max level 2); 26% zeros (sparse fields),2,census_format_paired,,,28,19,2,1.0,0.947,0,0,1,4,0.263,1.0,0,0.368,2,0.889,2
+1000200,unclassified,low,weak signals: 94% values < 20; shallow (max level 2),2,census_format_paired,,,56,49,2,1.0,0.673,0,0,0,112,0.612,0.939,0,0.122,2,0.542,4
+1000201,warehouse-like,medium,deep hierarchy (max level 4); large values (max 3314); 45% cords have subsidiaries,4,deep_hierarchical_grouped,Aankoop,,143,87,4,1.0,0.678,0,0,4,3314,0.425,0.655,1,0.448,0,0.0,12
+1000204,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,16,16,1,1.0,1.0,0,0,0,17,0.812,1.0,0,0.0,2,0.625,5
+1000205,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,,,4,4,1,1.0,0.75,0,0,26,34,0.25,0.25,0,0.0,0,0.0,1
+1000206,unclassified,low,weak signals: shallow (max level 2); 38% cords have subsidiaries,3,large_value_flat,,,12,8,2,1.0,0.875,0,7,81,314,0.0,0.375,0,0.375,0,0.0,3
+1000207,census-like,medium,92% values < 20; shallow (max level 2); 30% zeros (sparse fields),2,census_format_paired,,,38,37,2,1.0,0.973,0,0,2,34,0.297,0.919,0,0.027,0,0.0,9
+1000208,unclassified,medium,mixed signals: census=[fixed 3-cord color groups (100%); 22% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); 67% cords have subsidiaries],2,census_format_paired,,,45,27,4,1.0,0.889,0,0,46,82,0.222,0.296,0,0.667,3,1.0,2
+1000209,unclassified,medium,mixed signals: census=[97% values < 20; 50% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 59% cords have subsidiaries],5,deep_sparse_mixed,,,56,32,3,1.0,0.5,0,0,1,40,0.5,0.969,0,0.594,0,0.0,6
+1000210,unclassified,low,weak signals: 55% zeros (sparse fields); deep hierarchy (max level 4); 27% cords have subsidiaries,2,census_format_paired,,,14,11,4,1.0,0.818,0,0,0,124,0.545,0.636,0,0.273,3,0.667,5
+1000211,unclassified,low,weak signals: 93% values < 20; shallow (max level 2),2,census_format_paired,,,29,27,2,1.0,0.963,0,0,2,94,0.148,0.926,0,0.037,0,0.0,10
+1000212,census-like,medium,90% values < 20; shallow (max level 2); 35% zeros (sparse fields),2,census_format_paired,,,53,40,2,1.0,0.675,0,0,5,30,0.35,0.9,0,0.25,0,0.0,8
+1000213,census-like,medium,97% values < 20; shallow (max level 1); 31% zeros (sparse fields),2,census_format_paired,,,36,36,1,1.0,0.833,0,0,1,28,0.306,0.972,0,0.0,0,0.0,5
+1000214,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 2); 23% cords have subsidiaries,5,deep_sparse_mixed,Hacienda Ullujalla y Callengo,,45,30,2,1.0,0.933,0,0,15,401,0.133,0.6,0,0.233,2,1.0,4
+1000216,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 2),2,census_format_paired,,,10,9,2,1.0,0.889,0,0,5,54,0.111,0.667,0,0.111,2,1.0,1
+1000217,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,7,7,1,1.0,0.714,0,0,0,1,0.714,1.0,0,0.0,0,0.0,4
+1000218,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,,,5,5,1,1.0,0.8,0,0,28,261,0.2,0.2,0,0.0,0,0.0,3
+1000220,census-like,medium,fixed 2-cord color groups (71%); 93% values < 20; shallow (max level 2),2,census_format_paired,,,16,15,2,1.0,0.333,0,1,2,53,0.0,0.933,0,0.067,2,0.714,3
+1000221,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,33,33,1,1.0,0.697,0,0,2,13,0.121,1.0,0,0.0,0,0.0,5
+1000222,census-like,medium,fixed 2-cord color groups (75%); 100% values < 20; shallow (max level 2),2,census_format_paired,,,40,16,2,1.0,0.875,0,0,5,17,0.062,1.0,0,0.75,2,0.75,6
+1000223,census-like,medium,fixed 2-cord color groups (100%); 79% values < 20; shallow (max level 2),2,census_format_paired,,,31,24,2,1.0,0.917,0,0,7,72,0.083,0.792,0,0.208,2,1.0,1
+1000224,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,,,5,5,1,1.0,0.8,0,0,0,11,0.6,1.0,0,0.0,0,0.0,2
+1000225,unclassified,low,weak signals: fixed 5-cord color groups (100%); shallow (max level 1),2,census_format_paired,,,8,8,1,0.625,0.25,3,3,7,9,0.0,1.0,0,0.0,5,1.0,1
+1000226,census-like,medium,83% values < 20; shallow (max level 1); 33% zeros (sparse fields),2,census_format_paired,,,6,6,1,1.0,0.667,0,0,1,40,0.333,0.833,0,0.0,0,0.0,3
+1000227,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (100%); 100% values < 20; 50% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 250% cords have subsidiaries],2,census_format_paired,Peru,,51,6,3,1.0,1.0,0,0,2,4,0.5,1.0,0,2.5,2,1.0,1
+1000228,census-like,medium,76% values < 20; shallow (max level 1); 42% zeros (sparse fields),2,census_format_paired,Huacho,,45,45,1,1.0,0.644,0,0,1,46,0.422,0.756,0,0.0,0,0.0,3
+1000229,unclassified,low,weak signals: 100% values < 20; shallow (max level 2); 38% cords have subsidiaries,2,census_format_paired,,,80,52,2,1.0,0.962,0,0,2,17,0.135,1.0,0,0.385,2,0.538,3
+1000230,census-like,medium,100% values < 20; shallow (max level 2); 36% zeros (sparse fields),5,deep_sparse_mixed,,,86,61,2,1.0,0.984,0,0,1,9,0.361,1.0,0,0.328,0,0.0,3
+1000231,unclassified,low,weak signals: 98% values < 20; shallow (max level 2),5,deep_sparse_mixed,,,45,42,2,1.0,0.929,0,0,0,689,0.952,0.976,0,0.071,0,0.0,4
+1000232,unclassified,low,weak signals: 100% values < 20; shallow (max level 2); 30% cords have subsidiaries,5,deep_sparse_mixed,Peru,,35,27,2,1.0,0.852,0,0,0,5,0.778,1.0,0,0.296,0,0.0,2
+1000233,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2),2,census_format_paired,Peru,,58,56,2,1.0,0.25,0,1,3,6,0.0,1.0,0,0.018,2,1.0,1
+1000234,unclassified,low,weak signals: 84% values < 20; shallow (max level 1),2,census_format_paired,Peru,,56,56,1,1.0,0.964,0,0,6,189,0.143,0.839,0,0.0,0,0.0,3
+1000236,unclassified,low,weak signals: 96% values < 20; shallow (max level 2),5,deep_sparse_mixed,,,82,78,2,1.0,0.718,0,0,0,336,0.718,0.962,0,0.051,0,0.0,12
+1000238,unclassified,low,weak signals: 55% zeros (sparse fields); deep hierarchy (max level 4); 21% cords have subsidiaries,4,deep_hierarchical_grouped,,,326,238,4,1.0,0.798,0,0,0,714,0.546,0.639,0,0.214,2,0.667,21
+1000239,unclassified,medium,mixed signals: census=[96% values < 20; 20% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 22% cords have subsidiaries],5,deep_sparse_mixed,"""Pueblo Libre, Lima, Peru""",,61,45,3,1.0,0.933,0,0,2,158,0.2,0.956,0,0.222,0,0.0,7
+1000240,unclassified,low,weak signals: 98% values < 20; shallow (max level 1),5,deep_sparse_mixed,"""Pueblo Libre, Lima, Peru""",,47,43,1,1.0,0.023,0,0,0,500,0.953,0.977,0,0.0,0,0.0,12
+1000241,unclassified,low,weak signals: 95% values < 20; shallow (max level 2),5,deep_sparse_mixed,"""Pueblo Libre, Lima, Peru""",,86,76,2,1.0,0.974,0,0,0,378,0.947,0.947,0,0.053,0,0.0,2
+1000242,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1); 33% zeros (sparse fields),2,census_format_paired,Huaquerones,Puruchuco,6,6,1,1.0,0.333,0,0,1,1,0.333,1.0,0,0.0,2,1.0,1
+1000243,unclassified,low,weak signals: shallow (max level 2),3,large_value_flat,Huaquerones,Puruchuco,23,22,2,1.0,0.818,0,0,56,423,0.045,0.364,0,0.045,2,0.545,6
+1000244,unclassified,low,weak signals: 100% values < 20; shallow (max level 2); 33% cords have subsidiaries,5,deep_sparse_mixed,,Puruchuco,25,12,2,1.0,0.917,0,0,0,4,0.833,1.0,0,0.333,0,0.0,2
+1000245,census-like,medium,90% values < 20; shallow (max level 2); 42% zeros (sparse fields),5,deep_sparse_mixed,Huaquerones,Puruchuco,33,32,2,0.969,0.812,1,0,1,44,0.419,0.903,0,0.031,0,0.0,13
+1000246,census-like,medium,fixed 11-cord color groups (100%); shallow (max level 1); 27% zeros (sparse fields),2,census_format_paired,Huaquerones,Puruchuco,41,41,1,1.0,0.976,0,0,6,148,0.268,0.61,0,0.0,11,1.0,1
+1000247,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,Huaquerones,Puruchuco,26,26,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,6
+1000248,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,Huaquerones,Puruchuco,26,26,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,13
+1000249,unclassified,low,weak signals: 97% values < 20; shallow (max level 2),5,deep_sparse_mixed,Huaquerones,Puruchuco,66,61,2,1.0,0.852,0,0,3,22,0.131,0.967,0,0.066,0,0.0,12
+1000250,census-like,medium,96% values < 20; shallow (max level 1); 55% zeros (sparse fields),5,deep_sparse_mixed,,Puruchuco,74,74,1,0.959,0.946,3,0,0,148,0.549,0.958,0,0.0,0,0.0,9
+1000251,census-like,medium,89% values < 20; shallow (max level 2); 15% zeros (sparse fields),5,deep_sparse_mixed,Huaquerones,Puruchuco,79,66,2,1.0,0.939,0,0,1,117,0.152,0.894,0,0.197,0,0.0,14
+1000252,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,Huaquerones,Puruchuco,13,13,1,1.0,1.0,0,0,4,4,0.077,1.0,0,0.0,2,1.0,1
+1000253,census-like,medium,fixed 9-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,Huaquerones,Puruchuco,24,24,1,1.0,0.917,0,1,3,7,0.0,1.0,0,0.0,9,1.0,3
+1000254,census-like,medium,91% values < 20; shallow (max level 1); 36% zeros (sparse fields),2,census_format_paired,Huaquerones,Puruchuco,11,11,1,1.0,0.909,0,0,1,2101,0.364,0.909,1,0.0,0,0.0,7
+1000255,census-like,medium,97% values < 20; shallow (max level 2); 30% zeros (sparse fields),2,census_format_paired,Huaquerones,Puruchuco,31,30,2,1.0,0.8,0,0,3,49,0.3,0.967,0,0.033,0,0.0,5
+1000256,census-like,medium,93% values < 20; shallow (max level 1); 50% zeros (sparse fields),2,census_format_paired,Huaquerones,Puruchuco,14,14,1,1.0,1.0,0,0,1,23,0.5,0.929,0,0.0,0,0.0,4
+1000257,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,Huaquerones,Puruchuco,7,6,2,1.0,1.0,0,0,0,4,0.667,1.0,0,0.167,0,0.0,5
+1000258,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,Huaquerones,Puruchuco,44,44,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,14
+1000259,census-like,medium,95% values < 20; shallow (max level 1); 50% zeros (sparse fields),5,deep_sparse_mixed,,Puruchuco,111,111,1,1.0,0.955,0,0,0,2201,0.505,0.946,1,0.0,0,0.0,7
+1000260,census-like,medium,84% values < 20; shallow (max level 2); 47% zeros (sparse fields),2,census_format_paired,Huaquerones,Puruchuco,35,32,2,1.0,0.938,0,0,1,294,0.469,0.844,0,0.062,0,0.0,8
+1000261,census-like,medium,87% values < 20; shallow (max level 2); 48% zeros (sparse fields),2,census_format_paired,Huaquerones,Puruchuco,35,32,2,0.969,0.906,1,0,1,294,0.484,0.871,0,0.062,0,0.0,7
+1000262,census-like,medium,83% values < 20; shallow (max level 1); 32% zeros (sparse fields),5,deep_sparse_mixed,,Puruchuco,73,73,1,0.986,0.959,1,0,1,12301,0.319,0.833,1,0.0,0,0.0,6
+1000263,census-like,medium,83% values < 20; shallow (max level 2); 34% zeros (sparse fields),5,deep_sparse_mixed,Huaquerones,Puruchuco,74,71,2,0.986,0.986,1,0,1,1236,0.343,0.829,1,0.042,0,0.0,7
+1000264,census-like,medium,100% values < 20; shallow (max level 2); 27% zeros (sparse fields),5,deep_sparse_mixed,Huaquerones,Puruchuco,114,112,2,1.0,0.982,0,0,1,16,0.268,1.0,0,0.018,0,0.0,21
+1000265,unclassified,low,weak signals: shallow (max level 2); large values (max 2716),5,deep_sparse_mixed,,,55,49,2,0.98,0.898,1,0,411,2716,0.021,0.083,1,0.082,0,0.0,4
+1000266,unclassified,low,weak signals: shallow (max level 2); 50% cords have subsidiaries,5,deep_sparse_mixed,,,54,36,2,1.0,0.944,0,0,22,74,0.056,0.5,0,0.5,0,0.0,3
+1000267,unclassified,low,weak signals: shallow (max level 1),5,deep_sparse_mixed,,,61,61,1,1.0,0.934,0,0,16,74,0.066,0.639,0,0.0,0,0.0,4
+1000268,unclassified,low,weak signals: shallow (max level 1),5,deep_sparse_mixed,,,72,72,1,1.0,0.917,0,0,26,311,0.056,0.389,0,0.0,0,0.0,5
+1000269,unclassified,low,weak signals: 84% values < 20; shallow (max level 2); 50% cords have subsidiaries,5,deep_sparse_mixed,,,105,70,2,1.0,0.914,0,0,7,81,0.086,0.843,0,0.5,0,0.0,3
+1000270,census,high,Santa anchor; fixed 2-cord color groups (89%); 78% values < 20; shallow (max level 2); 26% zeros (sparse fields),5,deep_sparse_mixed,Santa,,102,54,2,1.0,0.833,0,0,10,184,0.259,0.778,0,0.5,2,0.889,10
+1000271,census,high,Santa anchor; fixed 2-cord color groups (100%); 92% values < 20; shallow (max level 2); 44% zeros (sparse fields),4,deep_hierarchical_grouped,Santa,,125,90,2,0.989,0.956,1,0,2,73,0.438,0.921,0,0.267,2,1.0,8
+1000272,census,high,Santa anchor; fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2); 18% zeros (sparse fields),2,census_format_paired,Santa,,61,60,2,1.0,1.0,0,0,2,9,0.183,1.0,0,0.017,2,1.0,5
+1000273,census,high,Santa anchor; 97% values < 20; shallow (max level 2); 17% zeros (sparse fields),5,deep_sparse_mixed,Santa,,371,306,2,0.997,0.957,1,0,1,26,0.167,0.97,0,0.193,2,0.54,10
+1000274,census,high,Santa anchor; fixed 2-cord color groups (82%); 78% values < 20; shallow (max level 2),5,deep_sparse_mixed,Santa,,131,108,2,0.991,0.88,1,0,11,172,0.131,0.776,0,0.167,2,0.817,15
+1000275,census,high,Santa anchor; fixed 2-cord color groups (84%); 86% values < 20; shallow (max level 2); 23% zeros (sparse fields),5,deep_sparse_mixed,Santa,,288,206,2,0.99,0.922,2,0,4,71,0.23,0.858,0,0.301,2,0.845,24
+1000276,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,,,8,7,2,1.0,0.0,0,0,0,0,1.0,1.0,0,0.143,0,0.0,7
+1000277,unclassified,low,weak signals: shallow (max level 1); 26% zeros (sparse fields); large values (max 7793),3,large_value_flat,,,39,39,1,1.0,0.897,0,0,39,7793,0.256,0.462,1,0.0,0,0.0,19
+1000279,unclassified,low,weak signals: 86% values < 20; deep hierarchy (max level 6); 283% cords have subsidiaries,4,deep_hierarchical_grouped,Mollepampa,"""Inka, Playa Miller""",588,88,6,0.977,0.875,2,0,0,748,0.721,0.86,0,2.83,2,0.569,9
+1000280,unclassified,low,weak signals: shallow (max level 2); large values (max 7364); 50% cords have subsidiaries,4,deep_hierarchical_grouped,,,273,152,2,1.0,0.836,0,0,81,7364,0.112,0.263,1,0.5,0,0.0,15
+1000283,census-like,medium,fixed 2-cord color groups (73%); 91% values < 20; shallow (max level 2); 41% zeros (sparse fields),2,census_format_paired,,,43,22,2,1.0,1.0,0,0,1,24,0.409,0.909,0,0.409,2,0.727,4
+1000285,unclassified,medium,mixed signals: census=[96% values < 20; 32% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 55% cords have subsidiaries],5,deep_sparse_mixed,,,157,80,3,0.963,0.938,3,0,1,28,0.325,0.961,0,0.55,0,0.0,6
+1000287,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,Nazca,,260,219,2,1.0,0.973,0,0,0,12,0.639,1.0,0,0.164,0,0.0,32
+1000288,census-like,medium,100% values < 20; shallow (max level 2); 38% zeros (sparse fields),2,census_format_paired,Paracas,,16,13,2,1.0,1.0,0,0,1,4,0.385,1.0,0,0.077,0,0.0,7
+1000289,census-like,medium,100% values < 20; shallow (max level 2); 18% zeros (sparse fields),2,census_format_paired,Paracas,,12,11,2,1.0,0.909,0,0,1,8,0.182,1.0,0,0.091,0,0.0,7
+1000290,census-like,medium,100% values < 20; shallow (max level 2); 22% zeros (sparse fields),2,census_format_paired,Paracas,,23,9,2,1.0,0.889,0,0,1,11,0.222,1.0,0,0.111,0,0.0,4
+1000291,census-like,medium,fixed 5-cord color groups (100%); 96% values < 20; shallow (max level 1); 17% zeros (sparse fields),2,census_format_paired,Paracas,,24,24,1,1.0,0.875,0,0,2,33,0.167,0.958,0,0.0,5,1.0,3
+1000292,unclassified,medium,mixed signals: census=[88% values < 20; 42% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); 50% cords have subsidiaries],4,deep_hierarchical_grouped,Nazca,,866,332,4,1.0,0.723,0,0,1,101,0.42,0.88,0,0.503,2,0.673,21
+1000293,warehouse-like,medium,deep hierarchy (max level 3); large values (max 1957); 50% cords have subsidiaries,4,deep_hierarchical_grouped,Paracas,,321,145,3,0.993,0.862,1,0,38,1957,0.097,0.354,1,0.497,2,0.944,10
+1000295,census-like,medium,96% values < 20; shallow (max level 2); 21% zeros (sparse fields),5,deep_sparse_mixed,,,42,28,2,1.0,0.929,0,0,5,54,0.214,0.964,0,0.071,0,0.0,10
+1000296,census-like,medium,82% values < 20; shallow (max level 1); 29% zeros (sparse fields),2,census_format_paired,,,38,38,1,1.0,0.947,0,0,4,45,0.289,0.816,0,0.0,2,0.632,6
+1000297,census-like,medium,fixed 2-cord color groups (100%); 92% values < 20; shallow (max level 1); 33% zeros (sparse fields),2,census_format_paired,,,24,24,1,1.0,0.958,0,0,2,51,0.333,0.917,0,0.0,2,1.0,2
+1000298,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (82%); 100% values < 20; 33% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); 117% cords have subsidiaries],4,deep_hierarchical_grouped,"""Playa Miller #6, Arica, Chile""",,275,58,4,0.897,0.897,6,0,1,4,0.327,1.0,0,1.172,2,0.818,5
+1000299,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 4); 133% cords have subsidiaries,4,deep_hierarchical_grouped,,,256,48,4,0.979,0.917,1,0,0,15,0.787,1.0,0,1.333,2,0.667,6
+1000300,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (89%); 43% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 43001); 48% cords have subsidiaries],4,deep_hierarchical_grouped,Lluta Valley,,89,56,3,1.0,0.732,0,0,5,43001,0.429,0.696,1,0.482,2,0.893,2
+1000301,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (85%); 77% values < 20; 52% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 31001); 42% cords have subsidiaries],4,deep_hierarchical_grouped,Lluta Valley,,105,66,3,1.0,0.788,0,0,0,31001,0.515,0.773,1,0.424,2,0.848,3
+1000302,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (100%); 76% values < 20; 55% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 1201); 51% cords have subsidiaries],4,deep_hierarchical_grouped,Lluta Valley,,100,59,3,0.983,0.729,1,0,0,1201,0.552,0.759,1,0.508,2,1.0,1
+1000303,census-like,medium,fixed 2-cord color groups (86%); 100% values < 20; shallow (max level 2),2,census_format_paired,Atarco,Nazca,17,14,2,1.0,1.0,0,1,1,2,0.0,1.0,0,0.214,2,0.857,2
+1000304,census-like,medium,fixed 2-cord color groups (79%); 99% values < 20; shallow (max level 2); 25% zeros (sparse fields),2,census_format_paired,Atarco,Nazca,91,76,2,1.0,0.987,0,0,1,29,0.25,0.987,0,0.197,2,0.789,2
+1000305,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (100%); 100% values < 20] warehouse=[deep hierarchy (max level 3); 103% cords have subsidiaries],2,census_format_paired,Atarco,Nazca,75,35,3,1.0,1.0,0,0,2,7,0.114,1.0,0,1.029,2,1.0,1
+1000306,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2),2,census_format_paired,Atarco,Nazca,19,10,2,1.0,1.0,0,0,3,3,0.1,1.0,0,0.9,2,1.0,1
+1000307,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2); 20% zeros (sparse fields),2,census_format_paired,Atarco,Nazca,20,10,2,1.0,0.9,0,0,2,4,0.2,1.0,0,1.0,2,1.0,1
+1000309,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2),2,census_format_paired,Atarco,Nazca,42,21,2,1.0,0.952,0,0,3,16,0.048,1.0,0,1.0,2,1.0,1
+1000310,census-like,medium,81% values < 20; shallow (max level 2); 33% zeros (sparse fields),5,deep_sparse_mixed,Peru,,97,89,2,0.944,0.112,5,0,3,101100,0.333,0.81,1,0.09,0,0.0,6
+1000312,census-like,medium,96% values < 20; shallow (max level 1); 20% zeros (sparse fields),2,census_format_paired,,,89,89,1,1.0,0.764,0,0,3,116,0.202,0.955,0,0.0,2,0.636,5
+1000313,census-like,medium,95% values < 20; shallow (max level 2); 17% zeros (sparse fields),5,deep_sparse_mixed,Huacho,,95,87,2,1.0,0.862,0,0,2,27,0.172,0.954,0,0.092,0,0.0,5
+1000314,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (75%); 94% values < 20; 27% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); large values (max 11011)],4,deep_hierarchical_grouped,Pachacamac,,212,146,4,0.904,0.322,14,0,3,11011,0.265,0.939,1,0.192,2,0.753,5
+1000315,census-like,medium,fixed 3-cord color groups (100%); 98% values < 20; shallow (max level 2); 36% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,,86,66,2,1.0,0.955,0,0,1,29,0.364,0.985,0,0.106,3,1.0,5
+1000316,unclassified,low,weak signals: 85% values < 20; deep hierarchy (max level 3); 53% cords have subsidiaries,4,deep_hierarchical_grouped,"""Playa Miller #6, Arica, Chile""",,126,59,3,1.0,0.661,0,0,0,105,0.78,0.847,0,0.525,2,0.633,8
+1000317,census-like,medium,fixed 2-cord color groups (75%); 88% values < 20; shallow (max level 2); 25% zeros (sparse fields),2,census_format_paired,"""Playa Miller #6, Arica, Chile""",,57,9,2,0.889,0.667,1,0,9,25,0.25,0.875,0,1.0,2,0.75,2
+1000318,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (100%); 100% values < 20] warehouse=[deep hierarchy (max level 3); 100% cords have subsidiaries],5,deep_sparse_mixed,"""Playa Miller #6, Arica, Chile""",,22,7,3,1.0,1.0,0,1,3,4,0.0,1.0,0,1.0,2,1.0,1
+1000319,unclassified,medium,mixed signals: census=[fixed 4-cord color groups (100%); 100% values < 20; 33% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 117% cords have subsidiaries],5,deep_sparse_mixed,"""Playa Miller #6, Arica, Chile""",,23,6,3,1.0,1.0,0,0,1,5,0.333,1.0,0,1.167,4,1.0,2
+1000320,unclassified,medium,mixed signals: census=[86% values < 20; 46% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); large values (max 40400)],4,deep_hierarchical_grouped,Huacho,,77,69,4,1.0,0.623,0,0,1,40400,0.464,0.855,1,0.101,0,0.0,9
+1000321,unclassified,medium,mixed signals: census=[99% values < 20; 31% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 57% cords have subsidiaries],5,deep_sparse_mixed, , ,1227,223,3,1.0,0.951,0,0,1,73,0.314,0.987,0,0.57,0,0.0,63
+1000322,census-like,medium,91% values < 20; shallow (max level 2); 39% zeros (sparse fields),5,deep_sparse_mixed,Nazca,,40,23,2,1.0,0.913,0,0,3,856,0.391,0.913,0,0.391,0,0.0,8
+1000323,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (72%); 39% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 15652); 54% cords have subsidiaries],4,deep_hierarchical_grouped,Nazca,,218,72,3,1.0,0.722,0,0,90,15652,0.389,0.431,1,0.542,2,0.722,4
+1000324,census-like,medium,fixed 2-cord color groups (80%); 89% values < 20; shallow (max level 2); 33% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,,65,61,2,1.0,0.787,0,0,4,221,0.328,0.885,0,0.066,2,0.8,7
+1000325,unclassified,low,weak signals: 95% values < 20; shallow (max level 2),2,census_format_paired,Pachacamac,,44,43,2,1.0,0.907,0,0,0,60,0.86,0.953,0,0.023,2,0.571,8
+1000326,census-like,medium,fixed 2-cord color groups (100%); shallow (max level 1); 25% zeros (sparse fields),3,large_value_flat,Paracas,,8,8,1,1.0,0.375,0,0,24,1012,0.25,0.25,1,0.0,2,1.0,1
+1000327,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 3); 79% cords have subsidiaries,5,deep_sparse_mixed,Pachacamac,,55,29,3,1.0,0.862,0,0,0,12,0.724,1.0,0,0.793,0,0.0,7
+1000328,census-like,medium,95% values < 20; shallow (max level 1); 36% zeros (sparse fields),2,census_format_paired,Unknown,,22,22,1,1.0,0.955,0,0,2,36,0.364,0.955,0,0.0,0,0.0,9
+1000329,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (78%); 16% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 3122); 39% cords have subsidiaries],4,deep_hierarchical_grouped,Paracas,,304,173,3,1.0,0.925,0,0,38,3122,0.162,0.301,1,0.393,2,0.778,6
+1000330,census-like,medium,94% values < 20; shallow (max level 1); 29% zeros (sparse fields),2,census_format_paired,,,38,38,1,0.921,0.763,3,0,6,24,0.286,0.943,0,0.0,0,0.0,10
+1000331,unclassified,low,weak signals: 94% values < 20; shallow (max level 2),5,deep_sparse_mixed,,,171,167,2,1.0,0.886,0,0,2,201,0.126,0.94,0,0.006,0,0.0,13
+1000332,census-like,medium,99% values < 20; shallow (max level 2); 37% zeros (sparse fields),2,census_format_paired,,,160,123,2,1.0,0.967,0,0,1,21,0.374,0.992,0,0.187,2,0.565,14
+1000333,census-like,medium,93% values < 20; shallow (max level 2); 31% zeros (sparse fields),4,deep_hierarchical_grouped,Pachacamac,,179,108,2,1.0,0.787,0,0,3,248,0.315,0.926,0,0.352,2,0.63,5
+1000335,census-like,medium,72% values < 20; shallow (max level 1); 48% zeros (sparse fields),2,census_format_paired,unknown,,46,46,1,1.0,0.826,0,0,2,645,0.478,0.717,0,0.0,0,0.0,4
+1000336,census-like,medium,75% values < 20; shallow (max level 1); 29% zeros (sparse fields),5,deep_sparse_mixed,,,107,107,1,1.0,0.822,0,0,5,897,0.29,0.748,0,0.0,0,0.0,13
+1000337,warehouse-like,medium,deep hierarchy (max level 4); large values (max 6701); 96% cords have subsidiaries,4,deep_hierarchical_grouped,unknown,,69,25,4,1.0,0.68,0,0,4,6701,0.48,0.52,1,0.96,0,0.0,12
+1000338,unclassified,low,weak signals: 73% values < 20; shallow (max level 1); large values (max 12505),2,census_format_paired,unknown,,26,26,1,1.0,0.654,0,0,12,12505,0.115,0.731,1,0.0,0,0.0,11
+1000339,unclassified,low,weak signals: deep hierarchy (max level 4); 400% cords have subsidiaries,4,deep_hierarchical_grouped,unknown,,57,4,4,1.0,0.75,0,11,46,83,0.0,0.5,0,4.0,0,0.0,4
+1000340,unclassified,low,weak signals: 95% values < 20; deep hierarchy (max level 4); 72% cords have subsidiaries,5,deep_sparse_mixed,unknown,,230,81,4,1.0,0.975,0,0,0,102,0.605,0.951,0,0.716,0,0.0,12
+1000342,census-like,medium,96% values < 20; shallow (max level 1); 50% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,,186,186,1,0.995,0.941,1,0,0,1012,0.503,0.957,1,0.0,0,0.0,4
+1000344,unclassified,low,weak signals: shallow (max level 1); 33% zeros (sparse fields); large values (max 1575),5,deep_sparse_mixed,,,319,319,1,1.0,0.847,0,0,22,1575,0.33,0.443,1,0.0,0,0.0,11
+1000345,unclassified,medium,mixed signals: census=[fixed 3-cord color groups (86%); 87% values < 20; 18% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 39% cords have subsidiaries],5,deep_sparse_mixed,,,161,87,3,1.0,0.885,0,0,4,151,0.184,0.874,0,0.391,3,0.862,7
+1000346,census-like,medium,100% values < 20; shallow (max level 1); 46% zeros (sparse fields),5,deep_sparse_mixed,,,74,74,1,1.0,0.973,0,0,1,9,0.459,1.0,0,0.0,0,0.0,5
+1000347,unclassified,low,weak signals: shallow (max level 2),2,census_format_paired,,,9,5,2,1.0,0.8,0,0,0,12,0.8,1.0,0,0.2,0,0.0,5
+1000348,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,,,4,4,1,1.0,0.75,0,0,5,63,0.25,0.75,0,0.0,0,0.0,4
+1000349,unclassified,low,weak signals: shallow (max level 2); 25% cords have subsidiaries,2,census_format_paired,,,5,4,2,1.0,0.75,0,0,6,33,0.5,0.75,0,0.25,0,0.0,3
+1000350,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,,,3,3,1,1.0,1.0,0,13,67,77,0.0,0.333,0,0.0,0,0.0,3
+1000351,census-like,medium,fixed 2-cord color groups (81%); 89% values < 20; shallow (max level 2); 38% zeros (sparse fields),5,deep_sparse_mixed,,,75,63,2,1.0,0.921,0,0,1,41,0.381,0.889,0,0.159,2,0.806,4
+1000352,unclassified,medium,mixed signals: census=[fixed 5-cord color groups (100%); 100% values < 20] warehouse=[deep hierarchy (max level 3); 225% cords have subsidiaries],4,deep_hierarchical_grouped,,,55,8,3,1.0,1.0,0,0,0,0,1.0,1.0,0,2.25,5,1.0,2
+1000353,unclassified,medium,mixed signals: census=[88% values < 20; 31% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 56% cords have subsidiaries],5,deep_sparse_mixed,,,31,16,3,1.0,0.812,0,0,8,75,0.312,0.875,0,0.562,0,0.0,15
+1000354,unclassified,low,weak signals: shallow (max level 1),3,large_value_flat,,,4,4,1,1.0,0.25,0,0,235,500,0.25,0.25,0,0.0,0,0.0,1
+1000355,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,,,7,7,1,1.0,0.143,0,0,13,108,0.143,0.571,0,0.0,0,0.0,5
+1000356,unclassified,low,weak signals: 88% values < 20; shallow (max level 2),2,census_format_paired,,,28,25,2,1.0,0.88,0,0,3,84,0.12,0.88,0,0.08,0,0.0,5
+1000357,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1),3,large_value_flat,,,7,7,1,0.857,0.714,1,2,278,582,0.0,0.167,0,0.0,2,1.0,2
+1000358,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 3); 90% cords have subsidiaries,5,deep_sparse_mixed,,,33,10,3,1.0,0.9,0,0,0,2,0.9,1.0,0,0.9,0,0.0,4
+1000359,unclassified,low,weak signals: 95% values < 20; shallow (max level 1),5,deep_sparse_mixed,,,149,149,1,0.993,0.886,1,0,0,78,0.676,0.953,0,0.0,0,0.0,22
+1000361,unclassified,low,weak signals: 87% values < 20; shallow (max level 2); large values (max 3654),5,deep_sparse_mixed,,,370,313,2,1.0,0.823,0,0,0,3654,0.767,0.873,1,0.173,0,0.0,13
+1000363,census-like,medium,fixed 2-cord color groups (99%); 100% values < 20; shallow (max level 1),2,census_format_paired,,,164,164,1,0.994,0.0,1,0,6,8,0.006,1.0,0,0.0,2,0.988,1
+1000365,census-like,medium,fixed 2-cord color groups (97%); 100% values < 20; shallow (max level 1); 20% zeros (sparse fields),2,census_format_paired,,,70,70,1,1.0,0.971,0,0,4,15,0.2,1.0,0,0.0,2,0.971,2
+1000368,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 4); 36% cords have subsidiaries,5,deep_sparse_mixed,,,404,252,4,1.0,1.0,0,0,0,11,0.925,1.0,0,0.357,0,0.0,35
+1000369,census-like,medium,fixed 2-cord color groups (86%); 80% values < 20; shallow (max level 2),2,census_format_paired,,,172,147,2,1.0,0.939,0,0,9,72,0.082,0.796,0,0.007,2,0.863,3
+1000371,census-like,medium,fixed 2-cord color groups (93%); 87% values < 20; shallow (max level 2),4,deep_hierarchical_grouped,,,163,140,2,0.993,0.95,1,0,0,901,0.719,0.871,0,0.114,2,0.929,6
+1000374,unclassified,low,weak signals: fixed 2-cord color groups (91%); shallow (max level 1); large values (max 30115),2,census_format_paired,Huari,,91,91,1,1.0,0.242,0,0,5,30115,0.044,0.637,1,0.0,2,0.911,3
+1000375,census-like,medium,fixed 2-cord color groups (85%); 100% values < 20; shallow (max level 2),2,census_format_paired,,,98,93,2,0.978,0.183,2,0,4,8,0.099,1.0,0,0.054,2,0.848,3
+1000376,census-like,medium,fixed 2-cord color groups (93%); 98% values < 20; shallow (max level 1),2,census_format_paired,,,180,180,1,0.956,0.033,8,0,6,1009,0.105,0.983,1,0.0,2,0.933,2
+1000377,census-like,medium,fixed 2-cord color groups (75%); 83% values < 20; shallow (max level 2),2,census_format_paired,unknown,,45,41,2,1.0,0.976,0,0,0,162,0.659,0.829,0,0.098,2,0.75,3
+1000378,census-like,medium,79% values < 20; shallow (max level 1); 21% zeros (sparse fields),2,census_format_paired,unknown,,14,14,1,1.0,0.929,0,0,4,5597,0.214,0.786,1,0.0,0,0.0,7
+1000380,unclassified,medium,mixed signals: census=[87% values < 20; 29% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); 78% cords have subsidiaries],4,deep_hierarchical_grouped,,,188,87,4,0.977,0.724,2,0,4,766,0.294,0.871,0,0.782,0,0.0,14
+1000381,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,,89,89,1,1.0,0.416,0,0,4,8,0.067,1.0,0,0.0,2,0.652,7
+1000382,census-like,medium,fixed 2-cord color groups (89%); 100% values < 20; shallow (max level 1),2,census_format_paired,,,76,76,1,0.987,0.5,1,0,5,7,0.013,1.0,0,0.0,2,0.895,6
+1000383,census-like,medium,fixed 2-cord color groups (96%); 99% values < 20; shallow (max level 1),2,census_format_paired,,,115,115,1,0.991,0.017,1,0,5,107,0.009,0.991,0,0.0,2,0.965,1
+1000385,census-like,medium,fixed 2-cord color groups (96%); 100% values < 20; shallow (max level 1),2,census_format_paired,,,98,98,1,0.969,0.061,3,0,6,9,0.021,1.0,0,0.0,2,0.959,3
+1000386,census-like,medium,82% values < 20; shallow (max level 2); 55% zeros (sparse fields),2,census_format_paired,Cuzco,,32,22,2,1.0,0.818,0,0,0,591,0.545,0.818,0,0.318,0,0.0,9
+1000387,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (100%); 81% values < 20] warehouse=[deep hierarchy (max level 3); 33% cords have subsidiaries],2,census_format_paired,"""Chancay, Central Coast""",,33,21,3,1.0,0.952,0,0,12,83,0.143,0.81,0,0.333,2,1.0,2
+1000388,unclassified,low,weak signals: deep hierarchy (max level 3); 150% cords have subsidiaries,3,large_value_flat,"""Chancay, Central Coast""",,5,2,3,1.0,1.0,0,39,79,79,0.0,0.0,0,1.5,0,0.0,1
+1000389,unclassified,low,weak signals: shallow (max level 2); 60% cords have subsidiaries,2,census_format_paired,"""Chancay, Central Coast""",,8,5,2,1.0,1.0,0,0,5,18,0.2,1.0,0,0.6,0,0.0,3
+1000390,census-like,medium,fixed 2-cord color groups (77%); 92% values < 20; shallow (max level 2); 39% zeros (sparse fields),4,deep_hierarchical_grouped,,,136,133,2,1.0,0.835,0,0,2,82,0.391,0.917,0,0.023,2,0.773,12
+1000392,unclassified,low,weak signals: shallow (max level 2); large values (max 4769); 25% cords have subsidiaries,3,large_value_flat,,,11,8,2,1.0,0.875,0,0,1118,4769,0.125,0.125,1,0.25,0,0.0,4
+1000393,unclassified,low,weak signals: shallow (max level 1); 53% zeros (sparse fields),3,large_value_flat,Valle de Ica Hacienda Callango Ocucaje,,17,17,1,1.0,0.176,0,0,0,990,0.529,0.588,0,0.0,0,0.0,9
+1000395,unclassified,low,weak signals: shallow (max level 1); 47% zeros (sparse fields); large values (max 11598),3,large_value_flat,,,15,15,1,1.0,0.667,0,0,10,11598,0.467,0.533,1,0.0,2,0.571,5
+1000396,unclassified,medium,mixed signals: census=[92% values < 20; 30% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 28% cords have subsidiaries],5,deep_sparse_mixed,"""Huaura Valley, near Lima, on Santa Rosalia Hacienda""",,221,168,3,1.0,0.923,0,0,4,72,0.298,0.923,0,0.28,0,0.0,13
+1000397,unclassified,low,weak signals: 83% values < 20; shallow (max level 2); 39% cords have subsidiaries,2,census_format_paired,,,25,18,2,1.0,0.889,0,0,7,402,0.056,0.833,0,0.389,2,0.667,4
+1000398,unclassified,low,weak signals: 93% values < 20; shallow (max level 2),2,census_format_paired,Valle de Ica Hacienda Callango Ocucaje,,35,30,2,1.0,0.6,0,0,0,46,0.667,0.933,0,0.167,2,0.667,8
+1000399,census-like,medium,fixed 2-cord color groups (100%); shallow (max level 1); 39% zeros (sparse fields),3,large_value_flat,Valle de Ica Hacienda Callango Ocucaje,,20,20,1,0.9,0.45,2,0,22,346,0.389,0.5,0,0.0,2,1.0,2
+1000400,unclassified,low,weak signals: 81% values < 20; deep hierarchy (max level 3); 21% cords have subsidiaries,5,deep_sparse_mixed,unknown,,59,43,3,1.0,0.558,0,0,0,626,0.744,0.814,0,0.209,0,0.0,8
+1000401,warehouse-like,medium,deep hierarchy (max level 3); large values (max 2889); 164% cords have subsidiaries,4,deep_hierarchical_grouped,Valle de Ica Hacienda Callango Ocucaje,,133,22,3,1.0,0.864,0,0,46,2889,0.273,0.409,1,1.636,0,0.0,14
+1000402,unclassified,medium,mixed signals: census=[88% values < 20; shallow (max level 2)] warehouse=[large values (max 1465); 33% cords have subsidiaries],5,deep_sparse_mixed,Hacienda Ullujalla y Callengo,,33,24,2,1.0,0.542,0,0,0,1465,0.75,0.875,1,0.333,0,0.0,10
+1000403,warehouse-like,medium,deep hierarchy (max level 3); large values (max 1779); 24% cords have subsidiaries,5,deep_sparse_mixed,unknown,,66,51,3,1.0,0.529,0,0,0,1779,0.588,0.647,1,0.235,0,0.0,14
+1000404,unclassified,low,weak signals: 83% values < 20; shallow (max level 2); 33% cords have subsidiaries,5,deep_sparse_mixed,Valle de Ica Hacienda Callango Ocucaje,,20,12,2,1.0,0.083,0,0,0,90,0.833,0.833,0,0.333,0,0.0,4
+1000405,unclassified,low,weak signals: 76% values < 20; shallow (max level 2); 24% cords have subsidiaries,2,census_format_paired,unknown,,25,17,2,1.0,0.941,0,0,13,46,0.059,0.765,0,0.235,2,0.625,6
+1000406,warehouse-like,medium,deep hierarchy (max level 3); large values (max 2941); 219% cords have subsidiaries,4,deep_hierarchical_grouped,Valle de Ica Hacienda Callango Ocucaje,,125,21,3,1.0,0.857,0,0,84,2941,0.143,0.143,1,2.19,0,0.0,13
+1000407,unclassified,low,weak signals: 95% values < 20; shallow (max level 2),5,deep_sparse_mixed,Valle de Ica Hacienda Callango Ocucaje,,104,102,2,1.0,0.931,0,0,0,211,0.794,0.951,0,0.02,0,0.0,17
+1000408,census-like,medium,fixed 2-cord color groups (95%); 100% values < 20; shallow (max level 2); 37% zeros (sparse fields),2,census_format_paired,Valle de Ica Hacienda Callango Ocucaje,,47,38,2,1.0,0.895,0,0,1,3,0.368,1.0,0,0.237,2,0.947,2
+1000409,census-like,medium,fixed 2-cord color groups (100%); 83% values < 20; shallow (max level 2); 54% zeros (sparse fields),5,deep_sparse_mixed,,,33,24,2,1.0,0.375,0,0,0,29,0.542,0.833,0,0.083,2,1.0,3
+1000410,unclassified,low,weak signals: shallow (max level 2); 100% cords have subsidiaries,2,census_format_paired,Tambo Colorado,,14,5,2,1.0,1.0,0,0,3,9,0.4,1.0,0,1.0,0,0.0,1
+1000411,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,Tambo Colorado,,5,5,1,1.0,1.0,0,0,2,11,0.4,1.0,0,0.0,0,0.0,1
+1000412,unclassified,low,weak signals: shallow (max level 1); large values (max 2161),3,large_value_flat,,,7,7,1,1.0,0.143,0,0,90,2161,0.143,0.286,1,0.0,2,0.667,2
+1000413,unclassified,medium,mixed signals: census=[71% values < 20; 47% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 47% cords have subsidiaries],5,deep_sparse_mixed,Hacienda Ullujalla y Callengo,,266,148,3,0.986,0.824,2,0,3,525,0.466,0.705,0,0.466,2,0.622,14
+1000414,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 2); 43% zeros (sparse fields),2,census_format_paired,,,11,7,2,1.0,0.857,0,0,1,12,0.429,1.0,0,0.429,2,1.0,2
+1000415,unclassified,low,weak signals: shallow (max level 2); 44% cords have subsidiaries,4,deep_hierarchical_grouped,Acari,,58,32,2,1.0,0.812,0,0,33,515,0.094,0.312,0,0.438,0,0.0,6
+1000416,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,Tambo Colorado,,10,10,1,0.8,0.7,2,2,5,9,0.0,1.0,0,0.0,2,1.0,3
+1000417,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),2,census_format_paired,Tambo Colorado,,25,24,2,1.0,1.0,0,0,0,0,1.0,1.0,0,0.042,0,0.0,1
+1000418,unclassified,medium,mixed signals: census=[76% values < 20; 50% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); large values (max 1110); 52% cords have subsidiaries],4,deep_hierarchical_grouped,Donation from the collection Belli,,91,46,4,1.0,0.587,0,0,4,1110,0.5,0.761,1,0.522,0,0.0,4
+1000419,unclassified,low,weak signals: 98% values < 20; shallow (max level 1),2,census_format_paired,Valle de Pisco,,96,96,1,1.0,0.385,0,0,4,114,0.052,0.979,0,0.0,2,0.604,1
+1000420,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1); large values (max 2973),3,large_value_flat,Pachacamac,near Lima,14,14,1,1.0,0.929,0,250,1684,2973,0.0,0.0,1,0.0,2,1.0,1
+1000421,unclassified,low,weak signals: shallow (max level 2); large values (max 3312),3,large_value_flat,Pachacamac,,31,30,2,1.0,0.633,0,0,84,3312,0.1,0.167,1,0.033,0,0.0,11
+1000422,unclassified,low,weak signals: shallow (max level 2); 44% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,,96,80,2,1.0,0.775,0,0,2,355,0.438,0.588,0,0.15,0,0.0,8
+1000423,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (83%); 77% values < 20; 23% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); 131% cords have subsidiaries],2,census_format_paired,Pachacamac,,51,13,4,1.0,0.692,0,0,12,100,0.231,0.769,0,1.308,2,0.833,1
+1000424,census-like,medium,90% values < 20; shallow (max level 2); 29% zeros (sparse fields),2,census_format_paired,Pachacamac,,27,21,2,1.0,0.952,0,0,1,68,0.286,0.905,0,0.286,0,0.0,7
+1000425,unclassified,low,weak signals: shallow (max level 2); 38% zeros (sparse fields); 38% cords have subsidiaries,3,large_value_flat,Pachacamac,,13,8,2,1.0,0.875,0,0,296,568,0.375,0.375,0,0.375,0,0.0,4
+1000426,unclassified,low,weak signals: shallow (max level 2); 50% zeros (sparse fields); large values (max 1743),3,large_value_flat,Pachacamac,,27,24,2,1.0,0.583,0,0,10,1743,0.5,0.542,1,0.125,0,0.0,12
+1000427,unclassified,low,weak signals: 42% zeros (sparse fields); deep hierarchy (max level 3); 42% cords have subsidiaries,2,census_format_paired,Pachacamac,,18,12,3,1.0,0.5,0,0,10,433,0.417,0.583,0,0.417,0,0.0,7
+1000428,unclassified,low,weak signals: shallow (max level 2); 22% zeros (sparse fields); 56% cords have subsidiaries,3,large_value_flat,Pachacamac,,20,9,2,1.0,0.889,0,0,42,243,0.222,0.222,0,0.556,0,0.0,4
+1000429,unclassified,low,weak signals: shallow (max level 1); large values (max 8364),3,large_value_flat,Pachacamac,,27,27,1,1.0,0.815,0,0,889,8364,0.074,0.111,1,0.0,2,0.615,4
+1000430,unclassified,low,weak signals: shallow (max level 2); large values (max 1737); 54% cords have subsidiaries,5,deep_sparse_mixed,Pachacamac,,43,28,2,1.0,0.571,0,0,0,1737,0.607,0.643,1,0.536,0,0.0,16
+1000431,census-like,medium,75% values < 20; shallow (max level 2); 57% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,,57,51,2,1.0,0.784,0,0,0,187,0.569,0.745,0,0.078,0,0.0,7
+1000432,unclassified,low,weak signals: 58% zeros (sparse fields); deep hierarchy (max level 3); 25% cords have subsidiaries,5,deep_sparse_mixed,Pachacamac,,15,12,3,1.0,0.833,0,0,0,84,0.583,0.667,0,0.25,0,0.0,6
+1000433,census-like,medium,83% values < 20; shallow (max level 2); 36% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,,64,59,2,1.0,0.915,0,0,1,272,0.356,0.831,0,0.085,0,0.0,9
+1000434,census-like,medium,fixed 2-cord color groups (100%); 89% values < 20; shallow (max level 1),2,census_format_paired,"""Cieneguilla, Valle de Lurin""",,9,9,1,1.0,1.0,0,0,0,24,0.667,0.889,0,0.0,2,1.0,2
+1000435,unclassified,low,weak signals: shallow (max level 2); 100% cords have subsidiaries,2,census_format_paired,"""Cieneguilla, Valle de Lurin""",,12,4,2,1.0,1.0,0,0,3,4,0.5,1.0,0,1.0,0,0.0,2
+1000436,unclassified,low,weak signals: shallow (max level 2); 31% zeros (sparse fields); 21% cords have subsidiaries,4,deep_hierarchical_grouped,Pachacamac,,136,100,2,1.0,0.88,0,0,2,139,0.31,0.63,0,0.21,0,0.0,15
+1000437,census-like,medium,fixed 2-cord color groups (79%); 71% values < 20; shallow (max level 2); 21% zeros (sparse fields),2,census_format_paired,Pachacamac,,35,28,2,1.0,0.929,0,0,6,88,0.214,0.714,0,0.25,2,0.786,1
+1000438,census-like,medium,100% values < 20; shallow (max level 1); 55% zeros (sparse fields),2,census_format_paired,Pachacamac,,22,22,1,1.0,0.682,0,0,0,2,0.545,1.0,0,0.0,2,0.636,3
+1000439,census-like,medium,100% values < 20; shallow (max level 2); 15% zeros (sparse fields),2,census_format_paired,Pachacamac,,29,26,2,1.0,0.577,0,0,1,4,0.154,1.0,0,0.115,2,0.615,5
+1000440,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 2); large values (max 3236),3,large_value_flat,Pachacamac,,9,8,2,1.0,1.0,0,1,26,3236,0.0,0.5,1,0.125,2,1.0,1
+1000441,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,Pachacamac,,18,18,1,1.0,0.944,0,1,15,204,0.0,0.611,0,0.0,0,0.0,3
+1000442,unclassified,low,weak signals: shallow (max level 2); 45% zeros (sparse fields); large values (max 1202),2,census_format_paired,Pachacamac,,31,20,2,1.0,0.65,0,0,10,1202,0.45,0.7,1,0.15,0,0.0,6
+1000443,unclassified,low,weak signals: shallow (max level 2); 25% cords have subsidiaries,5,deep_sparse_mixed,Pachacamac,,7,4,2,1.0,0.5,0,0,40,349,0.25,0.25,0,0.25,0,0.0,4
+1000444,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,Pachacamac,,55,55,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,11
+1000445,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,Pachacamac,,17,17,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,10
+1000446,unclassified,medium,mixed signals: census=[shallow (max level 2); 25% zeros (sparse fields)] warehouse=[large values (max 39263); 42% cords have subsidiaries],5,deep_sparse_mixed,Pachacamac,,76,53,2,1.0,0.792,0,0,242,39263,0.245,0.283,1,0.415,0,0.0,14
+1000447,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,Pachacamac,,10,10,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,2,0.6,5
+1000448,unclassified,low,weak signals: 37% zeros (sparse fields); deep hierarchy (max level 3); large values (max 2963),3,large_value_flat,Pachacamac,,67,63,3,1.0,0.952,0,0,32,2963,0.365,0.46,1,0.032,0,0.0,12
+1000449,unclassified,low,weak signals: shallow (max level 2); large values (max 2783),3,large_value_flat,Pachacamac,,110,107,2,1.0,0.748,0,0,169,2783,0.112,0.206,1,0.028,0,0.0,11
+1000450,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,Pachacamac,,48,43,2,1.0,0.977,0,0,1,8,0.14,1.0,0,0.07,0,0.0,12
+1000451,census-like,medium,fixed 2-cord color groups (100%); 93% values < 20; shallow (max level 1); 40% zeros (sparse fields),2,census_format_paired,Pachacamac,,15,15,1,1.0,0.733,0,0,2,612,0.4,0.933,0,0.0,2,1.0,1
+1000452,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,"""Chancay, Central Coast""",,12,12,1,1.0,1.0,0,1,1,1,0.0,1.0,0,0.0,0,0.0,5
+1000453,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,,"""Inka, Late Horizon""",33,33,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,7
+1000454,census-like,medium,fixed 2-cord color groups (89%); 72% values < 20; shallow (max level 1); 44% zeros (sparse fields),2,census_format_paired,,"""Inka, Late Horizon""",39,39,1,1.0,0.872,0,0,2,357,0.436,0.718,0,0.0,2,0.895,5
+1000455,census-like,medium,93% values < 20; shallow (max level 2); 42% zeros (sparse fields),2,census_format_paired,,"""Inka, Late Horizon""",91,85,2,1.0,0.941,0,0,2,94,0.424,0.929,0,0.059,2,0.69,3
+1000456,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),1,blank_empty_stubs,,"""Inka, Late Horizon""",62,60,2,1.0,0.967,0,0,0,3,0.933,1.0,0,0.033,0,0.0,5
+1000457,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,,"""Inka, Late Horizon""",57,57,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,0
+1000458,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,,"""Inka, Late Horizon""",18,18,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,0
+1000459,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,,"""Inka, Late Horizon""",89,89,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,0
+1000460,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,,"""Inka, Late Horizon""",21,21,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,0
+1000461,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,,"""Inka, Late Horizon""",160,160,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,0
+1000462,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,,"""Inka, Late Horizon""",45,45,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,0
+1000463,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),1,blank_empty_stubs,,"""Inka, Late Horizon""",120,120,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,0,0.0,0
+1000464,unclassified,high,no cord records,1,blank_empty_stubs,,"""Inka, Late Horizon""",0,0,0,0,0,0,,,,0,0,0,0,0,0.0,0
+1000465,unclassified,high,no cord records,1,blank_empty_stubs,,"""Inka, Late Horizon""",0,0,0,0,0,0,,,,0,0,0,0,0,0.0,0
+1000466,unclassified,high,no cord records,1,blank_empty_stubs,,"""Inka, Late Horizon""",0,0,0,0,0,0,,,,0,0,0,0,0,0.0,0
+1000467,unclassified,high,no cord records,1,blank_empty_stubs,,"""Inka, Late Horizon""",0,0,0,0,0,0,,,,0,0,0,0,0,0.0,0
+1000468,unclassified,high,no cord records,1,blank_empty_stubs,,"""Inka, Late Horizon""",0,0,0,0,0,0,,,,0,0,0,0,0,0.0,0
+1000469,unclassified,high,no cord records,1,blank_empty_stubs,,"""Inka, Late Horizon""",0,0,0,0,0,0,,,,0,0,0,0,0,0.0,0
+1000470,unclassified,high,no cord records,1,blank_empty_stubs,,"""Inka, Late Horizon""",0,0,0,0,0,0,,,,0,0,0,0,0,0.0,0
+1000472,warehouse-like,medium,deep hierarchy (max level 4); large values (max 3258000); 93% cords have subsidiaries,4,deep_hierarchical_grouped,La Molina,Puruchuco,225,85,4,1.0,0.871,0,0,11,3258000,0.471,0.529,1,0.929,2,0.548,7
+1000474,census-like,medium,95% values < 20; shallow (max level 2); 41% zeros (sparse fields),2,census_format_paired,Ica,,40,37,2,1.0,0.919,0,0,1,301,0.405,0.946,0,0.081,0,0.0,2
+1000475,census-like,medium,94% values < 20; shallow (max level 2); 41% zeros (sparse fields),2,census_format_paired,Ica,,19,17,2,1.0,0.765,0,0,2,34,0.412,0.941,0,0.118,2,0.625,4
+1000477,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (95%); 90% values < 20] warehouse=[deep hierarchy (max level 3); 110% cords have subsidiaries],2,census_format_paired,"""Ica Valley, near Callango""",,151,41,3,1.0,0.902,0,0,4,75,0.098,0.902,0,1.098,2,0.95,2
+1000478,census-like,medium,fixed 2-cord color groups (95%); 100% values < 20; shallow (max level 1),2,census_format_paired,unknown,,40,40,1,0.975,0.8,1,0,0,10,0.769,1.0,0,0.0,2,0.95,1
+1000479,census-like,medium,100% values < 20; shallow (max level 1); 43% zeros (sparse fields),2,census_format_paired,,,28,28,1,1.0,0.75,0,0,3,6,0.429,1.0,0,0.0,0,0.0,4
+1000480,unclassified,low,weak signals: shallow (max level 2),3,large_value_flat,,,9,8,2,1.0,0.875,0,0,15,87,0.125,0.625,0,0.125,0,0.0,5
+1000481,census-like,medium,71% values < 20; shallow (max level 1); 29% zeros (sparse fields),2,census_format_paired,,,7,7,1,1.0,0.286,0,0,2,26,0.286,0.714,0,0.0,0,0.0,4
+1000482,census-like,medium,73% values < 20; shallow (max level 1); 53% zeros (sparse fields),2,census_format_paired,Chuquitanta,,30,30,1,1.0,0.567,0,0,0,246,0.533,0.733,0,0.0,0,0.0,9
+1000483,unclassified,low,weak signals: shallow (max level 2); 17% zeros (sparse fields); 100% cords have subsidiaries,3,large_value_flat,,,12,6,2,1.0,1.0,0,0,9,26,0.167,0.667,0,1.0,0,0.0,5
+1000485,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1); large values (max 11110),3,large_value_flat,Cajamarquilla,,14,14,1,1.0,0.0,0,1110,1110,11110,0.0,0.0,1,0.0,2,1.0,1
+1000486,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),5,deep_sparse_mixed,Cajamarquilla,,12,12,1,1.0,0.0,0,0,0,1,0.833,1.0,0,0.0,2,1.0,2
+1000487,unclassified,low,weak signals: shallow (max level 1); large values (max 1568),3,large_value_flat,"""Chancay, Central Coast""",,33,33,1,1.0,0.697,0,0,30,1568,0.121,0.455,1,0.0,0,0.0,9
+1000488,unclassified,low,weak signals: 75% values < 20; deep hierarchy (max level 3); 57% cords have subsidiaries,5,deep_sparse_mixed,unknown,,39,21,3,0.952,0.952,1,0,7,79,0.1,0.75,0,0.571,0,0.0,8
+1000489,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),5,deep_sparse_mixed,Cajamarquilla,,18,18,1,1.0,0.111,0,0,0,0,1.0,1.0,0,0.0,2,1.0,1
+1000490,unclassified,low,weak signals: shallow (max level 2); 100% cords have subsidiaries,5,deep_sparse_mixed,,,16,4,2,1.0,1.0,0,0,0,0,1.0,1.0,0,1.0,0,0.0,1
+1000491,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,Cajamarquilla,,8,8,1,1.0,0.0,0,1,1,1,0.0,1.0,0,0.0,2,1.0,2
+1000492,census-like,medium,100% values < 20; shallow (max level 1); 32% zeros (sparse fields),2,census_format_paired,,,68,68,1,1.0,0.941,0,0,1,6,0.324,1.0,0,0.0,2,0.667,8
+1000493,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (71%); 21% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); large values (max 50010); 59% cords have subsidiaries],4,deep_hierarchical_grouped,Chuquitanta,,154,96,4,0.948,0.135,5,0,80,50010,0.209,0.363,1,0.594,2,0.708,5
+1000494,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (71%); 77% values < 20; 26% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 10010); 119% cords have subsidiaries],2,census_format_paired,Chuquitanta,,90,31,3,1.0,0.419,0,0,2,10010,0.258,0.774,1,1.194,2,0.706,4
+1000495,warehouse-like,medium,deep hierarchy (max level 3); large values (max 7444); 83% cords have subsidiaries,4,deep_hierarchical_grouped,"""Ica Valley, near Callango""",,133,54,3,1.0,0.963,0,0,442,7444,0.019,0.037,1,0.833,2,0.593,13
+1000496,unclassified,low,weak signals: shallow (max level 1); 17% zeros (sparse fields); large values (max 1417),3,large_value_flat,"""Huando, Chancay, Peru (Gaffron Collection)""",,30,30,1,1.0,0.833,0,0,85,1417,0.167,0.367,1,0.0,0,0.0,9
+1000497,unclassified,low,weak signals: shallow (max level 2); 38% zeros (sparse fields),5,deep_sparse_mixed,"""Hda. Huando, Chancay""",,63,58,2,1.0,0.707,0,0,10,596,0.379,0.655,0,0.069,2,0.586,11
+1000499,unclassified,low,weak signals: shallow (max level 2); large values (max 41195); 20% cords have subsidiaries,3,large_value_flat,,,78,64,2,0.984,0.812,1,0,2324,41195,0.079,0.079,1,0.203,0,0.0,10
+1000500,unclassified,low,weak signals: 84% values < 20; shallow (max level 2); 55% cords have subsidiaries,2,census_format_paired,,,88,49,2,1.0,0.918,0,0,7,226,0.122,0.837,0,0.551,2,0.542,8
+1000501,census-like,medium,fixed 2-cord color groups (75%); 85% values < 20; shallow (max level 2); 33% zeros (sparse fields),4,deep_hierarchical_grouped,"""Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)""","""Central Coast, Peru""",417,395,2,1.0,0.817,0,0,2,47,0.327,0.847,0,0.053,2,0.747,13
+1000502,census-like,medium,91% values < 20; shallow (max level 2); 48% zeros (sparse fields),5,deep_sparse_mixed,"""Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)""","""Central Coast, Peru""",28,23,2,1.0,0.957,0,0,1,101,0.478,0.913,0,0.174,0,0.0,8
+1000503,unclassified,low,weak signals: 88% values < 20; shallow (max level 2),5,deep_sparse_mixed,"""Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)""","""Central Coast, Peru""",70,59,2,1.0,0.915,0,0,0,53,0.627,0.881,0,0.119,0,0.0,11
+1000504,unclassified,low,weak signals: 24% zeros (sparse fields); deep hierarchy (max level 4); 97% cords have subsidiaries,4,deep_hierarchical_grouped,"""Peru, Fundort: Pachacmac""","""Central Coast, Peru""",226,99,4,0.707,0.071,29,0,7,610,0.243,0.657,0,0.97,2,0.571,5
+1000505,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (71%); 17% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 86% cords have subsidiaries],2,census_format_paired,Ica,"""South Coast, Peru""",120,35,3,1.0,0.829,0,0,17,701,0.171,0.571,0,0.857,2,0.706,4
+1000506,census-like,medium,97% values < 20; shallow (max level 2); 40% zeros (sparse fields),5,deep_sparse_mixed,Huacho,"""Central Coast, Peru""",167,134,2,1.0,0.761,0,0,1,57,0.403,0.97,0,0.231,0,0.0,10
+1000507,census-like,medium,95% values < 20; shallow (max level 2); 44% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,"""Central Coast, Peru""",132,78,2,0.987,0.769,1,0,1,101,0.442,0.948,0,0.551,0,0.0,15
+1000508,unclassified,low,weak signals: 92% values < 20; shallow (max level 2); large values (max 4657),5,deep_sparse_mixed,Pachacamac,"""Central Coast, Peru""",236,216,2,0.995,0.532,1,0,0,4657,0.67,0.921,1,0.093,0,0.0,24
+1000509,unclassified,medium,mixed signals: census=[96% values < 20; 25% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 1015); 27% cords have subsidiaries],5,deep_sparse_mixed,"""Santa Clara, Nazca""","""South Coast, Peru""",369,257,3,0.988,0.911,3,0,1,1015,0.252,0.957,1,0.268,2,0.64,16
+1000510,census-like,medium,78% values < 20; shallow (max level 1); 25% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,"""Central Coast, Peru""",126,126,1,1.0,0.976,0,0,4,78,0.246,0.778,0,0.0,0,0.0,11
+1000511,census-like,medium,fixed 2-cord color groups (91%); shallow (max level 1); 27% zeros (sparse fields),3,large_value_flat,Pachacamac,"""Central Coast, Peru""",86,86,1,0.988,0.849,1,0,223,6669,0.271,0.271,1,0.0,2,0.907,8
+1000512,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (87%); 31% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 6678)],4,deep_hierarchical_grouped,Pachacamac,"""Central Coast, Peru""",137,110,3,0.991,0.845,1,0,156,6678,0.312,0.33,1,0.173,2,0.873,7
+1000513,unclassified,low,weak signals: 83% values < 20; deep hierarchy (max level 3); 44% cords have subsidiaries,5,deep_sparse_mixed,Pachacamac,"""Central Coast, Peru""",113,77,3,1.0,0.429,0,0,0,248,0.753,0.831,0,0.442,0,0.0,10
+1000514,unclassified,medium,mixed signals: census=[76% values < 20; 35% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 3000); 34% cords have subsidiaries],4,deep_hierarchical_grouped,unknown,unknown,167,113,3,0.85,0.239,17,0,3,3000,0.354,0.76,1,0.336,0,0.0,15
+1000515,unclassified,medium,mixed signals: census=[83% values < 20; 37% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 80% cords have subsidiaries],4,deep_hierarchical_grouped,unknown,unknown,79,30,3,1.0,0.6,0,0,3,202,0.367,0.833,0,0.8,0,0.0,14
+1000516,unclassified,medium,mixed signals: census=[95% values < 20; 33% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 57% cords have subsidiaries],5,deep_sparse_mixed,unknown,unknown,50,21,3,1.0,0.762,0,0,4,21,0.333,0.952,0,0.571,0,0.0,11
+1000517,census-like,medium,75% values < 20; shallow (max level 2); 25% zeros (sparse fields),5,deep_sparse_mixed,unknown,unknown,12,8,2,1.0,0.625,0,0,16,263,0.25,0.75,0,0.5,0,0.0,6
+1000518,unclassified,medium,mixed signals: census=[71% values < 20; 34% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 1534); 34% cords have subsidiaries],4,deep_hierarchical_grouped,unknown,unknown,164,117,3,1.0,0.769,0,0,6,1534,0.342,0.709,1,0.342,0,0.0,39
+1000519,unclassified,low,weak signals: 88% values < 20; shallow (max level 2); 28% cords have subsidiaries,5,deep_sparse_mixed,Pachacamac,"""Central Coast, Peru""",190,148,2,1.0,0.48,0,0,0,236,0.797,0.878,0,0.284,0,0.0,23
+1000520,census-like,medium,97% values < 20; shallow (max level 2); 51% zeros (sparse fields),5,deep_sparse_mixed,Pisco,"""South Coast, Peru""",94,71,2,1.0,0.859,0,0,0,56,0.507,0.972,0,0.296,0,0.0,29
+1000521,unclassified,low,weak signals: 91% values < 20; shallow (max level 2),5,deep_sparse_mixed,Ica/Pisco,"""South Coast, Peru""",78,70,2,0.986,0.986,1,0,0,438,0.638,0.913,0,0.086,0,0.0,6
+1000522,census-like,medium,fixed 2-cord color groups (77%); 94% values < 20; shallow (max level 1),2,census_format_paired,Ica/Pisco,"""South Coast, Peru""",95,95,1,1.0,0.137,0,0,0,1110,0.779,0.937,1,0.0,2,0.766,13
+1000523,census-like,medium,72% values < 20; shallow (max level 2); 23% zeros (sparse fields),5,deep_sparse_mixed,Pachacamac,"""Central Coast, Peru""",196,195,2,1.0,0.933,0,0,7,4701,0.226,0.718,1,0.005,0,0.0,7
+1000524,warehouse-like,medium,deep hierarchy (max level 3); large values (max 1486); 31% cords have subsidiaries,4,deep_hierarchical_grouped,Pachacamac,"""Central Coast, Peru""",164,102,3,1.0,0.882,0,0,11,1486,0.245,0.686,1,0.314,0,0.0,17
+1000525,census-like,medium,100% values < 20; shallow (max level 1); 18% zeros (sparse fields),2,census_format_paired,Pachacamac,"""Central Coast, Peru""",17,17,1,1.0,0.941,0,0,3,15,0.176,1.0,0,0.0,0,0.0,7
+1000526,unclassified,medium,mixed signals: census=[95% values < 20; 29% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); 61% cords have subsidiaries],4,deep_hierarchical_grouped,unknown,unknown,268,137,4,0.942,0.781,8,0,2,110,0.295,0.953,0,0.613,2,0.521,14
+1000527,unclassified,medium,mixed signals: census=[fixed 3-cord color groups (100%); 100% values < 20] warehouse=[deep hierarchy (max level 4); 203% cords have subsidiaries],4,deep_hierarchical_grouped,Pachacamac,"""Central Coast, Peru""",169,32,4,1.0,1.0,0,0,0,0,1.0,1.0,0,2.031,3,1.0,2
+1000528,unclassified,low,weak signals: 42% zeros (sparse fields); deep hierarchy (max level 3); 31% cords have subsidiaries,4,deep_hierarchical_grouped,Ocucaje,"""South Coast, Peru""",119,87,3,0.989,0.816,1,0,6,656,0.419,0.686,0,0.31,0,0.0,13
+1000529,unclassified,low,weak signals: shallow (max level 1); 18% zeros (sparse fields),3,large_value_flat,Pachacamac,"""Central Coast, Peru""",62,62,1,0.984,0.71,1,0,22,932,0.18,0.41,0,0.0,0,0.0,5
+1000530,unclassified,low,weak signals: 97% values < 20; shallow (max level 1),5,deep_sparse_mixed,Ica,"""South Coast, Peru""",65,65,1,1.0,0.108,0,0,0,60,0.969,0.969,0,0.0,0,0.0,35
+1000531,census-like,medium,78% values < 20; shallow (max level 1); 33% zeros (sparse fields),2,census_format_paired,Ica,"""South Coast, Peru""",9,9,1,1.0,0.778,0,0,2,37,0.333,0.778,0,0.0,0,0.0,6
+1000532,census-like,medium,fixed 2-cord color groups (80%); 80% values < 20; shallow (max level 1),2,census_format_paired,Ica,"""South Coast, Peru""",10,10,1,1.0,0.4,0,0,0,118,0.8,0.8,0,0.0,2,0.8,4
+1000533,census-like,medium,93% values < 20; shallow (max level 2); 30% zeros (sparse fields),2,census_format_paired,Ica,"""South Coast, Peru""",58,44,2,0.977,0.773,1,0,3,104,0.302,0.93,0,0.318,2,0.682,4
+1000534,census-like,medium,84% values < 20; shallow (max level 1); 28% zeros (sparse fields),2,census_format_paired,Ica,"""South Coast, Peru""",80,80,1,1.0,0.825,0,0,12,115,0.275,0.838,0,0.0,3,0.654,4
+1000535,census-like,medium,74% values < 20; shallow (max level 1); 30% zeros (sparse fields),2,census_format_paired,unknown,unknown,23,23,1,1.0,0.826,0,0,8,54,0.304,0.739,0,0.0,0,0.0,11
+1000536,unclassified,medium,mixed signals: census=[shallow (max level 2); 22% zeros (sparse fields)] warehouse=[large values (max 2529); 25% cords have subsidiaries],3,large_value_flat,Pachacamac,"""Central Coast, Peru""",47,36,2,1.0,0.833,0,0,113,2529,0.222,0.389,1,0.25,0,0.0,9
+1000537,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),5,deep_sparse_mixed,Pisco,"""South Coast, Peru""",24,24,1,1.0,0.292,0,0,0,0,1.0,1.0,0,0.0,0,0.0,3
+1000538,unclassified,low,weak signals: 99% values < 20; shallow (max level 1),5,deep_sparse_mixed,Pisco,"""South Coast, Peru""",75,75,1,1.0,0.427,0,0,0,73,0.987,0.987,0,0.0,0,0.0,12
+1000539,census-like,medium,74% values < 20; shallow (max level 2); 54% zeros (sparse fields),5,deep_sparse_mixed,Ica,"""South Coast, Peru""",194,189,2,0.995,0.937,1,0,0,153,0.543,0.739,0,0.021,0,0.0,19
+1000540,unclassified,medium,mixed signals: census=[81% values < 20; 22% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 33% cords have subsidiaries],2,census_format_paired,Pachacamac,"""Central Coast, Peru""",59,36,3,1.0,0.944,0,0,8,171,0.222,0.806,0,0.333,2,0.556,4
+1000541,census-like,medium,fixed 2-cord color groups (80%); 81% values < 20; shallow (max level 2),4,deep_hierarchical_grouped,Ica/Pisco,"""South Coast, Peru""",954,864,2,1.0,0.973,0,0,0,898,0.747,0.813,0,0.104,2,0.8,18
+1000542,unclassified,low,weak signals: 86% values < 20; shallow (max level 2),5,deep_sparse_mixed,Huacho,"""North-Central Coast, Peru""",134,125,2,1.0,0.784,0,0,0,156,0.608,0.864,0,0.072,0,0.0,13
+1000543,census-like,medium,71% values < 20; shallow (max level 2); 49% zeros (sparse fields),5,deep_sparse_mixed,Huacho,"""North-Central Coast, Peru""",144,126,2,1.0,0.73,0,0,3,177,0.492,0.714,0,0.143,0,0.0,20
+1000544,census-like,medium,fixed 2-cord color groups (84%); shallow (max level 1); 31% zeros (sparse fields),3,large_value_flat,unknown,unknown,98,98,1,1.0,0.878,0,0,85,3419,0.306,0.347,1,0.0,2,0.837,5
+1000545,unclassified,medium,mixed signals: census=[85% values < 20; 22% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 38% cords have subsidiaries],5,deep_sparse_mixed,unknown,unknown,194,130,3,1.0,0.931,0,0,4,712,0.223,0.846,0,0.385,0,0.0,17
+1000546,unclassified,low,weak signals: deep hierarchy (max level 5); 132% cords have subsidiaries,4,deep_hierarchical_grouped,unknown,unknown,149,41,5,1.0,0.951,0,0,17,989,0.146,0.537,0,1.317,0,0.0,5
+1000547,census-like,medium,fixed 2-cord color groups (79%); 90% values < 20; shallow (max level 2); 17% zeros (sparse fields),5,deep_sparse_mixed,Ica,"""South Coast, Peru""",233,206,2,0.995,0.966,1,0,3,136,0.166,0.898,0,0.092,2,0.786,11
+1000548,census-like,medium,fixed 2-cord color groups (86%); 75% values < 20; shallow (max level 2),2,census_format_paired,Pachacamac,"""Central Coast, Peru""",29,28,2,1.0,0.929,0,0,4,404,0.071,0.75,0,0.036,2,0.857,2
+1000549,unclassified,medium,mixed signals: census=[95% values < 20; 32% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 39% cords have subsidiaries],2,census_format_paired,Unknown,unknown,71,44,3,1.0,0.864,0,0,2,61,0.318,0.955,0,0.386,2,0.682,6
+1000550,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,Pachacamac,"""Central Coast, Peru""",7,7,1,1.0,0.857,0,1,4,11,0.0,1.0,0,0.0,0,0.0,4
+1000551,census-like,medium,73% values < 20; shallow (max level 1); 57% zeros (sparse fields),2,census_format_paired,unknown,unknown,30,30,1,1.0,0.533,0,0,0,215,0.567,0.733,0,0.0,0,0.0,8
+1000552,unclassified,medium,mixed signals: census=[97% values < 20; 34% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 71% cords have subsidiaries],2,census_format_paired,Ica,"""South Coast, Peru""",86,38,3,1.0,0.895,0,0,2,33,0.342,0.974,0,0.711,2,0.684,7
+1000553,unclassified,low,weak signals: 90% values < 20; shallow (max level 2),5,deep_sparse_mixed,unknown,unknown,52,50,2,1.0,0.9,0,0,0,131,0.68,0.9,0,0.04,0,0.0,23
+1000554,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (79%); 29% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 1677)],4,deep_hierarchical_grouped,unknown,unknown,76,67,3,0.985,0.672,1,0,15,1677,0.288,0.53,1,0.119,2,0.794,7
+1000555,census-like,medium,fixed 2-cord color groups (81%); 93% values < 20; shallow (max level 1),5,deep_sparse_mixed,Pachacamac,"""Central Coast, Peru""",72,72,1,1.0,0.931,0,0,2,48,0.139,0.931,0,0.0,2,0.806,6
+1000556,census-like,medium,fixed 2-cord color groups (82%); 76% values < 20; shallow (max level 1),5,deep_sparse_mixed,Pachacamac,"""Central Coast, Peru""",34,34,1,1.0,0.882,0,0,14,316,0.029,0.765,0,0.0,2,0.824,6
+1000558,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1); large values (max 31110),3,large_value_flat,Pachacamac,"""Central Coast, Peru""",15,15,1,1.0,0.867,0,220,3332,31110,0.0,0.0,1,0.0,2,1.0,1
+1000559,unclassified,low,weak signals: shallow (max level 2); large values (max 11446),3,large_value_flat,Pachacamac,"""Central Coast, Peru""",24,21,2,1.0,0.619,0,0,60,11446,0.143,0.238,1,0.143,0,0.0,13
+1000560,unclassified,low,weak signals: shallow (max level 2); large values (max 3454),3,large_value_flat,Pachacamac,"""Central Coast, Peru""",15,14,2,1.0,0.5,0,0,310,3454,0.143,0.214,1,0.071,0,0.0,13
+1000561,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1); 16% zeros (sparse fields),2,census_format_paired,Ica,"""South Coast, Peru""",19,19,1,1.0,0.895,0,0,2,5,0.158,1.0,0,0.0,2,1.0,3
+1000562,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 2),2,census_format_paired,"Ullujaya, Ocucaje, Ica",,28,24,2,0.208,0.208,19,0,1,1,0.2,1.0,0,0.083,2,1.0,2
+1000563,census-like,medium,fixed 2-cord color groups (80%); 94% values < 20; shallow (max level 1),5,deep_sparse_mixed,"Ullujaya, Ocucaje, Ica",,82,82,1,0.427,0.427,47,0,0,131,0.743,0.943,0,0.0,2,0.8,12
+1000564,unclassified,low,weak signals: shallow (max level 2); 53% zeros (sparse fields); 63% cords have subsidiaries,5,deep_sparse_mixed,unknown,,183,81,2,0.21,0.111,64,0,0,31,0.529,0.588,0,0.63,0,0.0,14
+1000565,unclassified,medium,mixed signals: census=[shallow (max level 2); 19% zeros (sparse fields)] warehouse=[large values (max 4811); 66% cords have subsidiaries],4,deep_hierarchical_grouped,Costa Sur,,367,108,2,0.287,0.167,77,0,150,4811,0.194,0.226,1,0.657,2,0.667,4
+1000566,unclassified,low,weak signals: 91% values < 20; shallow (max level 2); 23% cords have subsidiaries,5,deep_sparse_mixed,"Costa Central, Huacho",,32,26,2,0.423,0.0,15,0,0,660,0.909,0.909,0,0.231,0,0.0,12
+1000567,unclassified,low,weak signals: 100% values < 20; shallow (max level 2); 93% cords have subsidiaries,5,deep_sparse_mixed,unknown,,257,30,2,0.833,0.8,5,0,0,0,1.0,1.0,0,0.933,0,0.0,12
+1000569,census-like,medium,100% values < 20; shallow (max level 2); 33% zeros (sparse fields),2,census_format_paired,unknown,,24,22,2,0.409,0.409,13,0,1,1,0.333,1.0,0,0.091,0,0.0,3
+1000570,unclassified,low,weak signals: 95% values < 20; deep hierarchy (max level 3); 35% cords have subsidiaries,5,deep_sparse_mixed,unknown,,125,79,3,0.544,0.456,36,0,0,191,0.837,0.953,0,0.354,0,0.0,12
+1000571,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,unknown,,55,53,2,0.943,0.906,3,0,0,0,1.0,1.0,0,0.038,0,0.0,13
+1000572,unclassified,low,weak signals: fixed 5-cord color groups (100%); shallow (max level 1),2,census_format_paired,unknown,,11,11,1,0.182,0.182,9,0,1,1,0.5,1.0,0,0.0,5,1.0,2
+1000573,unclassified,low,weak signals: deep hierarchy (max level 3); 107% cords have subsidiaries,2,census_format_paired,unknown,,39,15,3,0.333,0.333,10,0,0,1,0.6,1.0,0,1.067,3,0.6,3
+1000574,unclassified,low,weak signals: 97% values < 20; deep hierarchy (max level 5); 35% cords have subsidiaries,5,deep_sparse_mixed,"Región Sur, Quillagua, Valle de Loa",,82,51,5,0.706,0.627,15,0,0,21,0.917,0.972,0,0.353,2,0.52,6
+1000575,unclassified,low,weak signals: fixed 2-cord color groups (70%); 100% values < 20; deep hierarchy (max level 3),5,deep_sparse_mixed,unknown,,66,54,3,0.519,0.463,26,0,0,0,1.0,1.0,0,0.167,2,0.704,4
+1000576,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 4); 28% cords have subsidiaries,5,deep_sparse_mixed,unknown,,86,61,4,0.525,0.492,29,0,0,1,0.938,1.0,0,0.279,2,0.667,6
+1000577,unclassified,low,weak signals: 96% values < 20; shallow (max level 2),5,deep_sparse_mixed,"Armatambo, Lima, Central Coast",,34,32,2,0.75,0.688,8,0,0,20,0.875,0.958,0,0.062,0,0.0,5
+1000578,census-like,medium,fixed 5-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,unknown,,9,9,1,1.0,1.0,0,0,0,0,1.0,1.0,0,0.0,5,1.0,2
+1000579,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,unknown,,7,7,1,0.857,0.857,1,0,0,0,1.0,1.0,0,0.0,0,0.0,3
+1000580,census-like,medium,fixed 11-cord color groups (100%); 92% values < 20; shallow (max level 2),2,census_format_paired,foothills of Cerro Solar,,29,20,2,0.6,0.2,8,0,0,31,0.667,0.917,0,0.45,11,1.0,3
+1000581,census-like,medium,fixed 2-cord color groups (75%); 100% values < 20; shallow (max level 1),2,census_format_paired,unknown,,32,32,1,0.406,0.156,19,0,0,10,0.846,1.0,0,0.0,2,0.75,6
+1000582,unclassified,low,weak signals: 91% values < 20; shallow (max level 1),2,census_format_paired,unknown,,34,34,1,0.324,0.0,23,0,0,60,0.909,0.909,0,0.0,0,0.0,3
+1000583,unclassified,low,weak signals: 100% values < 20; shallow (max level 2),5,deep_sparse_mixed,unknown,,47,40,2,1.0,0.15,0,0,0,0,1.0,1.0,0,0.175,2,0.65,2
+1000584,unclassified,low,weak signals: 88% values < 20; shallow (max level 2),5,deep_sparse_mixed,unknown,,54,50,2,0.84,0.48,8,0,0,210,0.857,0.881,0,0.06,0,0.0,14
+1000585,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 3); 37% cords have subsidiaries,2,census_format_paired,unknown,,33,19,3,0.474,0.316,10,0,0,1,0.778,1.0,0,0.368,2,0.667,3
+1000586,unclassified,low,weak signals: 83% values < 20; 59% zeros (sparse fields); deep hierarchy (max level 3),5,deep_sparse_mixed,unknown,,180,162,3,0.179,0.117,133,0,0,231,0.586,0.828,0,0.074,2,0.605,14
+1000587,census-like,medium,fixed 2-cord color groups (88%); 100% values < 20; shallow (max level 2),2,census_format_paired,unknown,,41,32,2,0.656,0.531,11,0,0,11,0.714,1.0,0,0.281,2,0.875,4
+1000588,unclassified,low,weak signals: 93% values < 20; shallow (max level 1),5,deep_sparse_mixed,unknown,,189,189,1,0.392,0.175,115,0,0,191,0.865,0.932,0,0.0,0,0.0,12
+1000589,unclassified,low,weak signals: 95% values < 20; shallow (max level 2); 60% cords have subsidiaries,5,deep_sparse_mixed,unknown,,49,30,2,0.7,0.533,9,0,0,101,0.905,0.952,0,0.6,0,0.0,9
+1000590,unclassified,low,weak signals: 100% values < 20; 53% zeros (sparse fields); deep hierarchy (max level 3),2,census_format_paired,unknown,,75,62,3,0.581,0.565,26,0,0,1,0.528,1.0,0,0.161,2,0.622,9
+1000591,unclassified,medium,mixed signals: census=[84% values < 20; 56% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 1001); 27% cords have subsidiaries],5,deep_sparse_mixed,Pachacamac,,92,59,3,0.424,0.322,34,0,0,1001,0.56,0.84,1,0.271,0,0.0,16
+1000592,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (100%); 92% values < 20] warehouse=[deep hierarchy (max level 3); 119% cords have subsidiaries],4,deep_hierarchical_grouped,Pachacamac,,51,16,3,0.812,0.5,3,0,0,21,0.923,0.923,0,1.188,2,1.0,1
+1000593,unclassified,low,weak signals: 91% values < 20; shallow (max level 1),5,deep_sparse_mixed,Costa Sur,,100,100,1,0.34,0.26,66,0,0,341,0.853,0.912,0,0.0,2,0.52,7
+1000595,warehouse-like,medium,deep hierarchy (max level 3); large values (max 443801); 30% cords have subsidiaries,3,large_value_flat,Incahuasi,,14,10,3,0.8,0.1,2,0,221,443801,0.125,0.25,1,0.3,0,0.0,2
+1000597,warehouse,high,Inkawasi anchor; deep hierarchy (max level 3); large values (max 1201),4,deep_hierarchical_grouped,Incahuasi,,90,86,3,0.512,0.337,42,0,0,1201,0.614,0.659,1,0.047,2,0.907,5
+1000598,warehouse,high,Inkawasi anchor; deep hierarchy (max level 4); large values (max 5901); 40% cords have subsidiaries,4,deep_hierarchical_grouped,Incahuasi,,176,118,4,0.602,0.212,47,0,0,5901,0.648,0.676,1,0.398,2,0.814,5
+1000599,warehouse,high,Inkawasi anchor; deep hierarchy (max level 3),2,census_format_paired,Incahuasi,,48,41,3,0.317,0.098,28,0,11,701,0.462,0.615,0,0.171,2,1.0,2
+1000600,warehouse,high,Inkawasi anchor,2,census_format_paired,Incahuasi,,15,13,2,0.462,0.231,7,0,1,1,0.333,1.0,0,0.154,2,0.833,2
+1000601,warehouse,high,Inkawasi anchor; deep hierarchy (max level 3); 83% cords have subsidiaries,2,census_format_paired,Incahuasi,,47,24,3,0.542,0.333,11,0,1,301,0.231,0.769,0,0.833,2,0.833,3
+1000602,warehouse,high,Inkawasi anchor; 25% cords have subsidiaries,2,census_format_paired,Incahuasi,,15,12,2,0.667,0.417,4,0,0,101,0.875,0.875,0,0.25,7,1.0,2
+1000603,warehouse,high,Inkawasi anchor; deep hierarchy (max level 5); 137% cords have subsidiaries,4,deep_hierarchical_grouped,Incahuasi,,490,138,5,0.558,0.348,61,0,0,230,0.74,0.792,0,1.37,2,0.812,4
+1000604,warehouse,high,Inkawasi anchor,5,deep_sparse_mixed,Incahuasi,,237,236,2,0.674,0.665,77,0,0,11,0.73,1.0,0,0.004,0,0.0,13
+1000605,warehouse,high,Inkawasi anchor,5,deep_sparse_mixed,Incahuasi,,213,211,2,0.578,0.365,89,0,0,201,0.836,0.934,0,0.009,0,0.0,21
+1000606,warehouse,high,Inkawasi anchor; deep hierarchy (max level 3); 29% cords have subsidiaries,2,census_format_paired,Incahuasi,,25,14,3,0.429,0.429,8,0,1,1,0.167,1.0,0,0.286,4,1.0,2
+1000607,warehouse,high,Inkawasi anchor; deep hierarchy (max level 3); large values (max 33101); 26% cords have subsidiaries,4,deep_hierarchical_grouped,Incahuasi,,174,132,3,0.523,0.364,63,0,0,33101,0.696,0.696,1,0.258,0,0.0,17
+1000608,warehouse,high,Inkawasi anchor; large values (max 1401),4,deep_hierarchical_grouped,Incahuasi,,88,82,2,0.427,0.171,47,0,101,1401,0.314,0.4,1,0.061,0,0.0,3
+1000609,warehouse,high,Inkawasi anchor; deep hierarchy (max level 4); large values (max 5901),4,deep_hierarchical_grouped,Incahuasi,,131,103,4,0.689,0.194,32,0,0,5901,0.563,0.577,1,0.184,0,0.0,6
+1000610,warehouse,high,Inkawasi anchor; deep hierarchy (max level 4); large values (max 131061); 27% cords have subsidiaries,4,deep_hierarchical_grouped,Incahuasi,,169,131,4,0.534,0.183,61,0,130,131061,0.414,0.429,1,0.267,0,0.0,15
+1000611,warehouse,high,Inkawasi anchor; deep hierarchy (max level 3); large values (max 224001),4,deep_hierarchical_grouped,Incahuasi,,330,289,3,0.689,0.367,90,0,0,224001,0.688,0.714,1,0.114,0,0.0,9
+1000612,warehouse,high,Inkawasi anchor; deep hierarchy (max level 3); large values (max 12001); 94% cords have subsidiaries,4,deep_hierarchical_grouped,Incahuasi,,381,162,3,0.586,0.185,67,0,0,12001,0.526,0.705,1,0.938,2,0.841,7
+1000613,warehouse,high,Inkawasi anchor; deep hierarchy (max level 4); 156% cords have subsidiaries,4,deep_hierarchical_grouped,Incahuasi,,92,32,4,0.375,0.062,20,0,20,170,0.167,0.5,0,1.562,2,0.812,5
+1000614,warehouse,high,Inkawasi anchor; deep hierarchy (max level 3); 74% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,362,173,3,0.543,0.439,79,0,0,101,0.83,0.989,0,0.74,2,0.709,14
+1000615,unclassified,low,weak signals: 85% values < 20; shallow (max level 2); large values (max 6701),5,deep_sparse_mixed,Incahuasi,,87,83,2,0.892,0.759,9,0,0,6701,0.851,0.851,1,0.048,0,0.0,6
+1000616,unclassified,low,weak signals: 90% values < 20; shallow (max level 2); large values (max 22201),5,deep_sparse_mixed,Incahuasi,,124,114,2,0.877,0.746,14,0,0,22201,0.88,0.9,1,0.079,0,0.0,16
+1000617,unclassified,low,weak signals: 85% values < 20; shallow (max level 2); large values (max 4401),5,deep_sparse_mixed,Incahuasi,,94,93,2,0.871,0.527,12,0,0,4401,0.79,0.852,1,0.011,0,0.0,8
+1000618,unclassified,low,weak signals: 80% values < 20; deep hierarchy (max level 3); 26% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,133,101,3,0.703,0.376,30,0,0,981,0.676,0.803,0,0.257,0,0.0,21
+1000619,unclassified,low,weak signals: shallow (max level 2); large values (max 33101),4,deep_hierarchical_grouped,Incahuasi,,125,112,2,0.366,0.098,71,0,270,33101,0.146,0.146,1,0.107,0,0.0,11
+1000620,unclassified,low,weak signals: shallow (max level 2); 100% cords have subsidiaries,2,census_format_paired,Incahuasi,,15,5,2,0.2,0.0,4,1,1,1,0.0,1.0,0,1.0,0,0.0,1
+1000621,unclassified,low,weak signals: fixed 2-cord color groups (100%); deep hierarchy (max level 3); 67% cords have subsidiaries,2,census_format_paired,Incahuasi,,21,12,3,0.417,0.083,7,0,11,301,0.2,0.6,0,0.667,2,1.0,1
+1000622,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (79%); 54% zeros (sparse fields)] warehouse=[deep hierarchy (max level 4); large values (max 2711); 57% cords have subsidiaries],4,deep_hierarchical_grouped,Incahuasi,,247,150,4,0.58,0.233,63,0,0,2711,0.54,0.609,1,0.573,2,0.787,7
+1000623,unclassified,medium,mixed signals: census=[fixed 3-cord color groups (90%); 28% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); large values (max 29001)],4,deep_hierarchical_grouped,Incahuasi,,322,298,3,0.406,0.218,177,0,161,29001,0.281,0.339,1,0.077,3,0.899,4
+1000624,unclassified,medium,mixed signals: census=[fixed 2-cord color groups (72%); 83% values < 20] warehouse=[deep hierarchy (max level 5); large values (max 1201); 243% cords have subsidiaries],4,deep_hierarchical_grouped,Incahuasi,,250,37,5,0.649,0.378,13,0,0,1201,0.667,0.833,1,2.432,2,0.722,4
+1000625,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),5,deep_sparse_mixed,Incahuasi,,36,36,1,0.583,0.111,15,0,0,1,0.81,1.0,0,0.0,0,0.0,10
+1000626,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,Incahuasi,,4,4,1,0.25,0.25,3,1,1,1,0.0,1.0,0,0.0,0,0.0,4
+1000627,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1),2,census_format_paired,Incahuasi,,8,8,1,0.375,0.125,5,0,0,11,0.667,1.0,0,0.0,2,1.0,2
+1000628,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 3); 39% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,32,18,3,0.333,0.278,12,0,0,1,0.833,1.0,0,0.389,0,0.0,10
+1000629,unclassified,low,weak signals: 94% values < 20; deep hierarchy (max level 3); 27% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,193,149,3,0.584,0.503,62,0,0,51,0.678,0.943,0,0.268,0,0.0,32
+1000630,census-like,medium,fixed 2-cord color groups (83%); 100% values < 20; shallow (max level 2),2,census_format_paired,Incahuasi,,13,12,2,0.5,0.0,6,0,0,1,0.667,1.0,0,0.083,2,0.833,2
+1000631,unclassified,low,weak signals: shallow (max level 2); large values (max 5700); 100% cords have subsidiaries,3,large_value_flat,Incahuasi,,6,3,2,0.667,0.0,1,0,5700,5700,0.5,0.5,1,1.0,0,0.0,3
+1000632,unclassified,medium,cords present but no decodable values (missing turn data or non-numerical),2,census_format_paired,Incahuasi,,6,6,1,0.0,0.0,6,,,,0,0,0,0.0,0,0.0,3
+1000633,unclassified,medium,mixed signals: census=[93% values < 20; 57% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 22% cords have subsidiaries],5,deep_sparse_mixed,Incahuasi,,95,76,3,0.368,0.158,48,0,0,601,0.571,0.929,0,0.224,0,0.0,21
+1000634,unclassified,low,weak signals: 99% values < 20; deep hierarchy (max level 4); 100% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,374,160,4,0.762,0.606,38,0,0,41,0.877,0.992,0,1.0,0,0.0,14
+1000635,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 4); 43% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,126,87,4,0.552,0.46,39,0,0,1,0.646,1.0,0,0.425,0,0.0,25
+1000636,census-like,medium,fixed 2-cord color groups (87%); 100% values < 20; shallow (max level 1); 28% zeros (sparse fields),2,census_format_paired,Incahuasi,,30,30,1,0.967,0.567,1,0,1,1,0.276,1.0,0,0.0,2,0.867,3
+1000637,unclassified,medium,mixed signals: census=[94% values < 20; 58% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 24% cords have subsidiaries],5,deep_sparse_mixed,Incahuasi,,78,59,3,0.61,0.458,23,0,0,101,0.583,0.944,0,0.237,0,0.0,25
+1000638,unclassified,medium,cords present but no decodable values (missing turn data or non-numerical),2,census_format_paired,Incahuasi,,60,10,2,0.0,0.0,10,,,,0,0,0,1.0,7,1.0,2
+1000639,unclassified,low,weak signals: fixed 2-cord color groups (100%); shallow (max level 1),2,census_format_paired,Incahuasi,,10,10,1,0.3,0.3,7,0,0,0,1.0,1.0,0,0.0,2,1.0,1
+1000640,census-like,medium,fixed 2-cord color groups (100%); 100% values < 20; shallow (max level 1),2,census_format_paired,Incahuasi,,9,9,1,1.0,1.0,0,0,1,1,0.111,1.0,0,0.0,2,1.0,1
+1000641,unclassified,medium,cords present but no decodable values (missing turn data or non-numerical),2,census_format_paired,Incahuasi,,5,5,1,0.0,0.0,5,,,,0,0,0,0.0,0,0.0,1
+1000642,unclassified,low,weak signals: 78% values < 20; shallow (max level 2); 30% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,13,10,2,0.9,0.6,1,0,0,40,0.778,0.778,0,0.3,0,0.0,6
+1000643,unclassified,medium,cords present but no decodable values (missing turn data or non-numerical),2,census_format_paired,Incahuasi,,6,3,2,0.0,0.0,3,,,,0,0,0,1.0,0,0.0,1
+1000644,unclassified,low,weak signals: shallow (max level 2); 33% cords have subsidiaries,3,large_value_flat,Incahuasi,,4,3,2,1.0,0.0,0,60,60,60,0.0,0.0,0,0.333,0,0.0,3
+1000645,unclassified,low,weak signals: shallow (max level 2); 100% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,11,4,2,0.75,0.5,1,0,0,0,1.0,1.0,0,1.0,0,0.0,3
+1000646,unclassified,medium,mixed signals: census=[fixed 5-cord color groups (100%); 100% values < 20; 56% zeros (sparse fields)] warehouse=[deep hierarchy (max level 3); 92% cords have subsidiaries],2,census_format_paired,Incahuasi,,24,12,3,0.75,0.75,3,0,0,1,0.556,1.0,0,0.917,5,1.0,2
+1000647,unclassified,low,weak signals: 100% values < 20; deep hierarchy (max level 4); 100% cords have subsidiaries,5,deep_sparse_mixed,Incahuasi,,74,33,4,0.758,0.545,8,0,0,11,0.64,1.0,0,1.0,0,0.0,14
+1000649,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,"Huaca San Pedro, Armatambo",,32,32,1,0.656,0.344,11,0,0,1,0.714,1.0,0,0.0,0,0.0,15
+1000650,census-like,medium,93% values < 20; shallow (max level 2); 50% zeros (sparse fields),5,deep_sparse_mixed,"Huaca San Pedro, Armatambo",,198,183,2,0.514,0.268,89,0,1,4560,0.5,0.926,1,0.082,0,0.0,34
+1000651,census-like,medium,100% values < 20; shallow (max level 1); 44% zeros (sparse fields),2,census_format_paired,"Armatambo, Huaca San Pedro",,22,22,1,0.409,0.045,13,0,1,1,0.444,1.0,0,0.0,0,0.0,5
+1000652,census-like,medium,100% values < 20; shallow (max level 1); 20% zeros (sparse fields),2,census_format_paired,"Armatambo, Huaca San Pedro",,14,14,1,0.714,0.714,4,0,1,1,0.2,1.0,0,0.0,2,0.571,4
+1000653,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,"Armatambo, Huaca San Pedro",,6,6,1,0.5,0.333,3,0,11,11,0.333,1.0,0,0.0,0,0.0,5
+1000654,unclassified,low,weak signals: 94% values < 20; shallow (max level 2); large values (max 1450),5,deep_sparse_mixed,"Armatambo, Huaca San Pedro",,57,55,2,0.618,0.527,21,0,0,1450,0.618,0.941,1,0.018,0,0.0,16
+1000655,unclassified,low,weak signals: 100% values < 20; shallow (max level 1),2,census_format_paired,"Armatambo, Huaca San Pedro",,29,29,1,0.552,0.483,13,0,0,11,0.688,1.0,0,0.0,0,0.0,16
+1000656,census-like,medium,100% values < 20; shallow (max level 1); 48% zeros (sparse fields),2,census_format_paired,"Armatambo, Huaca San Pedro",,35,35,1,0.714,0.486,10,0,1,1,0.48,1.0,0,0.0,0,0.0,13
+1000657,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,"Armatambo, Huaca San Pedro",,8,8,1,0.25,0.25,6,0,0,0,1.0,1.0,0,0.0,0,0.0,6
+1000658,unclassified,low,weak signals: 98% values < 20; deep hierarchy (max level 3); 46% cords have subsidiaries,5,deep_sparse_mixed,"Armatambo, Huaca San Pedro",,272,166,3,0.645,0.5,59,0,0,41,0.804,0.981,0,0.464,0,0.0,22
+1000659,census-like,medium,100% values < 20; shallow (max level 2); 59% zeros (sparse fields),5,deep_sparse_mixed,"Armatambo, Huaca San Pedro",,56,53,2,0.736,0.642,14,0,0,1,0.59,1.0,0,0.057,0,0.0,16
+1000660,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,"Armatambo, Huaca San Pedro",,4,4,1,0.25,0.0,3,0,0,0,1.0,1.0,0,0.0,0,0.0,4
+1000661,unclassified,low,weak signals: shallow (max level 1),2,census_format_paired,"Armatambo, Huaca San Pedro",,5,5,1,0.4,0.2,3,0,0,0,1.0,1.0,0,0.0,0,0.0,5
