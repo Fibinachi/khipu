@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 
 QA = '/home/hatch/workspace/quipu-analysis'
 sys.path.insert(0, QA)
-sys.path.insert(0, QA + '/templates')
+sys.path.insert(0, QA + '/structural-spec/templates')
 from extract_templates import segment_rows
 
 DB = QA + '/okr-khipu.db'
@@ -23,7 +23,7 @@ BYKHIPU = OUT + '/by_khipu'
 os.makedirs(BYKHIPU, exist_ok=True)
 
 print('loading cache...', flush=True)
-with open(QA + '/templates/cache.pkl', 'rb') as f:
+with open(QA + '/structural-spec/templates/cache.pkl', 'rb') as f:
     CACHE = pickle.load(f)  # kid -> [(ordinal, level, c1, c2, value)]
 
 conn = sqlite3.connect(DB)
@@ -42,19 +42,19 @@ for r in conn.execute(
 
 # ---- data regimes ----
 REGIME, DOCCLUSTER = {}, {}
-for r in csv.DictReader(open(QA + '/data-match/data_clusters.csv')):
+for r in csv.DictReader(open(QA + '/structural-spec/data-match/data_clusters.csv')):
     dc = r['data_cluster']
     REGIME[r['khipu_id']] = 'unclustered' if dc == '0' else 'DC' + str(dc)
     DOCCLUSTER[r['khipu_id']] = r['cluster']
 
 # ---- template signatures ----
 SIG = {}
-for r in csv.DictReader(open(QA + '/templates/template_signatures.csv')):
+for r in csv.DictReader(open(QA + '/structural-spec/templates/template_signatures.csv')):
     SIG[r['khipu_id']] = r
 
 # ---- segmentation methods ----
 SEG = {}
-for r in csv.DictReader(open(QA + '/templates/row_segmentation.csv')):
+for r in csv.DictReader(open(QA + '/structural-spec/templates/row_segmentation.csv')):
     SEG[r['khipu_id']] = r
 
 # ---- knot summaries per (khipu_id, ordinal), aggregated over all CORD_IDs sharing the ordinal ----

@@ -1,0 +1,1951 @@
+====================================================================================================
+{
+ "khipu_id": 1000514,
+ "meta": {
+  "provenance": "unknown",
+  "museum": "\"Ethnologisches Museum, Berlin, Germany\"",
+  "museum_num": "VA47114c(A)",
+  "region": "unknown",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "UR203",
+  "notes": "1) \"spiral knots\" are knots like those descripted for UR193. There are two types: Spiral knot with axis, sprial knot without axis. \nDiagram attached."
+ },
+ "prior_cluster": [
+  "4",
+  "deep_hierarchical_grouped"
+ ],
+ "cords_by_level": {
+  "1": 113,
+  "2": 49,
+  "3": 5
+ },
+ "n_cords": 167,
+ "max_level": 3,
+ "parents_by_level": {
+  "1": 49,
+  "2": 5
+ },
+ "palette": {
+  "W": 76,
+  "MB": 32,
+  "0K": 20,
+  "BG": 12,
+  "AB": 12,
+  "LK": 7,
+  "LC": 3,
+  "GL": 2,
+  "GG": 2,
+  "B": 1
+ },
+ "compound_cords": 41,
+ "knot_types": {
+  "S": 181,
+  "L": 96,
+  "E": 93,
+  "SP": 49,
+  "EE": 5,
+  "BL": 2,
+  "''": 2
+ },
+ "knot_axis": {
+  "U": 235,
+  "(null)": 97,
+  "AXD": 77,
+  "AXU": 19
+ },
+ "knot_direction": {
+  "Z": 358,
+  "S": 55,
+  "U": 15
+ },
+ "twist": {
+  "S": 167
+ },
+ "primary": {
+  "length": 109.5,
+  "fiber": "CN",
+  "termination": "B",
+  "beginning": "T"
+ },
+ "primary_color": "W",
+ "n_cords_decoded": 137,
+ "n_decode_fail": 30,
+ "val_min": 0,
+ "val_max": 3000,
+ "val_median": 1,
+ "zero_pct": 37.2,
+ "pct_div10": 17.4,
+ "conf_high": 34,
+ "conf_med": 0,
+ "conf_low": 133,
+ "l1_n": 113,
+ "l1_color_seq_head": [
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "0K",
+  "W",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "BG",
+  "0K",
+  "W",
+  "MB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "0K",
+  "BG",
+  "MB",
+  "W",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "LC",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "0K",
+  "0K",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "GL",
+  "W",
+  "W",
+  "MB",
+  "W",
+  "W",
+  "0K",
+  "0K",
+  "0K",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "W",
+  "LK"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000522,
+ "meta": {
+  "provenance": "Ica/Pisco",
+  "museum": "\"Ethnologisches Museum, Berlin, Germany\"",
+  "museum_num": "16141 b",
+  "region": "\"South Coast, Peru\"",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "UR211",
+  "notes": "Missing sheet with primary cord information (note added 2013). Refer to sheets for values of knots. \n\nObservations:\n\n1) Primary cord of UR 211 knotted with primary cord of UR 210. See drawing. \n\n2) Sling attached to primary cord fo UR 211: looped end of braided sling around primary cord. Loop of 3.0 cm. on each side of primary cord, loop is made from red (RM) camelid fibers wrapped around vegetal fiber (AB) cord fo sling. Length of sling: 98.0 cm including beginning loop and terminal braid. Terminal braid: 4-corner braid composed of vegetal fibers (AB) and red (RM) camelid fibers. Terminal bra"
+ },
+ "prior_cluster": [
+  "2",
+  "census_format_paired"
+ ],
+ "cords_by_level": {
+  "1": 95
+ },
+ "n_cords": 95,
+ "max_level": 1,
+ "parents_by_level": {},
+ "palette": {
+  "MB": 22,
+  "HB": 14,
+  "GG": 14,
+  "W": 11,
+  "KB": 11,
+  "AB": 9,
+  "RB": 7,
+  "FR": 6,
+  "BG": 1
+ },
+ "compound_cords": 26,
+ "knot_types": {
+  "TF": 128,
+  "E": 1
+ },
+ "knot_axis": {
+  "(null)": 4,
+  "U": 2
+ },
+ "knot_direction": {
+  "S": 126,
+  "U": 2,
+  "Z": 1
+ },
+ "twist": {
+  "S": 95
+ },
+ "primary": {
+  "length": 74.0,
+  "fiber": "CN",
+  "termination": "K",
+  "beginning": "T"
+ },
+ "primary_color": null,
+ "n_cords_decoded": 95,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 1110,
+ "val_median": 0,
+ "zero_pct": 77.9,
+ "pct_div10": 95.2,
+ "conf_high": 13,
+ "conf_med": 82,
+ "conf_low": 0,
+ "l1_n": 95,
+ "l1_color_seq_head": [
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "FR",
+  "FR",
+  "FR",
+  "FR",
+  "FR",
+  "FR",
+  "GG",
+  "GG",
+  "GG",
+  "GG",
+  "GG",
+  "GG",
+  "GG",
+  "W",
+  "W",
+  "W",
+  "RB",
+  "RB",
+  "RB",
+  "RB",
+  "RB",
+  "RB",
+  "RB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "KB",
+  "MB",
+  "GG",
+  "BG",
+  "GG",
+  "GG",
+  "GG",
+  "GG",
+  "GG",
+  "HB",
+  "HB"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000096,
+ "meta": {
+  "provenance": "Lluta Valley",
+  "museum": "\"owner Percy Dauelsberg, Arica, Chile\"",
+  "museum_num": "4",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS069",
+  "notes": "AS069-071 were excavated by their owner, Percy Dauelsberg, in 1965.  For discussion, see notes after AS069 (Ascher and Ascher 1987:490-491). "
+ },
+ "prior_cluster": [
+  "4",
+  "deep_hierarchical_grouped"
+ ],
+ "cords_by_level": {
+  "1": 1650,
+  "2": 171,
+  "3": 10
+ },
+ "n_cords": 1831,
+ "max_level": 3,
+ "parents_by_level": {
+  "1": 171,
+  "2": 10
+ },
+ "palette": {
+  "W": 1952,
+  "FB": 80,
+  "KB": 79,
+  "BS": 64,
+  "SR": 17,
+  "HB": 12,
+  "GR": 3,
+  "SY": 1
+ },
+ "compound_cords": 376,
+ "knot_types": {
+  "S": 643,
+  "L": 281,
+  "E": 74,
+  "LL": 13
+ },
+ "knot_axis": {
+  "(null)": 1011
+ },
+ "knot_direction": {
+  "U": 1011
+ },
+ "twist": {
+  "U": 1830,
+  "(null)": 1
+ },
+ "primary": {
+  "length": 513.5,
+  "fiber": "",
+  "termination": "K",
+  "beginning": "K"
+ },
+ "primary_color": "BS",
+ "n_cords_decoded": 1819,
+ "n_decode_fail": 12,
+ "val_min": 0,
+ "val_max": 13000,
+ "val_median": 0,
+ "zero_pct": 82.5,
+ "pct_div10": 2.2,
+ "conf_high": 1705,
+ "conf_med": 0,
+ "conf_low": 126,
+ "l1_n": 1973,
+ "l1_color_seq_head": [
+  "SR",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "KB",
+  "KB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "KB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000608,
+ "meta": {
+  "provenance": "Incahuasi",
+  "museum": "Proyecto Incahuasi",
+  "museum_num": "13092",
+  "region": null,
+  "nickname": null,
+  "condition": null,
+  "complete": null,
+  "orig_inv_num": "UR267A",
+  "notes": "Nickname: Khipu del Aji UR255 'Match' 267A is tied to 267B at beginning"
+ },
+ "prior_cluster": [
+  "4",
+  "deep_hierarchical_grouped"
+ ],
+ "cords_by_level": {
+  "1": 82,
+  "2": 6
+ },
+ "n_cords": 88,
+ "max_level": 2,
+ "parents_by_level": {
+  "1": 6
+ },
+ "palette": {
+  "W": 52,
+  "AB": 34
+ },
+ "compound_cords": 12,
+ "knot_types": {
+  "S": 261,
+  "L": 59,
+  "E": 23,
+  "SP": 10
+ },
+ "knot_axis": {
+  "AXD": 61,
+  "U": 23
+ },
+ "knot_direction": {
+  "Z": 294,
+  "S": 59
+ },
+ "twist": {
+  "S": 88
+ },
+ "primary": {
+  "length": 95.5,
+  "fiber": "CN",
+  "termination": "R",
+  "beginning": "T"
+ },
+ "primary_color": "W",
+ "n_cords_decoded": 41,
+ "n_decode_fail": 47,
+ "val_min": 0,
+ "val_max": 1401,
+ "val_median": 21,
+ "zero_pct": 41.5,
+ "pct_div10": 12.5,
+ "conf_high": 19,
+ "conf_med": 0,
+ "conf_low": 69,
+ "l1_n": 79,
+ "l1_color_seq_head": [
+  "W",
+  "AB",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "AB",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "AB",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "W"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000344,
+ "meta": {
+  "provenance": "",
+  "museum": "\"Musee Quai Branly, Paris, France\"",
+  "museum_num": "71.1930.19.470",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS084",
+  "notes": "1.   The finishing knot on P10 is knotted around P11.  Thus, the end of P10 is tied to P11 at 5.5 cm. from the bottom of P11.\n2.   Small spaces on the main cord appear between some adjacent pendants.  The darkened color of the main cord at those points leads us to assume that a pendant was present but is now missing.  These hypothetical pendants are included in the listing but designated as missing.\n3.   By spacing, the quipu is separated into 25 groups but ends with a break in the main cord at the middle of the 25th group.  A marker on the main cord separates the first 15 groups from the last"
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "1": 319
+ },
+ "n_cords": 319,
+ "max_level": 1,
+ "parents_by_level": {},
+ "palette": {
+  "MB": 98,
+  "BY": 98,
+  "W": 73,
+  "BL": 31,
+  "AB": 1,
+  "(null)": 1
+ },
+ "compound_cords": 189,
+ "knot_types": {
+  "S": 876,
+  "L": 194,
+  "E": 14
+ },
+ "knot_axis": {
+  "(null)": 584,
+  "U": 308,
+  "AXD": 192
+ },
+ "knot_direction": {
+  "S": 594,
+  "Z": 476,
+  "U": 14
+ },
+ "twist": {
+  "S": 298,
+  "U": 19,
+  "Z": 1,
+  "(null)": 1
+ },
+ "primary": {
+  "length": 116.0,
+  "fiber": "CN",
+  "termination": "B",
+  "beginning": "K"
+ },
+ "primary_color": "AB",
+ "n_cords_decoded": 319,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 1575,
+ "val_median": 22,
+ "zero_pct": 33.9,
+ "pct_div10": 1.4,
+ "conf_high": 269,
+ "conf_med": 0,
+ "conf_low": 50,
+ "l1_n": 301,
+ "l1_color_seq_head": [
+  "W",
+  "W",
+  "W",
+  "MB",
+  "BY",
+  "BY",
+  "BY",
+  "BL",
+  "BY",
+  "MB",
+  "MB",
+  "W",
+  "MB",
+  "W",
+  "W",
+  "W",
+  "MB",
+  "BY",
+  "BY",
+  "BY",
+  "BL",
+  "BY",
+  "BY",
+  "MB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "MB",
+  "BY",
+  "BY",
+  "BY",
+  "BL",
+  "BY",
+  "MB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "MB",
+  "BY",
+  "BY",
+  "BY",
+  "BL",
+  "BY",
+  "MB",
+  "W",
+  "W",
+  "BY",
+  "W",
+  "MB",
+  "BY",
+  "BY",
+  "BY",
+  "BL",
+  "BY",
+  "MB",
+  "W",
+  "MB",
+  "W"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000144,
+ "meta": {
+  "provenance": "Pachacamac",
+  "museum": "\"Museum f\u00fcr V\u00f6lkerkunde, Berlin\"",
+  "museum_num": "VA42554",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS170",
+  "notes": "See AS097 for all Pachacamac quipus\n(Ascher #3)  In parts 2 and 3, the pendants in all groups have the same color pattern: LB, BS-W, B-W, G0/BS, MB/W, 0D/W; W/0D or W/FB.  Where there are 6 pendants in a group, it is the 6th position that is non-existant and where there are only 5 pendats, both the 6th and 7th positions are non-existant. \n(Ascher #4)  In part 1, the first group of pendants are all B.  The second group, by color, is 2 pairs of pendants.  Each pair is the same colors as the first 2 pendants in each group of parts 2 and 3.  The association of the pairs in this second group with t"
+ },
+ "prior_cluster": [
+  "4",
+  "deep_hierarchical_grouped"
+ ],
+ "cords_by_level": {
+  "1": 101,
+  "2": 22,
+  "3": 2
+ },
+ "n_cords": 125,
+ "max_level": 3,
+ "parents_by_level": {
+  "1": 22,
+  "2": 2
+ },
+ "palette": {
+  "BS": 38,
+  "W": 36,
+  "B": 33,
+  "LC": 15,
+  "0D": 15,
+  "MB": 14,
+  "G0": 14,
+  "FB": 6,
+  "DB ": 3,
+  "YB": 1
+ },
+ "compound_cords": 54,
+ "knot_types": {
+  "S": 333,
+  "L": 52,
+  "''": 4,
+  "E": 3
+ },
+ "knot_axis": {
+  "(null)": 392
+ },
+ "knot_direction": {
+  "U": 392
+ },
+ "twist": {
+  "S": 125
+ },
+ "primary": {
+  "length": 63.0,
+  "fiber": "",
+  "termination": "K",
+  "beginning": "T"
+ },
+ "primary_color": "B",
+ "n_cords_decoded": 125,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 11544,
+ "val_median": 2,
+ "zero_pct": 48.0,
+ "pct_div10": 26.2,
+ "conf_high": 84,
+ "conf_med": 0,
+ "conf_low": 41,
+ "l1_n": 150,
+ "l1_color_seq_head": [
+  "B",
+  "B",
+  "B",
+  "B",
+  "LC",
+  "B",
+  "LC",
+  "BS",
+  "LC",
+  "BS",
+  "B",
+  "G0",
+  "BS",
+  "MB",
+  "W",
+  "0D",
+  "W",
+  "W",
+  "0D",
+  "LC",
+  "BS",
+  "B",
+  "G0",
+  "BS",
+  "MB",
+  "W",
+  "0D",
+  "W",
+  "W",
+  "0D",
+  "LC",
+  "BS",
+  "B",
+  "G0",
+  "BS",
+  "MB",
+  "W",
+  "0D",
+  "W",
+  "W",
+  "LC",
+  "BS",
+  "B",
+  "G0",
+  "BS",
+  "MB",
+  "W",
+  "0D",
+  "W",
+  "W",
+  "FB",
+  "LC",
+  "BS",
+  "B",
+  "G0",
+  "BS",
+  "MB",
+  "W",
+  "0D",
+  "W"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000310,
+ "meta": {
+  "provenance": "Peru",
+  "museum": "\"Museum Fur Volkerkunde, Munich, W. Germany\"",
+  "museum_num": "G3304",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS087/N3",
+  "notes": "1.  No numerical interpretation is possible as the knot clusters do not conforum to the base ten positional system.  Nineteen different knots or figure eight knots followed by single knots, and long knots or single knots followed by long knots.  Also, there are 13 knots which contain 10, 11, 12, or 13 knots.\n2.  Construction note: Several long knots of 2 or 3 are constructed in a reverse manner.  -- This is incorrect.  As on AS95, long knots on this sample are Z or (in a few cases) no axis knots.\n3.  AS87, 89, 90, 92, 93, 94 are associated in that the Museum designates them all as donated by G"
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "1": 89,
+  "2": 8
+ },
+ "n_cords": 97,
+ "max_level": 2,
+ "parents_by_level": {
+  "1": 8
+ },
+ "palette": {
+  "W": 57,
+  "AB": 23,
+  "VB": 8,
+  "DB ": 6,
+  "BG": 4
+ },
+ "compound_cords": 39,
+ "knot_types": {
+  "S": 168,
+  "L": 82,
+  "E": 14
+ },
+ "knot_axis": {
+  "(null)": 264
+ },
+ "knot_direction": {
+  "Z": 252,
+  "U": 10,
+  "S": 2
+ },
+ "twist": {
+  "S": 61,
+  "Z": 36
+ },
+ "primary": {
+  "length": 86.0,
+  "fiber": "CN",
+  "termination": "K",
+  "beginning": "D"
+ },
+ "primary_color": "W",
+ "n_cords_decoded": 92,
+ "n_decode_fail": 5,
+ "val_min": 0,
+ "val_max": 101100,
+ "val_median": 2.0,
+ "zero_pct": 32.6,
+ "pct_div10": 37.1,
+ "conf_high": 12,
+ "conf_med": 0,
+ "conf_low": 85,
+ "l1_n": 89,
+ "l1_color_seq_head": [
+  "VB",
+  "AB",
+  "W",
+  "AB",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "W",
+  "DB ",
+  "AB",
+  "W",
+  "VB",
+  "W",
+  "AB",
+  "AB",
+  "AB",
+  "W",
+  "W",
+  "AB",
+  "AB",
+  "W",
+  "VB",
+  "DB ",
+  "W",
+  "W",
+  "BG",
+  "W",
+  "AB",
+  "AB",
+  "AB",
+  "AB",
+  "W",
+  "AB",
+  "W",
+  "DB ",
+  "W",
+  "AB",
+  "VB",
+  "W",
+  "AB",
+  "AB",
+  "W",
+  "W",
+  "W",
+  "VB",
+  "AB",
+  "W",
+  "DB ",
+  "AB",
+  "BG",
+  "AB",
+  "AB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000486,
+ "meta": {
+  "provenance": "Cajamarquilla",
+  "museum": "\"American Museum of Natural History, NY\"",
+  "museum_num": "B/3453C",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "UR180",
+  "notes": "As on B/3453A, the knots of B/3453B, C, and D are generally no-axis knots.  However, the smallest, \"single type\" knots do have axes.  \nSee notes UR179"
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "1": 12
+ },
+ "n_cords": 12,
+ "max_level": 1,
+ "parents_by_level": {},
+ "palette": {
+  "NB": 8,
+  "DG": 5
+ },
+ "compound_cords": 13,
+ "knot_types": {
+  "(blank)": 30,
+  "E": 7
+ },
+ "knot_axis": {
+  "U": 3
+ },
+ "knot_direction": {
+  "Z": 22,
+  "U": 12,
+  "S": 2,
+  "null": 1
+ },
+ "twist": {
+  "Z": 12
+ },
+ "primary": {
+  "length": 32.5,
+  "fiber": "CL",
+  "termination": "C",
+  "beginning": "R"
+ },
+ "primary_color": "DG",
+ "n_cords_decoded": 12,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 1,
+ "val_median": 0.0,
+ "zero_pct": 83.3,
+ "pct_div10": 0.0,
+ "conf_high": 0,
+ "conf_med": 0,
+ "conf_low": 12,
+ "l1_n": 12,
+ "l1_color_seq_head": [
+  "NB",
+  "NB",
+  "NB",
+  "NB",
+  "NB",
+  "NB",
+  "NB",
+  "NB",
+  "DG",
+  "DG",
+  "DG",
+  "DG"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000489,
+ "meta": {
+  "provenance": "Cajamarquilla",
+  "museum": "\"American Museum of Natural History, NY\"",
+  "museum_num": "B/3453B",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "UR179",
+  "notes": "As on B/3453A, the knots of B/3453B, C, and D are generally no-axis knots.  However, the smallest, \"single type\" knots do have axes.  \n1) As on B/3453 A, th knots of B/3453 B are generally no axis knots. However, the smallest, \"single type\" knots do have axes.\nIn the table, I have designated knots as one or another of three types, depending on (approx) size, as follows: \nA = small, single knot (usually with axis)\nB = medium (ca. 1.0 cm. long) no axis\nC = large (ca. 1.5 cm. + long) no axis\n(on the recording sheets, axis direction given only for type A). In the below data tables, type A, B, or C"
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "1": 18
+ },
+ "n_cords": 18,
+ "max_level": 1,
+ "parents_by_level": {},
+ "palette": {
+  "KB": 18,
+  "HB": 1
+ },
+ "compound_cords": 18,
+ "knot_types": {
+  "(blank)": 54
+ },
+ "knot_axis": {},
+ "knot_direction": {
+  "Z": 30,
+  "U": 23,
+  "S": 1
+ },
+ "twist": {
+  "S": 18
+ },
+ "primary": {
+  "length": 33.5,
+  "fiber": "CN",
+  "termination": "K",
+  "beginning": "K"
+ },
+ "primary_color": "HB",
+ "n_cords_decoded": 18,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 0,
+ "val_median": 0.0,
+ "zero_pct": 100.0,
+ "pct_div10": 0.0,
+ "conf_high": 2,
+ "conf_med": 0,
+ "conf_low": 16,
+ "l1_n": 18,
+ "l1_color_seq_head": [
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000491,
+ "meta": {
+  "provenance": "Cajamarquilla",
+  "museum": "\"American Museum of Natural History, NY\"",
+  "museum_num": "B/3453D",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "UR181",
+  "notes": "As on B/3453A, the knots of B/3453B, C, and D (UR179, 180, and 181) are generally no-axis knots.  However, the smallest, \"single type\" knots do have axes.  \nSee notes UR179"
+ },
+ "prior_cluster": [
+  "2",
+  "census_format_paired"
+ ],
+ "cords_by_level": {
+  "1": 8
+ },
+ "n_cords": 8,
+ "max_level": 1,
+ "parents_by_level": {},
+ "palette": {
+  "LK": 8,
+  "KB": 1
+ },
+ "compound_cords": 9,
+ "knot_types": {
+  "E": 27
+ },
+ "knot_axis": {
+  "U": 27
+ },
+ "knot_direction": {
+  "Z": 17,
+  "U": 10
+ },
+ "twist": {
+  "S": 8
+ },
+ "primary": {
+  "length": 31.5,
+  "fiber": "CL",
+  "termination": "K",
+  "beginning": "R"
+ },
+ "primary_color": "KB",
+ "n_cords_decoded": 8,
+ "n_decode_fail": 0,
+ "val_min": 1,
+ "val_max": 1,
+ "val_median": 1.0,
+ "zero_pct": 0.0,
+ "pct_div10": 0.0,
+ "conf_high": 0,
+ "conf_med": 0,
+ "conf_low": 8,
+ "l1_n": 8,
+ "l1_color_seq_head": [
+  "LK",
+  "LK",
+  "LK",
+  "LK",
+  "LK",
+  "LK",
+  "LK",
+  "LK"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000651,
+ "meta": {
+  "provenance": "Armatambo, Huaca San Pedro",
+  "museum": "Museo Nac., Pueblo Libre",
+  "museum_num": "35269",
+  "region": null,
+  "nickname": null,
+  "condition": null,
+  "complete": null,
+  "orig_inv_num": "UR284",
+  "notes": "Armatambo, Huaca San Pedro, Capa B, Unidad 3\nBegins with LK (black) tassel for 2.5 cm; enters needlework bundle for 2.0 cm, space of 0.0 cm.\nNote: Many of the long knots do not have external (visible axis). These long knots were originally registered as NA (\"no axis\") at time of recording, but are labeled as U (\"Unknown\") for Knot Direction and Axis in the database."
+ },
+ "prior_cluster": [
+  "2",
+  "census_format_paired"
+ ],
+ "cords_by_level": {
+  "1": 22
+ },
+ "n_cords": 22,
+ "max_level": 1,
+ "parents_by_level": {},
+ "palette": {
+  "W": 13,
+  "MB": 5,
+  "BG": 4,
+  "AB": 1
+ },
+ "compound_cords": 5,
+ "knot_types": {
+  "L": 26,
+  "S": 25,
+  "E": 5
+ },
+ "knot_axis": {
+  "U": 13,
+  "AXD": 13
+ },
+ "knot_direction": {
+  "Z": 42,
+  "U": 13,
+  "S": 1
+ },
+ "twist": {
+  "Z": 22
+ },
+ "primary": {
+  "length": 51.5,
+  "fiber": "CN",
+  "termination": "K",
+  "beginning": "TL"
+ },
+ "primary_color": "MB",
+ "n_cords_decoded": 9,
+ "n_decode_fail": 13,
+ "val_min": 0,
+ "val_max": 1,
+ "val_median": 1,
+ "zero_pct": 44.4,
+ "pct_div10": 0.0,
+ "conf_high": 1,
+ "conf_med": 0,
+ "conf_low": 21,
+ "l1_n": 22,
+ "l1_color_seq_head": [
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "AB",
+  "BG",
+  "W",
+  "W",
+  "MB",
+  "BG",
+  "W",
+  "W",
+  "MB",
+  "BG",
+  "W",
+  "W",
+  "MB",
+  "W",
+  "MB",
+  "BG"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000029,
+ "meta": {
+  "provenance": "",
+  "museum": "\"Museum of Science, Buffalo, New York\"",
+  "museum_num": "C14459",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS207A",
+  "notes": "(Notes 1-7 of the Aschers entered with pendants they refered to.)\nAdditional notes available pgs 62-65 of Ascher and Ascher 1987"
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "-1": 10,
+  "1": 201,
+  "2": 41,
+  "3": 1
+ },
+ "n_cords": 253,
+ "max_level": 3,
+ "parents_by_level": {
+  "1": 41,
+  "2": 1
+ },
+ "palette": {
+  "MB": 111,
+  "KB": 56,
+  "W": 37,
+  "YB": 17,
+  "DB ": 16,
+  "BB": 13,
+  "YG": 8,
+  "CB": 8,
+  "(null)": 3
+ },
+ "compound_cords": 163,
+ "knot_types": {
+  "L": 101,
+  "S": 74,
+  "E": 67,
+  "(blank)": 1
+ },
+ "knot_axis": {
+  "(null)": 243
+ },
+ "knot_direction": {
+  "U": 242,
+  "(null)": 1
+ },
+ "twist": {
+  "U": 253
+ },
+ "primary": {
+  "length": 97.5,
+  "fiber": "",
+  "termination": "K",
+  "beginning": "T"
+ },
+ "primary_color": "W",
+ "n_cords_decoded": 253,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 112,
+ "val_median": 1,
+ "zero_pct": 41.5,
+ "pct_div10": 0.0,
+ "conf_high": 219,
+ "conf_med": 0,
+ "conf_low": 34,
+ "l1_n": 214,
+ "l1_color_seq_head": [
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "KB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "YG",
+  "YG",
+  "",
+  "YG",
+  "YG",
+  "YG",
+  "YG",
+  "YG",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "MB",
+  "KB",
+  "KB",
+  "KB",
+  "W",
+  "W",
+  "W",
+  "MB",
+  "MB",
+  "MB",
+  "MB"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000034,
+ "meta": {
+  "provenance": "",
+  "museum": "\"Joslyn Art Museum, Omaha, Nebraska\"",
+  "museum_num": "1958-57",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS212",
+  "notes": "Notes 1-3 have been appended to the cords where applicable.  See Ascher and Ascher 1987:117-119 for additional notes."
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "-2": 2,
+  "-1": 3,
+  "1": 65,
+  "2": 30
+ },
+ "n_cords": 100,
+ "max_level": 2,
+ "parents_by_level": {
+  "-1": 2,
+  "1": 30
+ },
+ "palette": {
+  "B": 45,
+  "W": 25,
+  "MB": 10,
+  "GY": 8,
+  "G": 6,
+  "CB": 4,
+  "BS": 2,
+  "(null)": 1
+ },
+ "compound_cords": 18,
+ "knot_types": {
+  "L": 78,
+  "S": 40,
+  "E": 19
+ },
+ "knot_axis": {
+  "(null)": 137
+ },
+ "knot_direction": {
+  "U": 137
+ },
+ "twist": {
+  "U": 99,
+  "(null)": 1
+ },
+ "primary": {
+  "length": null,
+  "fiber": null,
+  "termination": null,
+  "beginning": null
+ },
+ "primary_color": "W",
+ "n_cords_decoded": 100,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 39,
+ "val_median": 4.0,
+ "zero_pct": 3.0,
+ "pct_div10": 0.0,
+ "conf_high": 99,
+ "conf_med": 0,
+ "conf_low": 1,
+ "l1_n": 65,
+ "l1_color_seq_head": [
+  "G",
+  "B",
+  "B",
+  "B",
+  "W",
+  "CB",
+  "G",
+  "B",
+  "B",
+  "B",
+  "W",
+  "B",
+  "B",
+  "G",
+  "B",
+  "W",
+  "B",
+  "B",
+  "G",
+  "B",
+  "W",
+  "B",
+  "BS",
+  "B",
+  "B",
+  "W",
+  "B",
+  "BS",
+  "B",
+  "G",
+  "B",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "MB",
+  "CB",
+  "B",
+  "G",
+  "CB",
+  "W",
+  "MB",
+  "MB",
+  "B",
+  "GY",
+  "B",
+  "MB",
+  "B",
+  "B",
+  "GY",
+  "B",
+  "W",
+  "MB",
+  "B",
+  "B",
+  "GY"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000345,
+ "meta": {
+  "provenance": "",
+  "museum": "\"Museo Nacional, Lima, Peru\"",
+  "museum_num": "17/579",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS044",
+  "notes": "1.   The main cord is mended beginning at 15.0 cm and continuing for 1.0 cm to just after pendant 51.  One or more pendants could be missing.  (In observations 2 & 4, we assume a pendant is missing between pendants 48 and 49.)\n2.   The quipu is viewed in 3 parts: Part I is 6 groups of 6 pendants each; Part II is 4 groups of 4 pendants each; and Part III is 6 groups of 6 pendants each.\n3.   PART I:\n4.   PART II:\n5.   PART III:\n4i* Group 4 is subdivided by color: the first 3 pendants are one color, the last 3 another color, and the top cord is yet another color."
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "-2": 1,
+  "-1": 12,
+  "1": 87,
+  "2": 60,
+  "3": 1
+ },
+ "n_cords": 161,
+ "max_level": 3,
+ "parents_by_level": {
+  "-1": 1,
+  "1": 60,
+  "2": 1
+ },
+ "palette": {
+  "LB": 102,
+  "B": 40,
+  "W": 19
+ },
+ "compound_cords": 100,
+ "knot_types": {
+  "S": 119,
+  "L": 107,
+  "E": 29
+ },
+ "knot_axis": {
+  "(null)": 255
+ },
+ "knot_direction": {
+  "U": 255
+ },
+ "twist": {
+  "U": 161
+ },
+ "primary": {
+  "length": 69.0,
+  "fiber": "",
+  "termination": "K",
+  "beginning": "T"
+ },
+ "primary_color": "B",
+ "n_cords_decoded": 161,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 151,
+ "val_median": 3,
+ "zero_pct": 16.8,
+ "pct_div10": 0.0,
+ "conf_high": 146,
+ "conf_med": 0,
+ "conf_low": 15,
+ "l1_n": 87,
+ "l1_color_seq_head": [
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "B",
+  "LB",
+  "LB",
+  "LB",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "LB",
+  "W",
+  "W",
+  "W"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000361,
+ "meta": {
+  "provenance": "",
+  "museum": "\"owner Ana Maria Soldi, Lima, Peru\"",
+  "museum_num": "1",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS050",
+  "notes": "1.   By spacing and color patterning, the quipu is separated into 3 parts: part 1 is 3 groups, and parts 2 and 3 are 7 groups each.\n2.  Many values are uncertain due to breakage.  However, we hypothesize that, position by position, values in group 1 of part 1 are related to the sums of values in groups 2 and 3 while values in groups 2 and 3 are related to sums of values in parts 2 and 3 respectively."
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "1": 313,
+  "2": 57
+ },
+ "n_cords": 370,
+ "max_level": 2,
+ "parents_by_level": {
+  "1": 57
+ },
+ "palette": {
+  "B": 182,
+  "BD": 95,
+  "W": 39,
+  "GY": 20,
+  "BY": 17,
+  "BG": 15,
+  "DB ": 1
+ },
+ "compound_cords": 97,
+ "knot_types": {
+  "S": 483,
+  "L": 80,
+  "E": 12
+ },
+ "knot_axis": {
+  "(null)": 575
+ },
+ "knot_direction": {
+  "U": 575
+ },
+ "twist": {
+  "U": 370
+ },
+ "primary": {
+  "length": 93.5,
+  "fiber": "",
+  "termination": "B",
+  "beginning": "T"
+ },
+ "primary_color": null,
+ "n_cords_decoded": 370,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 3654,
+ "val_median": 0.0,
+ "zero_pct": 73.0,
+ "pct_div10": 9.0,
+ "conf_high": 300,
+ "conf_med": 0,
+ "conf_low": 70,
+ "l1_n": 312,
+ "l1_color_seq_head": [
+  "B",
+  "B",
+  "B",
+  "BY",
+  "B",
+  "B",
+  "B",
+  "BG",
+  "GY",
+  "B",
+  "W",
+  "W",
+  "BD",
+  "BD",
+  "W",
+  "BD",
+  "B",
+  "B",
+  "BD",
+  "B",
+  "B",
+  "B",
+  "BY",
+  "B",
+  "B",
+  "B",
+  "BG",
+  "GY",
+  "B",
+  "B",
+  "W",
+  "W",
+  "BD",
+  "BD",
+  "W",
+  "BD",
+  "B",
+  "B",
+  "BD",
+  "B",
+  "B",
+  "B",
+  "BY",
+  "B",
+  "B",
+  "B",
+  "BG",
+  "GY",
+  "B",
+  "B",
+  "W",
+  "W",
+  "BD",
+  "BD",
+  "BD",
+  "W",
+  "B",
+  "B",
+  "BD",
+  "B"
+ ]
+}
+====================================================================================================
+{
+ "khipu_id": 1000368,
+ "meta": {
+  "provenance": "",
+  "museum": "\"owner Percy Dauelsberg, Arica, Chile\"",
+  "museum_num": "#3",
+  "region": "",
+  "nickname": "",
+  "condition": "",
+  "complete": 0.0,
+  "orig_inv_num": "AS071",
+  "notes": "1. Construction note: Marker M1 is a cord of 1.5 cm. tied to the main cord. It is color KB and is wrapped with cord colored SY. (There is a diagram on the notes)\n2. *,** Construction note: Pendant cords of one color have been threaded with cord of another color. See AS69, observation #6, for a complete description of the color designations.\n3^1. Subsidiary cords 16s2s2, 31s1 and 32s3 each end in small loop.\n4^2. The knot on P24s1 is threaded with W.\n5. AS69, AS70, and AS71 were excavated by thier owner, Percy Dauelsberg, in 1965. For a discussion of the collection see AS69.\nA marker on the mai"
+ },
+ "prior_cluster": [
+  "5",
+  "deep_sparse_mixed"
+ ],
+ "cords_by_level": {
+  "1": 252,
+  "2": 138,
+  "3": 10,
+  "4": 4
+ },
+ "n_cords": 404,
+ "max_level": 4,
+ "parents_by_level": {
+  "1": 138,
+  "2": 10,
+  "3": 4
+ },
+ "palette": {
+  "W": 164,
+  "BS": 98,
+  "DB ": 84,
+  "KB": 66,
+  "GR": 8,
+  "HB": 6,
+  "FB": 3,
+  "B": 1
+ },
+ "compound_cords": 252,
+ "knot_types": {
+  "E": 128,
+  "L": 35,
+  "S": 1
+ },
+ "knot_axis": {
+  "(null)": 163,
+  "U": 1
+ },
+ "knot_direction": {
+  "U": 164
+ },
+ "twist": {
+  "U": 404
+ },
+ "primary": {
+  "length": 138.5,
+  "fiber": "CN",
+  "termination": "K",
+  "beginning": "K"
+ },
+ "primary_color": "BS",
+ "n_cords_decoded": 404,
+ "n_decode_fail": 0,
+ "val_min": 0,
+ "val_max": 11,
+ "val_median": 0.0,
+ "zero_pct": 60.1,
+ "pct_div10": 0.0,
+ "conf_high": 402,
+ "conf_med": 0,
+ "conf_low": 2,
+ "l1_n": 269,
+ "l1_color_seq_head": [
+  "W",
+  "W",
+  "BS",
+  "W",
+  "W",
+  "GR",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "BS",
+  "BS",
+  "GR",
+  "BS",
+  "W",
+  "W",
+  "BS",
+  "W",
+  "W",
+  "GR",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "BS",
+  "BS",
+  "BS",
+  "BS",
+  "HB",
+  "BS",
+  "W",
+  "W",
+  "BS",
+  "W",
+  "W",
+  "HB",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "BS",
+  "BS",
+  "BS",
+  "DB "
+ ]
+}

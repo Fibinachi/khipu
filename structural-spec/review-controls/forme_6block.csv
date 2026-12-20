@@ -1,0 +1,115 @@
+khipu_id,form,site,n_l1,six_block_frac
+1000004,E,Leymebamba,159,0.0377
+1000005,E,Leymebamba,49,0.0
+1000019,E,Leymebamba,149,0.1208
+1000021,E,Leymebamba,95,0.0
+1000022,E,Leymebamba,136,0.0
+1000032,E,,56,0.0
+1000033,E,,50,0.0
+1000034,E,,65,0.0
+1000040,E,Between Ica and Pisco,80,0.3
+1000042,E,Ica,66,0.0
+1000045,E,Leymebamba,266,0.0226
+1000047,E,Ica,43,0.0
+1000050,E,Marquez,49,0.0
+1000063,E,Between Ica and Pisco,339,0.0
+1000077,E,Pachacamac,280,0.0
+1000079,E,Ica,70,0.0
+1000085,E,Nazca,269,0.0
+1000089,E,Pachacamac,146,0.1233
+1000091,E,Marquez,47,0.0
+1000103,E,Nazca,415,0.0867
+1000115,E,Nazca,180,0.0
+1000120,E,Pachacamac,88,0.0
+1000121,E,Ica,110,0.7091
+1000127,E,Ica,80,0.0
+1000164,E,,73,0.1644
+1000180,E,,85,0.0
+1000192,E,,54,0.0
+1000197,E,,54,0.0
+1000200,E,,49,0.0
+1000229,E,,52,0.1154
+1000230,E,,61,0.5902
+1000231,E,,42,0.1429
+1000233,E,Peru,56,0.0
+1000236,E,,78,0.0769
+1000241,E,"""Pueblo Libre, Lima, Peru""",76,0.0
+1000249,E,Huaquerones,61,0.0
+1000251,E,Huaquerones,66,0.0
+1000263,E,Huaquerones,71,0.0
+1000264,E,Huaquerones,112,0.0
+1000265,E,,49,0.1224
+1000269,E,,70,0.0
+1000270,E,Santa,54,0.7778
+1000271,E,Santa,90,1.0
+1000272,E,Santa,60,1.0
+1000273,E,Santa,306,0.7451
+1000274,E,Santa,108,0.7778
+1000275,E,Santa,206,0.7282
+1000280,E,,152,0.0
+1000287,E,Nazca,219,0.0
+1000293,F,Paracas,145,0.6207
+1000304,E,Atarco,76,0.0
+1000310,E,Peru,89,0.0674
+1000313,E,Huacho,87,0.0
+1000315,E,Pachacamac,66,0.4545
+1000324,E,Pachacamac,61,0.0
+1000325,E,Pachacamac,43,0.1395
+1000331,E,,167,0.0
+1000332,E,,123,0.0
+1000333,E,Pachacamac,108,0.0
+1000345,F,,87,0.4828
+1000351,E,,63,0.0
+1000361,E,,313,0.0383
+1000366,E,,93,0.0
+1000369,E,,147,0.0
+1000371,E,,140,0.0857
+1000375,E,,93,0.0
+1000377,E,unknown,41,0.2927
+1000390,E,,133,0.1353
+1000407,E,Valle de Ica Hacienda Callango Ocucaje,102,0.0
+1000422,E,Pachacamac,80,0.0
+1000431,E,Pachacamac,51,0.0
+1000433,E,Pachacamac,59,0.0
+1000436,E,Pachacamac,100,0.0
+1000446,E,Pachacamac,53,0.0
+1000449,E,Pachacamac,107,0.0
+1000450,E,Pachacamac,43,0.0
+1000455,E,,85,0.1412
+1000456,E,,60,0.0
+1000497,E,"""Hda. Huando, Chancay""",58,0.4138
+1000499,E,,64,0.0
+1000500,E,,49,0.0
+1000501,E,"""Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)""",395,0.0608
+1000503,E,"""Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)""",59,0.0
+1000506,E,Huacho,134,0.0
+1000507,E,Pachacamac,78,0.0769
+1000508,E,Pachacamac,216,0.0
+1000519,E,Pachacamac,148,0.0
+1000520,E,Pisco,71,0.0
+1000521,E,Ica/Pisco,70,0.0
+1000523,E,Pachacamac,195,0.0
+1000533,E,Ica,44,0.5455
+1000539,E,Ica,189,0.1587
+1000541,E,Ica/Pisco,864,0.0139
+1000542,E,Huacho,125,0.0
+1000543,E,Huacho,126,0.0
+1000544,B,unknown,98,0.551
+1000547,E,Ica,206,0.0
+1000553,E,unknown,50,0.0
+1000563,C,"Ullujaya, Ocucaje, Ica",82,0.5854
+1000564,E,unknown,81,0.0
+1000565,E,Costa Sur,108,0.0556
+1000571,E,unknown,53,0.0
+1000584,E,unknown,50,0.0
+1000604,E,Incahuasi,236,0.0254
+1000605,E,Incahuasi,211,0.0
+1000608,E,Incahuasi,82,0.0
+1000615,E,Incahuasi,83,0.0
+1000616,E,Incahuasi,114,0.0
+1000617,E,Incahuasi,93,0.0
+1000619,E,Incahuasi,112,0.0
+1000648,E,"Monte de Cacatilla, Valle de Nazca",215,0.0
+1000650,E,"Huaca San Pedro, Armatambo",183,0.0328
+1000654,E,"Armatambo, Huaca San Pedro",55,0.0
+1000659,E,"Armatambo, Huaca San Pedro",53,0.0

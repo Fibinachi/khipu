@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rule Breakers — Khipu Structural Conformance Gallery</title>
+<style>
+  :root { --bg:#101012; --panel:#1a1a1e; --line:#2c2c33; --ink:#e8e8e8;
+          --dim:#9a9aa5; --faint:#6a6a75; --kill:#e5484d; --bound:#f5a524;
+          --extend:#3e9bff; --artifact:#8a8a95; --gold:#ffd700; }
+  * { box-sizing:border-box; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background:var(--bg); color:var(--ink);
+         max-width:1280px; margin:0 auto; padding:24px 28px 80px; line-height:1.55; }
+  header.hero { border-bottom:3px solid var(--kill); padding-bottom:18px; margin-bottom:8px; }
+  header.hero h1 { margin:0 0 6px; font-size:2em; letter-spacing:.5px; }
+  header.hero h1 .accent { color:var(--kill); }
+  header.hero p.sub { color:var(--dim); margin:4px 0; max-width:1000px; }
+  .method { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+            padding:14px 18px; margin:18px 0 30px; font-size:.92em; color:var(--dim); }
+  .method b { color:var(--ink); }
+  section.rule { margin:44px 0 0; border-top:2px solid var(--line); padding-top:20px; }
+  section.rule h2 { margin:0 0 4px; font-size:1.45em; }
+  section.rule h2 .rid { display:inline-block; background:#2c2c33; border-radius:6px;
+      padding:2px 10px; font-size:.72em; margin-right:10px; vertical-align:middle; color:#fff;}
+  .rule-meta { color:var(--dim); font-size:.93em; margin:6px 0 4px; }
+  .rule-meta code { color:#d8d8e0; background:#26262c; padding:1px 6px; border-radius:4px; font-size:.88em;}
+  .evidence { border-left:4px solid var(--extend); background:var(--panel); padding:10px 16px;
+              margin:12px 0; font-size:.93em; border-radius:0 8px 8px 0;}
+  .evidence b.k { color:var(--ink); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(560px,1fr)); gap:18px; margin-top:16px;}
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px;
+          padding:16px 18px; }
+  .card h3 { margin:0 0 2px; font-size:1.12em; }
+  .card .prov { color:var(--dim); font-size:.86em; margin-bottom:8px; }
+  .card img.strip { width:100%; height:auto; border:1px solid #333; border-radius:6px;
+                    background:#141414; display:block; margin:8px 0; }
+  .violation { font-size:.93em; margin:8px 0; }
+  .violation b.n { color:#fff; }
+  .verdict { display:inline-block; font-weight:700; font-size:.8em; letter-spacing:.6px;
+             padding:3px 12px; border-radius:20px; margin:6px 0; text-transform:uppercase;}
+  .v-kill { background:rgba(229,72,77,.16); color:var(--kill); border:1px solid var(--kill); }
+  .v-bound { background:rgba(245,165,36,.12); color:var(--bound); border:1px solid var(--bound); }
+  .v-extend { background:rgba(62,155,255,.12); color:var(--extend); border:1px solid var(--extend); }
+  .v-artifact { background:rgba(138,138,149,.12); color:var(--artifact); border:1px solid var(--artifact); }
+  .survey-link { border:1px dashed var(--faint); border-radius:6px; padding:8px 12px; margin-top:10px;
+                 font-size:.85em; color:var(--faint); }
+  .survey-link b { color:var(--dim); }
+  .no-breaker { background:var(--panel); border:1px solid var(--line); border-radius:10px;
+                padding:14px 18px; margin-top:14px; color:var(--dim); font-size:.93em;}
+  .no-breaker .ok { color:#46c46a; font-weight:700; }
+  footer.retired { margin-top:60px; border-top:2px solid var(--line); padding-top:18px; color:var(--dim);}
+  footer.retired h2 { color:var(--ink); font-size:1.2em; }
+  .toc { columns:2; font-size:.9em; color:var(--dim); margin:10px 0 0; }
+  .toc a { color:#9ec5ff; text-decoration:none; } .toc a:hover{ text-decoration:underline;}
+  .legend-row { display:flex; gap:18px; flex-wrap:wrap; margin:14px 0 4px; font-size:.85em; color:var(--dim);}
+  .legend-row .verdict { margin:0; }
+  @media (max-width:640px){ .cards{grid-template-columns:1fr;} .toc{columns:1;} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1><span class="accent">RULE BREAKERS</span> — a khipu conformance gallery</h1>
+  <p class="sub">Every structural rule earns its keep by surviving its exceptions.
+  This gallery states each live rule, shows the conformance evidence that established it
+  (re-run in-session, 2026-10-15), and puts the violating specimens on the table —
+  with numbers, verdicts, and strip visualizations.</p>
+  <div class="legend-row">
+    <span class="verdict v-kill">Kills</span> breaks the rule as stated
+    <span class="verdict v-bound">Bounds</span> holds except under condition X
+    <span class="verdict v-extend">Extends</span> enriches the rule, doesn't break it
+    <span class="verdict v-artifact">Data-quality</span> the transcription, not the khipu
+  </div>
+  <nav class="toc">
+    <div><a href="#r1">R1 · one primary cord</a> — the almost-breaker (headline)</div>
+    <div><a href="#r23">R2/R3 · pendant/subsidiary levels</a> — no breakers</div>
+    <div><a href="#r4">R4 · every cord has a color</a> — probabilistic</div>
+    <div><a href="#r5">R5 · at least one knotted cord</a> — the empty document</div>
+    <div><a href="#dec">Decimal positional knot system</a> — the tufted tally</div>
+    <div><a href="#digit">Long-knot digit roles (2–9 turns)</a> — the 12-turn ceiling</div>
+    <div><a href="#zero">Zero as absence</a> — phantom positions</div>
+    <div><a href="#eof">EOF is physical, no terminators</a> — bounded</div>
+    <div><a href="#retired">Retired rules</a> — R6</div>
+  </nav>
+</header>
+
+<div class="method">
+  <b>Method, fixed for this build.</b> Hierarchy from <b>CORD_LEVEL</b>, order from
+  <b>CORD_ORDINAL</b>; <b>PENDANT_FROM</b> never used for any structural claim.
+  Knot values via type-aware decoding (L-turns = units, S-counts = tens+).
+  Corpus: <b>612</b> khipu in <code>okr-khipu.db</code> + <b>66</b> in
+  <code>kfg-khipu.db</code> = <b>678</b> total. Every rate below was recomputed in the
+  2026-10-15 session (<code>rule-breakers/checks.py</code>); strips in
+  <code>rule-breakers/strips/*.svg</code> follow
+  <code>structural-spec/make_*_strip.py</code> conventions (bar height = decoded value,
+  fill = cord color, deeper CORD_LEVEL offset right, hover any bar for detail).
+</div>
+
+<!-- ================= R1 ================= -->
+<section class="rule" id="r1">
+  <h2><span class="rid">R1</span> One primary cord</h2>
+  <p class="rule-meta"><b>Rule:</b> every khipu has exactly one primary cord.</p>
+  <div class="evidence">
+    <b class="k">Conformance evidence (this session):</b>
+    raw <code>primary_cord</code> row count = 1 on <b>604/612</b> OKR khipu (98.7%) and
+    <b>66/66</b> KFG khipu (100%). On <b>distinct</b> PCORD_ID: <b>612/612</b> OKR (100%).
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>1000111 — Peabody Museum 41.52.30/293B (AS033A–G connected set)</h3>
+      <div class="prov">Peabody Museum, Harvard University · 11 cords · part of a 7-khipu physically connected collection</div>
+      <div class="violation"><b class="n">Violation:</b> <code>primary_cord</code> holds
+      <b>3 rows</b> for this khipu instead of 1. Seven other khipu show the same:
+      1000010 and 1000110 (2 rows each); 1000111–1000115 and 1000555 (3 rows each) —
+      <b>8 khipu</b> total.</div>
+      <div class="violation">On inspection every extra row is an <b>exact duplicate</b>
+      (same PCORD_ID, same structure/thickness/notes): each of the 8 has exactly
+      <b>1 distinct PCORD_ID</b>. The rule survives; the table has a data-entry wart.
+      (Notable context, not a violation: 1000111's notes record that its primary cord
+      physically passes through the plies of khipu AS033G's primary cord — connected
+      khipu, still one primary each.)</div>
+      <span class="verdict v-artifact">Data-quality artifact</span>
+      <img class="strip" src="strips/1000111.svg" alt="strip visualization of khipu 1000111">
+      <div class="survey-link"><b>Survey cross-link:</b> no type — structural audit specimen. R1 holds at 612/612 distinct + 66/66 KFG (v2 survey, <a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §Cross-cutting corrections).</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= R2/R3 ================= -->
+<section class="rule" id="r23">
+  <h2><span class="rid">R2 · R3</span> Pendants at L1 · subsidiaries never on the primary</h2>
+  <p class="rule-meta"><b>Rules:</b> direct pendants sit at CORD_LEVEL 1; subsidiary cords
+  (level ≥ 2) hang from pendants, never directly from the primary cord.</p>
+  <div class="evidence">
+    <b class="k">Conformance evidence (this session):</b> level-chain integrity check —
+    every khipu's positive CORD_LEVEL values form a contiguous chain 1..max with no gaps
+    and no subsidiary layer exists without its pendant layer:
+    <b>612/612</b> OKR (100%), <b>66/66</b> KFG (100%).
+    25 OKR khipu carry negative-level (top) cords; none do in KFG; no khipu has level-0 cords.
+  </div>
+  <div class="no-breaker"><span class="ok">No breakers found.</span>
+  R2/R3 hold at 100% on 678 khipu with the level-only method. (The earlier
+  <code>conformance_test.py</code> used PENDANT_FROM for these rules; the re-run above
+  uses CORD_LEVEL alone and reaches the same verdict.)</div>
+</section>
+
+<!-- ================= R4 ================= -->
+<section class="rule" id="r4">
+  <h2><span class="rid">R4</span> Every cord has a color — probabilistic, not universal</h2>
+  <p class="rule-meta"><b>Rule as tested:</b> every cord row has a matching color record
+  with a non-blank color code.</p>
+  <div class="evidence">
+    <b class="k">Conformance evidence (this session):</b> fully-colored khipu:
+    <b>424/612</b> OKR (69.3%), <b>66/66</b> KFG (100%).
+    <b>188/612</b> OKR khipu (30.7%) contain ≥1 uncolored/unknown cord;
+    <b>1,628</b> of 54,403 cords corpus-wide (3.0%).
+    Among affected khipu the median is <b>2</b> bad cords; 48 have ≥5; 27 have ≥10;
+    worst: 1000088 with 195.
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>1000344 — Musée du Quai Branly 71.1930.19.470 ("rectangular table")</h3>
+      <div class="prov">"Musee Quai Branly, Paris, France" · 319 cords · provenance unrecorded</div>
+      <div class="violation"><b class="n">Violation:</b> <b>23 of 319</b> cords (7.2%)
+      are uncolored/unknown — 22 with no color record at all, 1 with a blank code.
+      Gray dashed bars in the strip.</div>
+      <span class="verdict v-bound">Bounds</span>
+      <div class="violation">Verdict: the rule is honestly <b>probabilistic</b> — about
+      7 in 10 OKR khipu are fully color-recorded, 3 in 10 are not. "Every cord has a
+      color" holds as a norm of the recording practice, not as a universal.</div>
+      <img class="strip" src="strips/1000344.svg" alt="strip visualization of khipu 1000344">
+      <div class="survey-link"><b>Survey cross-link:</b> v2 <b>Type 7 — Flat Grid Register</b> (provisional, n=1, medium-low): depth-1 fixed 15-slot blocks, empty slots as zeros; no second member found in KFG (<a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §b).</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= R5 ================= -->
+<section class="rule" id="r5">
+  <h2><span class="rid">R5</span> At least one knotted cord</h2>
+  <p class="rule-meta"><b>Rule:</b> every khipu has at least one knotted cord (non-empty document).</p>
+  <div class="evidence">
+    <b class="k">Conformance evidence (this session):</b> <b>593/612</b> OKR (96.9%),
+    <b>65/66</b> KFG (98.5%). 19 OKR khipu have zero knot-table rows — but spot checks
+    (1000196: notes describe "s knots and small flags"; 1000065: notes give pendant color
+    counts) show knots the table never captured: transcription gaps, not knotless khipu.
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>KH0655 / 2000655 — Proyecto Arqueológico Incahuasi, Huacones</h3>
+      <div class="prov">Proyecto Arqueológico Incahuasi · 2 cords · KFG corpus (crosswalk KH0655)</div>
+      <div class="violation"><b class="n">Violation:</b> <b>0 knots</b> on 2 pendant cords
+      (p1, p2), both explicitly recorded with <b>KNOT_VALUE = 0</b>. Both cords white;
+      p2 carries a red band (W 0–24.5 / R0 24.5–27.0). The only khipu in either corpus
+      (1/678) that is genuinely knotless <i>and</i> fully recorded.</div>
+      <span class="verdict v-bound">Bounds</span>
+      <div class="violation">Verdict: R5 holds for every non-empty document; it is bounded
+      by the <b>empty/fragment</b> case — a two-cord khipu whose recorded content is zero.
+      Whether that is an "empty document" or an excavated fragment is open.</div>
+      <img class="strip" src="strips/2000655.svg" alt="strip visualization of khipu 2000655">
+      <div class="survey-link"><b>Survey cross-link:</b> no type — true empty document (2 cords, 0 knots); bounds R5 to non-empty documents. Not typed in the v2 survey.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DECIMAL ================= -->
+<section class="rule" id="dec">
+  <h2><span class="rid">DEC</span> The decimal positional knot system</h2>
+  <p class="rule-meta"><b>Rule:</b> S-knots = tens and higher powers (counted clusters),
+  L-knots = units (2–9 turns), E-knots = ones (figure-eight). Values read positionally.</p>
+  <div class="evidence">
+    <b class="k">Conformance evidence (this session):</b> the S/L/E triple with recorded
+    axes is the corpus norm (e.g. 1000514: 181 S + 96 L + 93 E). The breakers below are
+    the corpus-wide exceptions found by knot-type/axis audit.
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>1000522 — Ethnologisches Museum Berlin 16141 b, Ica/Pisco</h3>
+      <div class="prov">"Ethnologisches Museum, Berlin, Germany" · 95 cords, all L1 · Ica/Pisco</div>
+      <div class="violation"><b class="n">Violation:</b> <b>128 tuft (TF) knots</b> spread
+      over 82 of 95 cords, plus a single figure-eight — a <b>unary tally</b>, not a decimal
+      positional encoding. Bar height in the strip = tuft count per cord. The decoder's
+      positional values for these cords are meaningless (it reads tufts as digit clusters).</div>
+      <span class="verdict v-kill">Kills universality</span>
+      <div class="violation">Verdict: the decimal system is not universal — a genuine
+      non-decimal (tufted unary) recording system exists in the corpus. This is the
+      strongest breaker in the gallery.</div>
+      <img class="strip" src="strips/1000522.svg" alt="strip visualization of khipu 1000522">
+      <div class="survey-link"><b>Survey cross-link:</b> v2 <b>Type 6 — Unary Tally Sheet</b>, exemplar (medium-high): all 128 tuft knots in the corpus; unit marks only, no decimal positions (<a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §b).</div>
+    </div>
+    <div class="card">
+      <h3>1000491 — AMNH B/3453D, Cajamarquilla</h3>
+      <div class="prov">"American Museum of Natural History, NY" · 8 cords · Cajamarquilla</div>
+      <div class="violation"><b class="n">Violation:</b> <b>27/27</b> knots are figure-eight
+      (E) — no S, no L. With only the "ones" knot present, no tens-or-higher digit can be
+      encoded positionally; it reads as a unary figure-eight tally.</div>
+      <span class="verdict v-bound">Bounds</span>
+      <div class="violation">Verdict: bounds the system to "where the full S/L/E toolkit is
+      present" — a unary figure-eight tally is a coherent non-positional variant.
+      (Data-quality caveat: S/L knots could be unrecorded rather than absent.)</div>
+      <img class="strip" src="strips/1000491.svg" alt="strip visualization of khipu 1000491">
+      <div class="survey-link"><b>Survey cross-link:</b> v2 <b>Type 6 — Unary Tally Sheet</b>, member (unary figure-eight variant, 27/27 cords E-only) (<a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §b).</div>
+    </div>
+    <div class="card">
+      <h3>1000486 — AMNH B/3453C, Cajamarquilla &nbsp;·&nbsp; 1000489 — AMNH B/3453B</h3>
+      <div class="prov">"American Museum of Natural History, NY" · 12 / 18 cords · Cajamarquilla</div>
+      <div class="violation"><b class="n">Violation:</b> 1000486: <b>30 of 37</b> knots have
+      <b>no recorded type</b> (7 E); 1000489: <b>54 of 54</b> knots untyped. Axes almost
+      entirely unrecorded. A positional reading is impossible — not because the khipu
+      lacks structure, but because the transcription never captured it.</div>
+      <span class="verdict v-artifact">Data-quality artifact</span>
+      <div class="violation">Verdict: these bound nothing about khipu; they bound our
+      confidence in the transcription layer. (Correction to the work order: only 1000486,
+      1000489, 1000491 are actually B/3453 — see next card.)</div>
+      <img class="strip" src="strips/1000486.svg" alt="strip visualization of khipu 1000486">
+      <img class="strip" src="strips/1000489.svg" alt="strip visualization of khipu 1000489">
+      <div class="survey-link"><b>Survey cross-link:</b> adjudicated <b>not</b> Type 6 members — knot-table evidence shows untyped/missing axis records (data-quality), not true unary tallies (<a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §b, membership adjudication).</div>
+    </div>
+    <div class="card">
+      <h3>1000310 — Museum Fünf Kontinente (Munich) G3304 &nbsp;·&nbsp; 1000651 — Armatambo 35269</h3>
+      <div class="prov">Munich, G3304 ("Peru") · 89 cords &nbsp;/&nbsp; Museo Nac. Pueblo Libre 35269, Armatambo · 22 cords</div>
+      <div class="violation"><b class="n">Violation:</b> 1000310 carries a full S/L/E
+      toolkit (<b>264 knots</b>: 168 S, 82 L, 14 E) but <b>zero AXIS_ORIENTATION records</b> —
+      the positional reading needs axes the transcription never stored. 1000651
+      (5 E, 26 L, 25 S) has axes missing on 30 of 56 knots, AXD on 13, U on 13.
+      <b>Correction:</b> neither is B/3453 (G3304 and 35269 respectively) — the "B/3453
+      series" label in the work order covers only 1000486/1000489/1000491.</div>
+      <span class="verdict v-artifact">Data-quality artifact</span>
+      <img class="strip" src="strips/1000310.svg" alt="strip visualization of khipu 1000310">
+      <img class="strip" src="strips/1000651.svg" alt="strip visualization of khipu 1000651">
+      <div class="survey-link"><b>Survey cross-link:</b> adjudicated data-quality artifacts, not type members (1000310: 264 S/L/E knots, 0 axis records; 1000651: 30/56 axes missing). Provenance corrections: 1000310 = G3304 Munich (not B/3453); 1000651 = Armatambo 35269.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIGIT ROLES ================= -->
+<section class="rule" id="digit">
+  <h2><span class="rid">DIG</span> Long knots = units, 2–9 turns</h2>
+  <p class="rule-meta"><b>Rule:</b> the long knot (L) encodes the units digit; its turn
+  count runs 2–9 (1 turn would be ambiguous with the figure-eight).</p>
+  <div class="evidence">
+    <b class="k">Conformance evidence (this session):</b> corpus-wide the L turn-count
+    distribution tops out at 9 on essentially every khipu; 1000514 is the audited exception.
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>1000514 — Ethnologisches Museum Berlin VA47114c(A), provenance unknown</h3>
+      <div class="prov">"Ethnologisches Museum, Berlin, Germany" · 113 cords · provenance "unknown"</div>
+      <div class="violation"><b class="n">Violation:</b> <b>8 long knots exceed 9 turns</b> —
+      10 turns (×5), 11 turns (×1), 12 turns (×2), on 6 cords (orange bars). The knot
+      inventory also mixes types outside the standard S/L/E triple: <b>49 SP</b>, 2 BL,
+      5 EE alongside 93 E and 181 S.</div>
+      <span class="verdict v-bound">Bounds</span>
+      <div class="violation">Verdict: the 2–9 turn ceiling holds <i>except</i> in this
+      khipu's long-knot series, which runs to 12 — the digit-role rule is bounded by a
+      maker/school variant, not killed. The SP+BL+EE mix marks the same variant hand.</div>
+      <img class="strip" src="strips/1000514.svg" alt="strip visualization of khipu 1000514">
+      <div class="survey-link"><b>Survey cross-link:</b> collapsed into v2 <b>Type 3</b> (Custodial Warehouse Ledger) — the &gt;9-turn long knots and SP/BL/EE mix are a knot-vocabulary idiom, not a type (<a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §c).</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ZERO ================= -->
+<section class="rule" id="zero">
+  <h2><span class="rid">ZERO</span> Zero as absence</h2>
+  <p class="rule-meta"><b>Rule:</b> zero is expressed by absence — no knots where a value
+  would sit.</p>
+  <div class="evidence">
+    <b class="k">Conformance evidence (this session):</b> 1000144's 101 L1 cords decode to
+    <b>53 zeros</b> and 48 nonzeros — zeros are simply empty cords, consistent with the rule.
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>1000144 — Museum für Völkerkunde Berlin VA42554, Pachacamac</h3>
+      <div class="prov">"Museum für Völkerkunde, Berlin" · 125 cords (101 L1 positions, levels 1–3) · Pachacamac</div>
+      <div class="violation"><b class="n">The case for the defense:</b> the pendant colors
+      follow a <b>fixed 6-slot template</b> — the cycle LC → BS-W → B-W → G0 → MB → 0D/W
+      repeats cleanly across groups 3–9 (verified in-session). The "phantom positions"
+      are <b>empty slots inside that template</b> (red dashed bars): 53 of 101 L1 positions
+      decode to zero. Ascher's notes confirm: where a group has 6 pendants the 6th slot
+      is "non-existent"; where 5, the 6th and 7th.</div>
+      <span class="verdict v-extend">Extends</span>
+      <div class="violation">Verdict: does not break the rule — it <b>extends</b> it. Zero
+      is still absence, but here absence is <b>positional</b>: a zero morpheme occupying a
+      fixed slot in a color template, not merely "no data".</div>
+      <img class="strip" src="strips/1000144.svg" alt="strip visualization of khipu 1000144">
+      <div class="survey-link"><b>Survey cross-link:</b> collapsed into v2 <b>Type 3</b> — the fixed 6-slot template is the zero-morpheme idiom; the rule-breaker verdict stands as EXTENDS (zero is positional) (<a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §c).</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EOF ================= -->
+<section class="rule" id="eof">
+  <h2><span class="rid">EOF</span> "EOF is physical — no terminators"</h2>
+  <p class="rule-meta"><b>Rule</b> (<code>structural-spec/document-types.md</code>):
+  khipu are file types with a physical EOF — "no terminator structures found; the file
+  ends where the cord ends."</p>
+  <div class="evidence">
+    <b class="k">Conformance evidence:</b> the rule was asserted from absence of evidence
+    (no terminator survey had been run). This session ran the first targeted checks —
+    and found terminators.
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>1000522 — the file-final figure-eight (same khipu as DEC)</h3>
+      <div class="prov">"Ethnologisches Museum, Berlin, Germany" 16141 b · Ica/Pisco · 95 cords</div>
+      <div class="violation"><b class="n">Violation:</b> among 129 knots (128 tufts + 1
+      figure-eight), the <b>sole E knot sits on cord 95 of 95</b> — the final cord, direction Z
+      (gold marker in the strip). In a unary tuft tally, a lone figure-eight on the last
+      cord is structurally anomalous as a value and reads as a <b>terminator</b>.</div>
+      <span class="verdict v-bound">Bounds</span>
+      <div class="violation">Verdict: bounds "no terminators" to <i>file</i> level in the
+      general case — but this document type appears to terminate its file with a
+      figure-eight. One specimen; the bound is narrow but real.</div>
+      <img class="strip" src="strips/1000522.svg" alt="strip visualization of khipu 1000522 with terminator marked">
+      <div class="survey-link"><b>Survey cross-link:</b> v2 <b>Type 6 — Unary Tally Sheet</b> exemplar (same khipu as the DEC card above); its file-final lone figure-eight bounds the "EOF is physical" rule (<a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §Cross-cutting corrections).</div>
+    </div>
+    <div class="card">
+      <h3>1000331 — Museo Amano R4248: the AB+BG section terminators</h3>
+      <div class="prov">"Museo Amano, Lima, Peru" · 171 cords (167 L1) · "scribal school" khipu</div>
+      <div class="violation"><b class="n">Violation:</b> <b>13 BG cords</b>, and <b>all 13
+      are immediately preceded by AB</b> (9 of 13 by an AB–AB pair; 36 AB–AB pairs exist,
+      8 of them BG-terminated). The BG cords carry terminal knots — figure-eight E in the
+      early sections (ords 19, 32, 43, 55), L elsewhere, E+L on the final cord 167.
+      A repeating <b>AB(+AB) → BG color-transition terminator</b> closing each of 13 sections.</div>
+      <span class="verdict v-bound">Bounds</span>
+      <div class="violation">Verdict: the "no terminators" claim is <b>wrong at section
+      level</b> — this scribal school terminates its sections with a fixed color
+      transition. The rule survives only bounded: <i>file</i> EOF is physical;
+      <i>section</i> terminators exist.</div>
+      <img class="strip" src="strips/1000331.svg" alt="strip visualization of khipu 1000331 with terminators marked">
+      <div class="survey-link"><b>Survey cross-link:</b> v2 verdict: <b>school, not a type</b> — punctuation orthogonal to document type; 1000331 itself held as an unnumbered symbol-string singleton candidate (n=1, awaiting a second member). Its AB→BG section terminators bound the EOF rule (<a href="../structural-spec/document-types-v2-survey.md">document-types-v2-survey.md</a> §b–c).</div>
+    </div>
+  </div>
+</section>
+
+<footer class="retired" id="retired">
+  <h2>Retired rules — do not re-test as live</h2>
+  <p><b>R6 — top-cord tree</b> ("top cords at CORD_LEVEL &lt; 0 attach to the primary cord
+  or another top cord"): <b>FAILED as stated.</b> It is not a live rule and gets no gallery
+  section, so nobody re-tests it. 25 OKR khipu carry negative-level cords (0 in KFG);
+  the attachment pattern they follow is an open question, not a conformance rule.</p>
+  <p style="color:var(--faint); font-size:.85em;">Build: <code>rule-breakers/checks.py</code> →
+  <code>checks_results.json</code>; <code>rule-breakers/make_strips.py</code> →
+  <code>strips/*.svg</code>. Session 2026-10-15. See <code>BUILD_LOG.md</code> for the
+  full prep log, per-rule n/rates, and what's left for final assembly.</p>
+</footer>
+
+</body>
+</html>

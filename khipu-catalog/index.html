@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khipu Collection &mdash; Card Catalog</title>
+<script src="render.js"></script>
+<style>
+  :root{
+    --wood-dark:#241610; --wood:#4a3220; --wood-light:#6b4a2f;
+    --brass-hi:#e8c86a; --brass:#b8912f; --brass-lo:#7a5f1c;
+    --card:#f6f1de; --card-edge:#e3d9bd; --ink:#2b2b26;
+    --rule-red:#b55242; --rule-blue:#8fb3c7;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:
+      repeating-linear-gradient(90deg, rgba(0,0,0,.14) 0 2px, transparent 2px 90px),
+      linear-gradient(180deg, #31201570, transparent),
+      radial-gradient(ellipse at 50% -10%, var(--wood-light), var(--wood) 60%, var(--wood-dark));
+    background-color:var(--wood-dark);
+    color:#e8dcc0; font-family:Georgia, 'Times New Roman', serif;
+    min-height:100vh; padding:24px 16px 60px;
+  }
+  /* ---------- brass title plate ---------- */
+  .plate{
+    max-width:1060px; margin:0 auto 26px; text-align:center;
+    background:linear-gradient(180deg, var(--brass-hi), var(--brass) 45%, var(--brass-lo));
+    border-radius:6px; padding:14px 20px; color:#2e2308;
+    box-shadow:0 4px 14px rgba(0,0,0,.55), inset 0 1px 0 #fff8;
+    border:1px solid #5c4a12;
+  }
+  .plate h1{font-size:26px; letter-spacing:6px; font-variant:small-caps;}
+  .plate p{font-size:13px; letter-spacing:2px; margin-top:4px; font-variant:small-caps;}
+  /* ---------- search ---------- */
+  .searchrow{max-width:1060px; margin:0 auto 18px; display:flex; gap:10px; align-items:center;}
+  .searchrow input{
+    flex:1; padding:10px 14px; font-family:'Courier New',monospace; font-size:15px;
+    background:var(--card); border:2px solid var(--brass-lo); border-radius:4px; color:var(--ink);
+  }
+  .searchrow .hint{font-size:12px; letter-spacing:1px; opacity:.75; font-variant:small-caps;}
+  /* ---------- drawer cabinet ---------- */
+  .cabinet{max-width:1060px; margin:0 auto; display:grid; gap:14px;
+    grid-template-columns:repeat(auto-fill, minmax(320px, 1fr));}
+  .drawer{
+    background:linear-gradient(180deg, var(--wood-light), var(--wood) 70%, #3a2718);
+    border:1px solid #1c1008; border-radius:4px; padding:16px 16px 14px;
+    box-shadow:0 6px 16px rgba(0,0,0,.5), inset 0 1px 0 #ffffff22;
+    cursor:pointer; position:relative; transition:transform .12s ease;
+  }
+  .drawer:hover{transform:translateY(-2px);}
+  .drawer.open{outline:2px solid var(--brass-hi);}
+  .label-holder{
+    background:linear-gradient(180deg,#f2e6c4,#d9c68f);
+    border:2px solid var(--brass-lo); border-radius:3px;
+    padding:8px 10px; text-align:center; color:#3a2c07;
+    box-shadow:inset 0 1px 3px #0006;
+  }
+  .label-holder .t{font-variant:small-caps; font-size:17px; letter-spacing:1px; font-weight:bold;}
+  .label-holder .c{font-family:'Courier New',monospace; font-size:12px; margin-top:2px;}
+  .pull{
+    width:110px; height:26px; margin:12px auto 0; border-radius:0 0 14px 14px;
+    background:linear-gradient(180deg, var(--brass-hi), var(--brass) 55%, var(--brass-lo));
+    box-shadow:0 3px 6px #000a, inset 0 1px 0 #fff9; border:1px solid #5c4a12;
+  }
+  /* ---------- card tray ---------- */
+  .tray{
+    max-width:1060px; margin:18px auto 0; display:none;
+    background:#1d120a; border:1px solid #000; border-radius:6px; padding:18px;
+    box-shadow:inset 0 4px 18px #000;
+  }
+  .tray.open{display:block;}
+  .tray h2{font-variant:small-caps; letter-spacing:3px; font-size:18px; margin-bottom:4px; color:var(--brass-hi);}
+  .tray .sub{font-size:12px; opacity:.7; margin-bottom:14px; font-family:'Courier New',monospace;}
+  .cards{display:grid; gap:12px; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr));}
+  /* ---------- index card ---------- */
+  .card{
+    background:
+      linear-gradient(90deg, transparent 44px, var(--rule-red) 44px, var(--rule-red) 46px, transparent 46px),
+      repeating-linear-gradient(180deg, transparent 0 27px, var(--rule-blue) 27px, var(--rule-blue) 28px),
+      var(--card);
+    border-radius:2px; padding:14px 12px 14px 58px; color:var(--ink);
+    font-family:'Courier New', Courier, monospace; font-size:13px; line-height:28px;
+    box-shadow:0 3px 8px rgba(0,0,0,.5); cursor:pointer; min-height:150px;
+    transition:transform .12s ease;
+  }
+  .card:hover{transform:translateY(-3px) rotate(-.4deg);}
+  .card .callno{font-weight:bold; font-size:15px; letter-spacing:1px;}
+  .card .fld{white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .card .lbl{color:#6a6250; font-size:11px;}
+  /* ---------- detail view ---------- */
+  .detail{
+    max-width:1060px; margin:18px auto 0; display:none;
+  }
+  .detail.open{display:block;}
+  .detail .back{
+    background:none; border:1px solid var(--brass); color:var(--brass-hi);
+    font-family:Georgia,serif; font-variant:small-caps; letter-spacing:2px;
+    padding:8px 18px; border-radius:4px; cursor:pointer; margin-bottom:14px; font-size:14px;
+  }
+  .detail .back:hover{background:#ffffff14;}
+  .bigcard{
+    background:
+      linear-gradient(90deg, transparent 64px, var(--rule-red) 64px, var(--rule-red) 66px, transparent 66px),
+      repeating-linear-gradient(180deg, transparent 0 31px, var(--rule-blue) 31px, var(--rule-blue) 32px),
+      var(--card);
+    border-radius:3px; padding:26px 26px 26px 84px; color:var(--ink);
+    font-family:'Courier New',monospace; font-size:15px; line-height:32px;
+    box-shadow:0 8px 24px rgba(0,0,0,.6);
+  }
+  .bigcard h3{font-size:20px; letter-spacing:2px; margin-bottom:6px;}
+  .bigcard .row{display:flex; gap:12px;}
+  .bigcard .k{flex:0 0 150px; color:#6a6250; font-size:12px; text-transform:uppercase;}
+  .bigcard .v{flex:1;}
+  .tabs{display:flex; gap:8px; margin:16px 0 0;}
+  .tabs button{
+    font-family:Georgia,serif; font-variant:small-caps; letter-spacing:2px; font-size:14px;
+    padding:9px 22px; border-radius:5px 5px 0 0; cursor:pointer;
+    background:#2c1e12; color:#cbb87f; border:1px solid #000; border-bottom:none;
+  }
+  .tabs button.active{background:var(--card); color:var(--ink);}
+  .tabpanel{
+    background:var(--card); color:var(--ink); border-radius:0 5px 5px 5px;
+    padding:18px; min-height:300px; box-shadow:0 8px 24px rgba(0,0,0,.6);
+    overflow:auto; max-height:70vh;
+  }
+  .tabpanel table{border-collapse:collapse; width:100%; font-family:'Courier New',monospace; font-size:12px;}
+  .tabpanel th{position:sticky; top:0; background:#e9e0c6; border:1px solid #b9ac84; padding:5px 8px; text-align:left;}
+  .tabpanel td{border:1px solid #d5cba6; padding:4px 8px;}
+  .tabpanel tr:nth-child(even) td{background:#fbf7ea;}
+  .press-note{
+    font-family:'Courier New',monospace; text-align:center; padding:60px 20px; color:#6a6250;
+  }
+  .press-note .big{font-size:20px; margin-bottom:12px; color:var(--ink);}
+  .empty{color:#8a7f63; font-family:'Courier New',monospace; padding:30px; text-align:center;}
+  footer{max-width:1060px; margin:30px auto 0; text-align:center; font-size:12px;
+    letter-spacing:1px; opacity:.6; font-variant:small-caps;}
+</style>
+</head>
+<body>
+
+<div class="plate">
+  <h1>Khipu Collection</h1>
+  <p>Card Catalog &mdash; 619 specimens &mdash; Inca JSON working papers</p>
+</div>
+
+<div class="searchrow">
+  <input id="q" type="text" placeholder="Search call number, provenance, museum, region&hellip;" autocomplete="off">
+  <span class="hint" id="resultcount"></span>
+</div>
+
+<div class="cabinet" id="cabinet"></div>
+
+<div class="tray" id="tray">
+  <h2 id="traytitle"></h2>
+  <div class="sub" id="traysub"></div>
+  <div class="cards" id="cards"></div>
+</div>
+
+<div class="detail" id="detail">
+  <button class="back" id="backbtn">&larr; Return card to drawer</button>
+  <div class="bigcard" id="bigcard"></div>
+  <div class="tabs">
+    <button data-tab="sheet" class="active">Spreadsheet</button>
+    <button data-tab="render">Reconstruction</button>
+  </div>
+  <div class="tabpanel" id="tabpanel"></div>
+</div>
+
+<footer>Catalog compiled from the Open Khipu Repository &middot; format-first working papers</footer>
+
+<script>
+let CAT = null, openDrawerIdx = -1, currentId = null;
+
+const esc = s => String(s == null ? "" : s)
+  .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+
+async function init(){
+  const res = await fetch("catalog.json");
+  CAT = await res.json();
+  renderCabinet();
+  document.getElementById("q").addEventListener("input", onSearch);
+  document.getElementById("backbtn").addEventListener("click", closeDetail);
+  document.querySelectorAll(".tabs button").forEach(b =>
+    b.addEventListener("click", () => showTab(b.dataset.tab)));
+}
+
+function renderCabinet(){
+  const cab = document.getElementById("cabinet");
+  cab.innerHTML = "";
+  CAT.drawers.forEach((d, i) => {
+    const el = document.createElement("div");
+    el.className = "drawer" + (i === openDrawerIdx ? " open" : "");
+    el.innerHTML =
+      '<div class="label-holder"><div class="t">' + esc(d.label) + '</div>' +
+      '<div class="c">' + d.count + ' specimens</div></div><div class="pull"></div>';
+    el.addEventListener("click", () => toggleDrawer(i));
+    cab.appendChild(el);
+  });
+}
+
+function toggleDrawer(i){
+  openDrawerIdx = (openDrawerIdx === i) ? -1 : i;
+  renderCabinet();
+  const tray = document.getElementById("tray");
+  closeDetail();
+  if (openDrawerIdx === -1){ tray.classList.remove("open"); return; }
+  const d = CAT.drawers[i];
+  document.getElementById("traytitle").textContent = d.label;
+  document.getElementById("traysub").textContent =
+    "DRAWER " + (i+1) + " \u2014 " + d.count + " cards \u2014 arranged by specimen number";
+  renderCards(d.ids, "");
+  tray.classList.add("open");
+  tray.scrollIntoView({behavior:"smooth", block:"nearest"});
+}
+
+function cardHTML(e){
+  return '<div class="card" data-id="' + e.id + '">' +
+    '<div class="callno">' + esc(e.call_number) + '</div>' +
+    '<div class="fld"><span class="lbl">TITLE&nbsp;&nbsp;</span>' + esc(e.doctype) + '</div>' +
+    '<div class="fld"><span class="lbl">PROV&nbsp;&nbsp;&nbsp;</span>' + esc(e.provenance || "\u2014") + '</div>' +
+    '<div class="fld"><span class="lbl">MUSEUM&nbsp;</span>' + esc(e.museum || "\u2014") + '</div>' +
+    '<div class="fld"><span class="lbl">CORDS&nbsp;&nbsp;&nbsp;</span>' + e.cords +
+    (e.format ? ' &nbsp;<span class="lbl">FMT</span> .' + esc(e.format) : "") + '</div>' +
+    '</div>';
+}
+
+function renderCards(ids, q){
+  const box = document.getElementById("cards");
+  box.innerHTML = "";
+  let shown = 0;
+  ids.forEach(id => {
+    const e = CAT.entries[id];
+    if (q && !(id + " " + e.provenance + " " + e.museum + " " +
+               e.region + " " + e.nickname).toLowerCase().includes(q)) return;
+    const d = document.createElement("div");
+    d.innerHTML = cardHTML(e);
+    d.firstChild.addEventListener("click", () => openCard(id));
+    box.appendChild(d.firstChild);
+    shown++;
+  });
+  document.getElementById("resultcount").textContent =
+    q ? shown + " of " + ids.length + " cards match" : "";
+  if (!shown) box.innerHTML = '<div class="empty">No cards match. Check another drawer.</div>';
+}
+
+function onSearch(){
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const tray = document.getElementById("tray");
+  if (!q){
+    document.getElementById("resultcount").textContent = "";
+    if (openDrawerIdx >= 0) renderCards(CAT.drawers[openDrawerIdx].ids, "");
+    return;
+  }
+  // search across every drawer
+  const all = Object.keys(CAT.entries);
+  document.getElementById("traytitle").textContent = "Search results";
+  document.getElementById("traysub").textContent = "all drawers";
+  renderCards(all, q);
+  tray.classList.add("open");
+}
+
+function openCard(id){
+  currentId = id;
+  const e = CAT.entries[id];
+  document.getElementById("tray").classList.remove("open");
+  const bc = document.getElementById("bigcard");
+  const row = (k, v) => '<div class="row"><div class="k">' + k + '</div><div class="v">' +
+    (esc(v) || "&mdash;") + '</div></div>';
+  bc.innerHTML = "<h3>" + esc(e.call_number) + "</h3>" +
+    row("Title", e.doctype + (e.nickname ? " \u2014 " + e.nickname : "")) +
+    row("Provenance", e.provenance) + row("Region", e.region) +
+    row("Museum", e.museum + (e.museum_num ? " " + e.museum_num : "")) +
+    row("Cords", e.cords + (e.format ? "  (." + e.format + " format)" : "")) +
+    row("Date range", [e.earliest, e.latest].filter(x => x && x !== "0000-00-00").join(" \u2013 ")) +
+    row("Condition", e.condition) + row("Notes", e.notes);
+  document.getElementById("detail").classList.add("open");
+  showTab("sheet");
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+function closeDetail(){
+  document.getElementById("detail").classList.remove("open");
+  currentId = null;
+  if (openDrawerIdx >= 0) document.getElementById("tray").classList.add("open");
+}
+
+async function showTab(which){
+  document.querySelectorAll(".tabs button").forEach(b =>
+    b.classList.toggle("active", b.dataset.tab === which));
+  const panel = document.getElementById("tabpanel");
+  const e = CAT.entries[currentId];
+  if (which === "render"){
+    panel.innerHTML = '<div class="empty">Drawing khipu from its description&hellip;</div>';
+    fetch("data/" + currentId + ".json").then(r => {
+      if (!r.ok) throw 0;
+      return r.json();
+    }).then(data => {
+      panel.innerHTML = "";
+      panel.appendChild(renderKhipu(data));
+    }).catch(() => {
+      panel.innerHTML = '<div class="press-note"><div class="big">RENDER DATA NOT READY</div>' +
+        'Run <b>khipu-catalog/build_khipu_json.py</b> to generate the per-khipu data files.</div>';
+    });
+    return;
+  }
+  if (!e.sheet){ panel.innerHTML = '<div class="empty">No spreadsheet for this specimen.</div>'; return; }
+  panel.innerHTML = '<div class="empty">Reading spreadsheet&hellip;</div>';
+  try{
+    const res = await fetch("../spreadsheets/by_khipu/" + e.sheet);
+    const text = await res.text();
+    const lines = text.split("\n").filter(l => l && !l.startsWith("#"));
+    if (!lines.length){ panel.innerHTML = '<div class="empty">Spreadsheet is empty.</div>'; return; }
+    let html = "<table><tr>";
+    lines[0].split(",").forEach(h => html += "<th>" + esc(h.trim()) + "</th>");
+    html += "</tr>";
+    for (let i = 1; i < lines.length && i < 2000; i++){
+      html += "<tr>";
+      lines[i].split(",").forEach(c => html += "<td>" + esc(c.trim()) + "</td>");
+      html += "</tr>";
+    }
+    panel.innerHTML = html + "</table>" +
+      (lines.length > 2000 ? '<div class="empty">Showing first 2000 rows.</div>' : "");
+  }catch(err){
+    panel.innerHTML = '<div class="empty">Could not load spreadsheet. ' +
+      'Serve this catalog over http (python3 -m http.server) rather than file://.</div>';
+  }
+}
+
+init();
+</script>
+</body>
+</html>
